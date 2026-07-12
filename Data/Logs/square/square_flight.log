@@ -1,0 +1,1411 @@
+2026-07-08T10:38:35 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T10:38:35 | INFO | cạnh=10m cao=10m dừng=5s v=3.0 laps=1 | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T10:38:35 | INFO | confirmConnection OK
+2026-07-08T10:38:35 | INFO | Takeoff...
+2026-07-08T10:38:39 | INFO | -> A (lên 10m): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T10:38:40 | INFO | Ctrl+C -> HẠ CÁNH TẠI CHỖ. (Ctrl+C lần nữa = TẮT MÁY KHẨN CẤP)
+2026-07-08T10:42:21 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T10:42:21 | INFO | cạnh=10m cao=10m dừng=5s v=3.0 laps=1 | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T10:42:21 | INFO | confirmConnection OK
+2026-07-08T10:42:21 | INFO | PREVIEW: vẽ trước hình vuông, KHÔNG cất cánh.
+2026-07-08T10:42:21 | INFO |   A: NED=(0.0,0.0,-10.0) cao=10.0m
+2026-07-08T10:42:21 | INFO |   B: NED=(10.0,0.0,-10.0) cao=10.0m
+2026-07-08T10:42:21 | INFO |   C: NED=(10.0,10.0,-10.0) cao=10.0m
+2026-07-08T10:42:21 | INFO |   D: NED=(0.0,10.0,-10.0) cao=10.0m
+2026-07-08T10:42:21 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T10:42:21 | INFO | Đã vẽ trong viewport. Enter=giữ đường & thoát, 'q'=xoá đường & thoát.
+2026-07-08T10:42:31 | INFO | Đã xoá đường preview.
+2026-07-08T10:42:32 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T10:42:32 | INFO | cạnh=10m cao=10m dừng=5s v=3.0 laps=1 | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T10:42:32 | INFO | confirmConnection OK
+2026-07-08T10:42:32 | INFO | Takeoff...
+2026-07-08T10:42:36 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T10:42:36 | INFO | -> A (lên 10m): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T10:42:39 | INFO |    A (lên 10m): TỚI (sai số 1.13 m) -> dừng 5s
+2026-07-08T10:42:44 | INFO | --- vòng 1 ---
+2026-07-08T10:42:44 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T10:42:48 | INFO |    B: TỚI (sai số 1.48 m) -> dừng 5s
+2026-07-08T10:42:53 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T10:42:57 | INFO |    C: TỚI (sai số 1.44 m) -> dừng 5s
+2026-07-08T10:43:02 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T10:43:06 | INFO |    D: TỚI (sai số 1.32 m) -> dừng 5s
+2026-07-08T10:43:11 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T10:43:15 | INFO |    A (đóng hình vuông): TỚI (sai số 1.45 m) -> dừng 5s
+2026-07-08T10:43:20 | INFO | Hạ cánh...
+2026-07-08T10:44:15 | INFO | Ctrl+C -> HẠ CÁNH TẠI CHỖ. (Ctrl+C lần nữa = TẮT MÁY KHẨN CẤP)
+2026-07-08T10:44:16 | INFO | Ctrl+C (2) -> TẮT MÁY KHẨN CẤP: disarm ngay, động cơ dừng.
+2026-07-08T10:46:24 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T10:46:24 | INFO | cạnh=10m cao=10m dừng=5s v=3.0 laps=vô hạn | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T10:46:24 | INFO | confirmConnection OK
+2026-07-08T10:46:24 | INFO | Takeoff...
+2026-07-08T10:46:27 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T10:46:27 | INFO | -> A (lên 10m): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T10:46:30 | INFO |    A (lên 10m): TỚI (sai số 1.15 m) -> dừng 5s
+2026-07-08T10:46:35 | INFO | --- vòng 1 ---
+2026-07-08T10:46:35 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T10:46:40 | INFO |    B: TỚI (sai số 1.41 m) -> dừng 5s
+2026-07-08T10:46:45 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T10:46:49 | INFO |    C: TỚI (sai số 1.43 m) -> dừng 5s
+2026-07-08T10:46:54 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T10:46:58 | INFO |    D: TỚI (sai số 1.39 m) -> dừng 5s
+2026-07-08T10:47:03 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T10:47:07 | INFO |    A (đóng hình vuông): TỚI (sai số 1.43 m) -> dừng 5s
+2026-07-08T10:47:12 | INFO | --- vòng 2 ---
+2026-07-08T10:47:12 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T10:47:16 | INFO |    B: TỚI (sai số 1.03 m) -> dừng 5s
+2026-07-08T10:47:21 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T10:47:25 | INFO |    C: TỚI (sai số 1.03 m) -> dừng 5s
+2026-07-08T10:47:30 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T10:47:34 | INFO |    D: TỚI (sai số 1.08 m) -> dừng 5s
+2026-07-08T10:47:39 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T10:47:44 | INFO |    A (đóng hình vuông): TỚI (sai số 1.05 m) -> dừng 5s
+2026-07-08T10:47:49 | INFO | --- vòng 3 ---
+2026-07-08T10:47:49 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T10:47:53 | INFO |    B: TỚI (sai số 1.05 m) -> dừng 5s
+2026-07-08T10:47:58 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T10:48:02 | INFO |    C: TỚI (sai số 1.08 m) -> dừng 5s
+2026-07-08T10:48:07 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T10:48:11 | INFO |    D: TỚI (sai số 1.08 m) -> dừng 5s
+2026-07-08T10:48:16 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T10:48:21 | INFO |    A (đóng hình vuông): TỚI (sai số 1.04 m) -> dừng 5s
+2026-07-08T10:48:26 | INFO | --- vòng 4 ---
+2026-07-08T10:48:26 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T10:48:30 | INFO |    B: TỚI (sai số 1.47 m) -> dừng 5s
+2026-07-08T10:48:35 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T10:48:39 | INFO |    C: TỚI (sai số 1.01 m) -> dừng 5s
+2026-07-08T10:48:44 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T10:48:48 | INFO |    D: TỚI (sai số 1.49 m) -> dừng 5s
+2026-07-08T10:48:53 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T10:48:57 | INFO |    A (đóng hình vuông): TỚI (sai số 1.02 m) -> dừng 5s
+2026-07-08T10:49:02 | INFO | --- vòng 5 ---
+2026-07-08T10:49:02 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T10:49:06 | INFO |    B: TỚI (sai số 1.00 m) -> dừng 5s
+2026-07-08T10:49:11 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T10:49:16 | INFO |    C: TỚI (sai số 1.08 m) -> dừng 5s
+2026-07-08T10:49:21 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T10:49:25 | INFO |    D: TỚI (sai số 1.08 m) -> dừng 5s
+2026-07-08T10:49:30 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T10:49:34 | INFO |    A (đóng hình vuông): TỚI (sai số 1.10 m) -> dừng 5s
+2026-07-08T10:49:39 | INFO | --- vòng 6 ---
+2026-07-08T10:49:39 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T10:49:43 | INFO |    B: TỚI (sai số 1.06 m) -> dừng 5s
+2026-07-08T10:49:48 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T10:49:53 | INFO |    C: TỚI (sai số 1.08 m) -> dừng 5s
+2026-07-08T10:49:58 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T10:50:02 | INFO |    D: TỚI (sai số 1.04 m) -> dừng 5s
+2026-07-08T10:50:07 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T10:50:11 | INFO |    A (đóng hình vuông): TỚI (sai số 1.03 m) -> dừng 5s
+2026-07-08T10:50:16 | INFO | --- vòng 7 ---
+2026-07-08T10:50:16 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T10:50:20 | INFO |    B: TỚI (sai số 1.05 m) -> dừng 5s
+2026-07-08T10:50:25 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T10:50:30 | INFO |    C: TỚI (sai số 1.09 m) -> dừng 5s
+2026-07-08T10:50:35 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T10:50:39 | INFO |    D: TỚI (sai số 1.07 m) -> dừng 5s
+2026-07-08T10:50:44 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T10:50:47 | INFO | Ctrl+C -> HẠ CÁNH TẠI CHỖ. (Ctrl+C lần nữa = TẮT MÁY KHẨN CẤP)
+2026-07-08T10:52:26 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T10:52:26 | INFO | cạnh=10m cao=20m dừng=5s v=3.0 laps=1 | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T10:52:26 | INFO | confirmConnection OK
+2026-07-08T10:52:26 | INFO | Takeoff...
+2026-07-08T10:52:30 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T10:52:30 | INFO | -> A (lên 20m): bay tới NED=(0.0,0.0,-20.0)
+2026-07-08T10:52:36 | INFO |    A (lên 20m): TỚI (sai số 1.24 m) -> dừng 5s
+2026-07-08T10:52:41 | INFO | --- vòng 1 ---
+2026-07-08T10:52:41 | INFO | -> B: bay tới NED=(10.0,0.0,-20.0)
+2026-07-08T10:52:45 | INFO |    B: TỚI (sai số 1.36 m) -> dừng 5s
+2026-07-08T10:52:50 | INFO | -> C: bay tới NED=(10.0,10.0,-20.0)
+2026-07-08T10:52:54 | INFO |    C: TỚI (sai số 1.32 m) -> dừng 5s
+2026-07-08T10:52:57 | INFO | Ctrl+C -> HẠ CÁNH TẠI CHỖ. (Ctrl+C lần nữa = TẮT MÁY KHẨN CẤP)
+2026-07-08T10:52:59 | INFO | Ctrl+C (2) -> TẮT MÁY KHẨN CẤP: disarm ngay, động cơ dừng.
+2026-07-08T10:56:28 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T10:56:28 | INFO | cạnh=10m cao=20m dừng=5s v=3.0 laps=1 | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T10:56:29 | INFO | confirmConnection OK
+2026-07-08T10:56:29 | INFO | PREVIEW: vẽ trước hình vuông, KHÔNG cất cánh.
+2026-07-08T10:56:29 | INFO |   A: NED=(0.0,0.0,-20.0) cao=20.0m
+2026-07-08T10:56:29 | INFO |   B: NED=(10.0,0.0,-20.0) cao=20.0m
+2026-07-08T10:56:29 | INFO |   C: NED=(10.0,10.0,-20.0) cao=20.0m
+2026-07-08T10:56:29 | INFO |   D: NED=(0.0,10.0,-20.0) cao=20.0m
+2026-07-08T10:56:29 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T10:56:29 | INFO | Đã vẽ trong viewport. Enter=giữ đường & thoát, 'q'=xoá đường & thoát.
+2026-07-08T10:56:42 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T10:56:42 | INFO | cạnh=10m cao=10m dừng=5s v=3.0 laps=1 | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T10:56:42 | INFO | confirmConnection OK
+2026-07-08T10:56:42 | INFO | Takeoff...
+2026-07-08T10:56:45 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T10:56:45 | INFO | -> A (lên 10m): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T10:57:13 | INFO | Ctrl+C -> HẠ CÁNH TẠI CHỖ. (Ctrl+C lần nữa = TẮT MÁY KHẨN CẤP)
+2026-07-08T10:57:36 | INFO | Ctrl+C (2) -> TẮT MÁY KHẨN CẤP: disarm ngay, động cơ dừng.
+2026-07-08T10:57:40 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T10:57:40 | INFO | cạnh=10m cao=10m dừng=5s v=3.0 laps=1 | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T10:57:40 | INFO | confirmConnection OK
+2026-07-08T10:57:40 | INFO | Takeoff...
+2026-07-08T10:57:44 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T10:57:44 | INFO | -> A (lên 10m): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T10:57:49 | INFO |    A (lên 10m): TIMEOUT (sai số 0.07 m) -> dừng 5s
+2026-07-08T10:57:54 | INFO | --- vòng 1 ---
+2026-07-08T10:57:54 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T10:57:59 | INFO |    B: TIMEOUT (sai số 1.11 m) -> dừng 5s
+2026-07-08T10:58:04 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T10:58:09 | INFO |    C: TIMEOUT (sai số 1.03 m) -> dừng 5s
+2026-07-08T10:58:14 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T10:58:19 | INFO |    D: TIMEOUT (sai số 1.13 m) -> dừng 5s
+2026-07-08T10:58:24 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T10:58:29 | INFO |    A (đóng hình vuông): TIMEOUT (sai số 1.09 m) -> dừng 5s
+2026-07-08T10:58:34 | INFO | Hạ cánh...
+2026-07-08T10:58:55 | INFO | Ctrl+C -> HẠ CÁNH TẠI CHỖ. (Ctrl+C lần nữa = TẮT MÁY KHẨN CẤP)
+2026-07-08T10:58:56 | INFO | Ctrl+C (2) -> TẮT MÁY KHẨN CẤP: disarm ngay, động cơ dừng.
+2026-07-08T10:58:59 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T10:58:59 | INFO | cạnh=10m cao=10m dừng=5s v=3.0 laps=1 | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T10:58:59 | INFO | confirmConnection OK
+2026-07-08T10:58:59 | INFO | Takeoff...
+2026-07-08T10:59:03 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T10:59:03 | INFO | -> A (lên 10m): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T10:59:06 | INFO |    A (lên 10m): TỚI (sai số 0.58 m) -> dừng 5s
+2026-07-08T10:59:11 | INFO | --- vòng 1 ---
+2026-07-08T10:59:11 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T10:59:15 | INFO |    B: TỚI (sai số 0.79 m) -> dừng 5s
+2026-07-08T10:59:20 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T10:59:25 | INFO |    C: TỚI (sai số 0.94 m) -> dừng 5s
+2026-07-08T10:59:30 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T10:59:34 | INFO |    D: TỚI (sai số 0.60 m) -> dừng 5s
+2026-07-08T10:59:39 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T10:59:43 | INFO |    A (đóng hình vuông): TỚI (sai số 0.68 m) -> dừng 5s
+2026-07-08T10:59:48 | INFO | Hạ cánh...
+2026-07-08T10:59:57 | INFO | Ctrl+C -> HẠ CÁNH TẠI CHỖ. (Ctrl+C lần nữa = TẮT MÁY KHẨN CẤP)
+2026-07-08T10:59:58 | INFO | Ctrl+C (2) -> TẮT MÁY KHẨN CẤP: disarm ngay, động cơ dừng.
+2026-07-08T11:02:29 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T11:02:29 | INFO | cạnh=10m cao=10m dừng=5s v=3.0 laps=1 | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T11:02:29 | INFO | confirmConnection OK
+2026-07-08T11:02:29 | INFO | Takeoff...
+2026-07-08T11:02:32 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T11:02:32 | INFO | -> A (lên 10m): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T11:02:36 | INFO |    A (lên 10m): TỚI (sai số 0.60 m) -> dừng 5s
+2026-07-08T11:02:41 | INFO | --- vòng 1 ---
+2026-07-08T11:02:41 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T11:02:45 | INFO |    B: TỚI (sai số 0.79 m) -> dừng 5s
+2026-07-08T11:02:50 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T11:02:54 | INFO |    C: TỚI (sai số 0.51 m) -> dừng 5s
+2026-07-08T11:02:59 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T11:03:04 | INFO |    D: TỚI (sai số 0.67 m) -> dừng 5s
+2026-07-08T11:03:09 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T11:03:13 | INFO |    A (đóng hình vuông): TỚI (sai số 0.66 m) -> dừng 5s
+2026-07-08T11:03:18 | INFO | Hạ cánh...
+2026-07-08T11:03:30 | INFO | Ctrl+C -> HẠ CÁNH TẠI CHỖ. (Ctrl+C lần nữa = TẮT MÁY KHẨN CẤP)
+2026-07-08T11:03:30 | INFO | Ctrl+C (2) -> TẮT MÁY KHẨN CẤP: disarm ngay, động cơ dừng.
+2026-07-08T11:06:15 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T11:06:15 | INFO | cạnh=10m cao=5m dừng=5s v=3.0 laps=vô hạn | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T11:06:15 | INFO | confirmConnection OK
+2026-07-08T11:06:15 | INFO | Takeoff...
+2026-07-08T11:06:19 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T11:06:19 | INFO | -> A (lên 5m): bay tới NED=(0.0,0.0,-5.0)
+2026-07-08T11:06:20 | INFO |    A (lên 5m): TỚI (sai số 0.77 m) -> dừng 5s
+2026-07-08T11:06:25 | INFO | --- vòng 1 ---
+2026-07-08T11:06:25 | INFO | -> B: bay tới NED=(10.0,0.0,-5.0)
+2026-07-08T11:06:29 | INFO |    B: TỚI (sai số 0.84 m) -> dừng 5s
+2026-07-08T11:06:34 | INFO | -> C: bay tới NED=(10.0,10.0,-5.0)
+2026-07-08T11:06:39 | INFO |    C: TỚI (sai số 0.92 m) -> dừng 5s
+2026-07-08T11:06:44 | INFO | -> D: bay tới NED=(0.0,10.0,-5.0)
+2026-07-08T11:06:48 | INFO |    D: TỚI (sai số 0.66 m) -> dừng 5s
+2026-07-08T11:06:53 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-5.0)
+2026-07-08T11:06:57 | INFO |    A (đóng hình vuông): TỚI (sai số 0.70 m) -> dừng 5s
+2026-07-08T11:07:02 | INFO | --- vòng 2 ---
+2026-07-08T11:07:02 | INFO | -> B: bay tới NED=(10.0,0.0,-5.0)
+2026-07-08T11:07:07 | INFO |    B: TỚI (sai số 0.68 m) -> dừng 5s
+2026-07-08T11:07:12 | INFO | -> C: bay tới NED=(10.0,10.0,-5.0)
+2026-07-08T11:07:16 | INFO |    C: TỚI (sai số 0.72 m) -> dừng 5s
+2026-07-08T11:07:21 | INFO | -> D: bay tới NED=(0.0,10.0,-5.0)
+2026-07-08T11:07:26 | INFO |    D: TỚI (sai số 0.75 m) -> dừng 5s
+2026-07-08T11:07:31 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-5.0)
+2026-07-08T11:07:35 | INFO |    A (đóng hình vuông): TỚI (sai số 0.67 m) -> dừng 5s
+2026-07-08T11:07:40 | INFO | --- vòng 3 ---
+2026-07-08T11:07:40 | INFO | -> B: bay tới NED=(10.0,0.0,-5.0)
+2026-07-08T11:07:42 | INFO | q -> DỪNG, bay về vị trí ban đầu A=(0.0,0.0,-5.0)...
+2026-07-08T11:07:44 | INFO | Hạ cánh...
+2026-07-08T11:07:45 | INFO | KẾT QUẢ: OK
+2026-07-08T11:08:28 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T11:08:28 | INFO | cạnh=20m cao=10m dừng=5s v=2.0 laps=1 | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T11:08:29 | INFO | confirmConnection OK
+2026-07-08T11:08:29 | INFO | Takeoff...
+2026-07-08T11:08:32 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T11:08:32 | INFO | -> A (lên 10m): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T11:08:37 | INFO |    A (lên 10m): TỚI (sai số 0.67 m) -> dừng 5s
+2026-07-08T11:08:42 | INFO | --- vòng 1 ---
+2026-07-08T11:08:42 | INFO | -> B: bay tới NED=(20.0,0.0,-10.0)
+2026-07-08T11:08:47 | INFO |    B: TIMEOUT (sai số 12.48 m) -> dừng 5s
+2026-07-08T11:08:52 | INFO | -> C: bay tới NED=(20.0,20.0,-10.0)
+2026-07-08T11:08:57 | INFO |    C: TIMEOUT (sai số 15.83 m) -> dừng 5s
+2026-07-08T11:09:02 | INFO | -> D: bay tới NED=(0.0,20.0,-10.0)
+2026-07-08T11:09:03 | INFO | q -> DỪNG, bay về vị trí ban đầu A=(0.0,0.0,-10.0)...
+2026-07-08T11:09:11 | INFO | Hạ cánh...
+2026-07-08T11:09:11 | INFO | KẾT QUẢ: OK
+2026-07-08T11:09:22 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T11:09:22 | INFO | cạnh=20m cao=10m dừng=5s v=2.0 laps=1 | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T11:09:22 | INFO | confirmConnection OK
+2026-07-08T11:09:22 | INFO | Takeoff...
+2026-07-08T11:09:26 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T11:09:26 | INFO | -> A (lên 10m): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T11:09:31 | INFO |    A (lên 10m): TỚI (sai số 0.89 m) -> dừng 5s
+2026-07-08T11:09:36 | INFO | --- vòng 1 ---
+2026-07-08T11:09:36 | INFO | -> B: bay tới NED=(20.0,0.0,-10.0)
+2026-07-08T11:09:47 | INFO |    B: TỚI (sai số 0.75 m) -> dừng 5s
+2026-07-08T11:09:52 | INFO | -> C: bay tới NED=(20.0,20.0,-10.0)
+2026-07-08T11:09:52 | INFO | q -> DỪNG, bay về vị trí ban đầu A=(0.0,0.0,-10.0)...
+2026-07-08T11:10:04 | INFO | Hạ cánh...
+2026-07-08T11:10:04 | INFO | KẾT QUẢ: OK
+2026-07-08T11:10:37 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T11:10:37 | INFO | cạnh=20m cao=10m dừng=5s v=2.0 laps=1 | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T11:10:38 | INFO | confirmConnection OK
+2026-07-08T11:10:38 | INFO | Takeoff...
+2026-07-08T11:10:41 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T11:10:41 | INFO | -> A (lên 10m): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T11:10:46 | INFO |    A (lên 10m): TỚI (sai số 1.18 m) -> dừng 5s
+2026-07-08T11:10:51 | INFO | --- vòng 1 ---
+2026-07-08T11:10:51 | INFO | -> B: bay tới NED=(20.0,0.0,-10.0)
+2026-07-08T11:11:03 | INFO |    B: TỚI (sai số 1.38 m) -> dừng 5s
+2026-07-08T11:11:08 | INFO | -> C: bay tới NED=(20.0,20.0,-10.0)
+2026-07-08T11:11:08 | INFO | q -> DỪNG, bay về vị trí ban đầu A=(0.0,0.0,-10.0)...
+2026-07-08T11:11:19 | INFO | Hạ cánh...
+2026-07-08T11:11:20 | INFO | KẾT QUẢ: OK
+2026-07-08T11:11:30 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T11:11:30 | INFO | cạnh=10m cao=10m dừng=5s v=2.0 laps=1 | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T11:11:30 | INFO | confirmConnection OK
+2026-07-08T11:11:30 | INFO | Takeoff...
+2026-07-08T11:11:34 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T11:11:34 | INFO | -> A (lên 10m): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T11:11:38 | INFO |    A (lên 10m): TỚI (sai số 1.34 m) -> dừng 5s
+2026-07-08T11:11:43 | INFO | --- vòng 1 ---
+2026-07-08T11:11:43 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T11:11:49 | INFO |    B: TỚI (sai số 1.40 m) -> dừng 5s
+2026-07-08T11:11:54 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T11:12:00 | INFO |    C: TỚI (sai số 1.28 m) -> dừng 5s
+2026-07-08T11:12:05 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T11:12:12 | INFO |    D: TỚI (sai số 1.26 m) -> dừng 5s
+2026-07-08T11:12:17 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T11:12:23 | INFO |    A (đóng hình vuông): TỚI (sai số 1.23 m) -> dừng 5s
+2026-07-08T11:12:28 | INFO | Hạ cánh...
+2026-07-08T11:13:21 | INFO | Ctrl+C -> HẠ CÁNH TẠI CHỖ. (Ctrl+C lần nữa = TẮT MÁY KHẨN CẤP)
+2026-07-08T11:13:22 | INFO | Ctrl+C (2) -> TẮT MÁY KHẨN CẤP: disarm ngay, động cơ dừng.
+2026-07-08T11:13:30 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T11:13:30 | INFO | cạnh=10m cao=10m dừng=0s v=2.0 laps=1 | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T11:13:30 | INFO | confirmConnection OK
+2026-07-08T11:13:30 | INFO | Takeoff...
+2026-07-08T11:13:33 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T11:13:33 | INFO | -> A (lên 10m): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T11:13:38 | INFO |    A (lên 10m): TỚI (sai số 1.39 m) -> dừng 0s
+2026-07-08T11:13:38 | INFO | --- vòng 1 ---
+2026-07-08T11:13:38 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T11:13:43 | INFO |    B: TỚI (sai số 1.38 m) -> dừng 0s
+2026-07-08T11:13:43 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T11:13:49 | INFO |    C: TỚI (sai số 1.44 m) -> dừng 0s
+2026-07-08T11:13:49 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T11:13:55 | INFO |    D: TỚI (sai số 1.42 m) -> dừng 0s
+2026-07-08T11:13:55 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T11:14:01 | INFO |    A (đóng hình vuông): TỚI (sai số 1.41 m) -> dừng 0s
+2026-07-08T11:14:01 | INFO | Hạ cánh...
+2026-07-08T11:14:01 | INFO | KẾT QUẢ: OK
+2026-07-08T11:14:25 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T11:14:25 | INFO | cạnh=10m cao=10m dừng=0s v=2.0 laps=vô hạn | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T11:14:25 | INFO | confirmConnection OK
+2026-07-08T11:14:25 | INFO | Takeoff...
+2026-07-08T11:14:29 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T11:14:29 | INFO | -> A (lên 10m): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T11:14:33 | INFO |    A (lên 10m): TỚI (sai số 1.43 m) -> dừng 0s
+2026-07-08T11:14:33 | INFO | --- vòng 1 ---
+2026-07-08T11:14:33 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T11:14:39 | INFO |    B: TỚI (sai số 1.43 m) -> dừng 0s
+2026-07-08T11:14:39 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T11:14:45 | INFO |    C: TỚI (sai số 1.41 m) -> dừng 0s
+2026-07-08T11:14:45 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T11:14:51 | INFO |    D: TỚI (sai số 1.45 m) -> dừng 0s
+2026-07-08T11:14:51 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T11:14:56 | INFO |    A (đóng hình vuông): TỚI (sai số 1.42 m) -> dừng 0s
+2026-07-08T11:14:56 | INFO | --- vòng 2 ---
+2026-07-08T11:14:56 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T11:15:02 | INFO |    B: TỚI (sai số 1.47 m) -> dừng 0s
+2026-07-08T11:15:02 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T11:15:08 | INFO |    C: TỚI (sai số 1.47 m) -> dừng 0s
+2026-07-08T11:15:08 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T11:15:14 | INFO |    D: TỚI (sai số 1.48 m) -> dừng 0s
+2026-07-08T11:15:14 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T11:15:20 | INFO |    A (đóng hình vuông): TỚI (sai số 1.40 m) -> dừng 0s
+2026-07-08T11:15:20 | INFO | --- vòng 3 ---
+2026-07-08T11:15:20 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T11:15:26 | INFO |    B: TỚI (sai số 1.42 m) -> dừng 0s
+2026-07-08T11:15:26 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T11:15:32 | INFO |    C: TỚI (sai số 1.42 m) -> dừng 0s
+2026-07-08T11:15:32 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T11:15:37 | INFO |    D: TỚI (sai số 1.45 m) -> dừng 0s
+2026-07-08T11:15:37 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T11:15:43 | INFO |    A (đóng hình vuông): TỚI (sai số 1.43 m) -> dừng 0s
+2026-07-08T11:15:43 | INFO | --- vòng 4 ---
+2026-07-08T11:15:43 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T11:15:49 | INFO |    B: TỚI (sai số 1.46 m) -> dừng 0s
+2026-07-08T11:15:49 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T11:15:55 | INFO |    C: TỚI (sai số 1.47 m) -> dừng 0s
+2026-07-08T11:15:55 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T11:16:01 | INFO |    D: TỚI (sai số 1.49 m) -> dừng 0s
+2026-07-08T11:16:01 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T11:16:31 | INFO |    A (đóng hình vuông): TIMEOUT (sai số 11.27 m) -> dừng 0s
+2026-07-08T11:16:31 | INFO | --- vòng 5 ---
+2026-07-08T11:16:31 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T11:16:33 | INFO | Ctrl+C -> HẠ CÁNH TẠI CHỖ. (Ctrl+C lần nữa = TẮT MÁY KHẨN CẤP)
+2026-07-08T11:16:38 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T11:16:38 | INFO | cạnh=10m cao=10m dừng=0s v=2.0 laps=vô hạn | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T11:16:38 | INFO | confirmConnection OK
+2026-07-08T11:16:38 | INFO | Takeoff...
+2026-07-08T11:16:41 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T11:16:41 | INFO | -> A (lên 10m): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T11:16:46 | INFO |    A (lên 10m): TỚI (sai số 1.42 m) -> dừng 0s
+2026-07-08T11:16:46 | INFO | --- vòng 1 ---
+2026-07-08T11:16:46 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T11:16:52 | INFO |    B: TỚI (sai số 1.19 m) -> dừng 0s
+2026-07-08T11:16:52 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T11:16:58 | INFO |    C: TỚI (sai số 1.21 m) -> dừng 0s
+2026-07-08T11:16:58 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T11:17:04 | INFO |    D: TỚI (sai số 1.18 m) -> dừng 0s
+2026-07-08T11:17:04 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T11:17:10 | INFO |    A (đóng hình vuông): TỚI (sai số 1.19 m) -> dừng 0s
+2026-07-08T11:17:10 | INFO | --- vòng 2 ---
+2026-07-08T11:17:10 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T11:17:16 | INFO |    B: TỚI (sai số 1.18 m) -> dừng 0s
+2026-07-08T11:17:16 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T11:17:22 | INFO |    C: TỚI (sai số 1.20 m) -> dừng 0s
+2026-07-08T11:17:22 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T11:17:28 | INFO |    D: TỚI (sai số 1.23 m) -> dừng 0s
+2026-07-08T11:17:28 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T11:17:34 | INFO |    A (đóng hình vuông): TỚI (sai số 1.20 m) -> dừng 0s
+2026-07-08T11:17:34 | INFO | --- vòng 3 ---
+2026-07-08T11:17:34 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T11:17:40 | INFO |    B: TỚI (sai số 1.18 m) -> dừng 0s
+2026-07-08T11:17:40 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T11:17:46 | INFO |    C: TỚI (sai số 1.23 m) -> dừng 0s
+2026-07-08T11:17:46 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T11:17:52 | INFO |    D: TỚI (sai số 1.21 m) -> dừng 0s
+2026-07-08T11:17:52 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T11:17:58 | INFO |    A (đóng hình vuông): TỚI (sai số 1.18 m) -> dừng 0s
+2026-07-08T11:17:58 | INFO | --- vòng 4 ---
+2026-07-08T11:17:58 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T11:18:04 | INFO |    B: TỚI (sai số 1.23 m) -> dừng 0s
+2026-07-08T11:18:04 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T11:18:10 | INFO |    C: TỚI (sai số 1.22 m) -> dừng 0s
+2026-07-08T11:18:10 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T11:18:16 | INFO |    D: TỚI (sai số 1.23 m) -> dừng 0s
+2026-07-08T11:18:16 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T11:18:22 | INFO |    A (đóng hình vuông): TỚI (sai số 1.21 m) -> dừng 0s
+2026-07-08T11:18:22 | INFO | --- vòng 5 ---
+2026-07-08T11:18:22 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T11:18:28 | INFO |    B: TỚI (sai số 1.19 m) -> dừng 0s
+2026-07-08T11:18:28 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T11:18:35 | INFO |    C: TỚI (sai số 1.19 m) -> dừng 0s
+2026-07-08T11:18:35 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T11:18:41 | INFO |    D: TỚI (sai số 1.18 m) -> dừng 0s
+2026-07-08T11:18:41 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T11:18:47 | INFO |    A (đóng hình vuông): TỚI (sai số 1.17 m) -> dừng 0s
+2026-07-08T11:18:47 | INFO | --- vòng 6 ---
+2026-07-08T11:18:47 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T11:18:53 | INFO |    B: TỚI (sai số 1.18 m) -> dừng 0s
+2026-07-08T11:18:53 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T11:18:59 | INFO |    C: TỚI (sai số 1.24 m) -> dừng 0s
+2026-07-08T11:18:59 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T11:19:05 | INFO |    D: TỚI (sai số 1.20 m) -> dừng 0s
+2026-07-08T11:19:05 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T11:19:11 | INFO |    A (đóng hình vuông): TỚI (sai số 1.17 m) -> dừng 0s
+2026-07-08T11:19:11 | INFO | --- vòng 7 ---
+2026-07-08T11:19:11 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T11:19:14 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T11:19:14 | INFO | cạnh=15m cao=10m dừng=0s v=2.0 laps=vô hạn | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T11:19:14 | INFO | confirmConnection OK
+2026-07-08T11:19:14 | INFO | Takeoff...
+2026-07-08T11:19:14 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T11:19:14 | INFO | -> A (lên 10m): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T11:19:18 | INFO |    A (lên 10m): TỚI (sai số 1.39 m) -> dừng 0s
+2026-07-08T11:19:18 | INFO | --- vòng 1 ---
+2026-07-08T11:19:18 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-08T11:19:24 | INFO |    B: TỚI (sai số 1.37 m) -> dừng 0s
+2026-07-08T11:19:24 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T11:19:30 | INFO |    C: TỚI (sai số 1.41 m) -> dừng 0s
+2026-07-08T11:19:30 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T11:19:31 | INFO | Ctrl+C -> HẠ CÁNH TẠI CHỖ. (Ctrl+C lần nữa = TẮT MÁY KHẨN CẤP)
+2026-07-08T11:19:32 | INFO | Ctrl+C (2) -> TẮT MÁY KHẨN CẤP: disarm ngay, động cơ dừng.
+2026-07-08T11:19:36 | INFO | Ctrl+C -> HẠ CÁNH TẠI CHỖ. (Ctrl+C lần nữa = TẮT MÁY KHẨN CẤP)
+2026-07-08T11:19:36 | INFO | Ctrl+C (2) -> TẮT MÁY KHẨN CẤP: disarm ngay, động cơ dừng.
+2026-07-08T11:21:15 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T11:21:15 | INFO | cạnh=20m cao=10m dừng=0s v=2.0 laps=vô hạn | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T11:21:15 | INFO | confirmConnection OK
+2026-07-08T11:21:15 | INFO | Takeoff...
+2026-07-08T11:21:18 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T11:21:18 | INFO | -> A (lên 10m): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T11:21:21 | INFO | Ctrl+C -> HẠ CÁNH TẠI CHỖ. (Ctrl+C lần nữa = TẮT MÁY KHẨN CẤP)
+2026-07-08T11:21:21 | INFO | Ctrl+C (2) -> TẮT MÁY KHẨN CẤP: disarm ngay, động cơ dừng.
+2026-07-08T11:21:26 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T11:21:26 | INFO | cạnh=10m cao=10m dừng=0s v=2.0 laps=vô hạn | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T11:21:26 | INFO | confirmConnection OK
+2026-07-08T11:21:26 | INFO | Takeoff...
+2026-07-08T11:21:27 | INFO | Ctrl+C -> HẠ CÁNH TẠI CHỖ. (Ctrl+C lần nữa = TẮT MÁY KHẨN CẤP)
+2026-07-08T11:21:27 | INFO | Ctrl+C (2) -> TẮT MÁY KHẨN CẤP: disarm ngay, động cơ dừng.
+2026-07-08T11:21:33 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T11:21:33 | INFO | cạnh=15m cao=10m dừng=0s v=2.0 laps=vô hạn | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T11:21:33 | INFO | confirmConnection OK
+2026-07-08T11:21:33 | INFO | Takeoff...
+2026-07-08T11:21:37 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T11:21:37 | INFO | -> A (lên 10m): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T11:21:42 | INFO |    A (lên 10m): TỚI (sai số 1.17 m) -> dừng 0s
+2026-07-08T11:21:42 | INFO | --- vòng 1 ---
+2026-07-08T11:21:42 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-08T11:21:51 | INFO |    B: TỚI (sai số 1.31 m) -> dừng 0s
+2026-07-08T11:21:51 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-08T11:22:00 | INFO |    C: TỚI (sai số 1.15 m) -> dừng 0s
+2026-07-08T11:22:00 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-08T11:22:08 | INFO |    D: TỚI (sai số 1.47 m) -> dừng 0s
+2026-07-08T11:22:08 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T11:22:17 | INFO |    A (đóng hình vuông): TỚI (sai số 1.41 m) -> dừng 0s
+2026-07-08T11:22:17 | INFO | --- vòng 2 ---
+2026-07-08T11:22:17 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-08T11:22:26 | INFO |    B: TỚI (sai số 1.45 m) -> dừng 0s
+2026-07-08T11:22:26 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-08T11:22:34 | INFO |    C: TỚI (sai số 1.46 m) -> dừng 0s
+2026-07-08T11:22:34 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-08T11:22:43 | INFO |    D: TỚI (sai số 1.44 m) -> dừng 0s
+2026-07-08T11:22:43 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T11:22:52 | INFO |    A (đóng hình vuông): TỚI (sai số 1.38 m) -> dừng 0s
+2026-07-08T11:22:52 | INFO | --- vòng 3 ---
+2026-07-08T11:22:52 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-08T11:23:00 | INFO |    B: TỚI (sai số 1.45 m) -> dừng 0s
+2026-07-08T11:23:00 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-08T11:23:09 | INFO |    C: TỚI (sai số 1.48 m) -> dừng 0s
+2026-07-08T11:23:09 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-08T11:23:14 | INFO | Ctrl+C -> HẠ CÁNH TẠI CHỖ. (Ctrl+C lần nữa = TẮT MÁY KHẨN CẤP)
+2026-07-08T14:06:59 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T14:06:59 | INFO | cạnh=15m cao=10m dừng=0s v=2.0 laps=vô hạn | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T14:06:59 | INFO | confirmConnection OK
+2026-07-08T14:06:59 | INFO | Takeoff...
+2026-07-08T14:07:03 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T14:07:03 | INFO | -> A (lên 10m): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T14:07:07 | INFO |    A (lên 10m): TỚI (sai số 1.28 m) -> dừng 0s
+2026-07-08T14:07:07 | INFO | --- vòng 1 ---
+2026-07-08T14:07:07 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-08T14:07:16 | INFO |    B: TỚI (sai số 1.29 m) -> dừng 0s
+2026-07-08T14:07:16 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-08T14:07:24 | INFO |    C: TỚI (sai số 1.39 m) -> dừng 0s
+2026-07-08T14:07:24 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-08T14:07:33 | INFO |    D: TỚI (sai số 1.40 m) -> dừng 0s
+2026-07-08T14:07:33 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T14:07:42 | INFO |    A (đóng hình vuông): TỚI (sai số 1.42 m) -> dừng 0s
+2026-07-08T14:07:42 | INFO | --- vòng 2 ---
+2026-07-08T14:07:42 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-08T14:07:50 | INFO |    B: TỚI (sai số 1.38 m) -> dừng 0s
+2026-07-08T14:07:50 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-08T14:07:59 | INFO |    C: TỚI (sai số 1.17 m) -> dừng 0s
+2026-07-08T14:07:59 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-08T14:08:08 | INFO |    D: TỚI (sai số 1.20 m) -> dừng 0s
+2026-07-08T14:08:08 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T14:08:17 | INFO |    A (đóng hình vuông): TỚI (sai số 1.50 m) -> dừng 0s
+2026-07-08T14:08:17 | INFO | --- vòng 3 ---
+2026-07-08T14:08:17 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-08T14:08:25 | INFO |    B: TỚI (sai số 1.47 m) -> dừng 0s
+2026-07-08T14:08:25 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-08T14:08:34 | INFO |    C: TỚI (sai số 1.26 m) -> dừng 0s
+2026-07-08T14:08:34 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-08T14:08:43 | INFO |    D: TỚI (sai số 1.23 m) -> dừng 0s
+2026-07-08T14:08:43 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T14:08:52 | INFO |    A (đóng hình vuông): TỚI (sai số 1.41 m) -> dừng 0s
+2026-07-08T14:08:52 | INFO | --- vòng 4 ---
+2026-07-08T14:08:52 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-08T14:09:00 | INFO |    B: TỚI (sai số 1.40 m) -> dừng 0s
+2026-07-08T14:09:00 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-08T14:09:09 | INFO |    C: TỚI (sai số 1.17 m) -> dừng 0s
+2026-07-08T14:09:09 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-08T14:09:14 | INFO | Ctrl+C -> HẠ CÁNH TẠI CHỖ. (Ctrl+C lần nữa = TẮT MÁY KHẨN CẤP)
+2026-07-08T14:09:17 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T14:09:17 | INFO | cạnh=15m cao=10m dừng=0s v=2.0 laps=vô hạn | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T14:09:17 | INFO | confirmConnection OK
+2026-07-08T14:09:17 | INFO | Takeoff...
+2026-07-08T14:09:20 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T14:09:20 | INFO | -> A (lên 10m): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T14:09:34 | INFO |    A (lên 10m): TỚI (sai số 1.48 m) -> dừng 0s
+2026-07-08T14:09:34 | INFO | --- vòng 1 ---
+2026-07-08T14:09:34 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-08T14:09:43 | INFO |    B: TỚI (sai số 1.16 m) -> dừng 0s
+2026-07-08T14:09:43 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-08T14:09:52 | INFO |    C: TỚI (sai số 1.19 m) -> dừng 0s
+2026-07-08T14:09:52 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-08T14:10:00 | INFO |    D: TỚI (sai số 1.49 m) -> dừng 0s
+2026-07-08T14:10:00 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T14:10:09 | INFO |    A (đóng hình vuông): TỚI (sai số 1.40 m) -> dừng 0s
+2026-07-08T14:10:09 | INFO | --- vòng 2 ---
+2026-07-08T14:10:09 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-08T14:10:18 | INFO |    B: TỚI (sai số 1.40 m) -> dừng 0s
+2026-07-08T14:10:18 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-08T14:10:26 | INFO |    C: TỚI (sai số 1.18 m) -> dừng 0s
+2026-07-08T14:10:26 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-08T14:10:35 | INFO |    D: TỚI (sai số 1.18 m) -> dừng 0s
+2026-07-08T14:10:35 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T14:10:44 | INFO |    A (đóng hình vuông): TỚI (sai số 1.48 m) -> dừng 0s
+2026-07-08T14:10:44 | INFO | --- vòng 3 ---
+2026-07-08T14:10:44 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-08T14:10:50 | INFO | q -> DỪNG, bay về vị trí ban đầu A=(0.0,0.0,-10.0)...
+2026-07-08T14:10:56 | INFO | Hạ cánh...
+2026-07-08T14:10:56 | INFO | KẾT QUẢ: OK
+2026-07-08T14:14:30 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T14:14:30 | INFO | cạnh=15m cao=10m dừng=0s v=2.0 laps=vô hạn | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T14:14:30 | INFO | confirmConnection OK
+2026-07-08T14:14:30 | INFO | Takeoff...
+2026-07-08T14:14:34 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T14:14:34 | INFO | -> A (lên 10m): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T14:14:38 | INFO |    A (lên 10m): TỚI (sai số 1.37 m) -> dừng 0s
+2026-07-08T14:14:38 | INFO | --- vòng 1 ---
+2026-07-08T14:14:38 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-08T14:14:47 | INFO |    B: TỚI (sai số 1.42 m) -> dừng 0s
+2026-07-08T14:14:47 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-08T14:14:55 | INFO |    C: TỚI (sai số 1.40 m) -> dừng 0s
+2026-07-08T14:14:55 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-08T14:15:04 | INFO |    D: TỚI (sai số 1.44 m) -> dừng 0s
+2026-07-08T14:15:04 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T14:15:11 | INFO | Ctrl+C -> HẠ CÁNH TẠI CHỖ. (Ctrl+C lần nữa = TẮT MÁY KHẨN CẤP)
+2026-07-08T16:29:02 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T16:29:02 | INFO | cạnh=10m cao=10m dừng=0s v=2.0 laps=vô hạn | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T16:29:02 | INFO | confirmConnection OK
+2026-07-08T16:29:02 | INFO | Takeoff...
+2026-07-08T16:29:06 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T16:29:06 | INFO | -> A (lên 10m): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T16:29:10 | INFO |    A (lên 10m): TỚI (sai số 1.30 m) -> dừng 0s
+2026-07-08T16:29:10 | INFO | --- vòng 1 ---
+2026-07-08T16:29:10 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T16:29:16 | INFO |    B: TỚI (sai số 1.40 m) -> dừng 0s
+2026-07-08T16:29:16 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T16:29:22 | INFO |    C: TỚI (sai số 1.14 m) -> dừng 0s
+2026-07-08T16:29:22 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T16:29:52 | INFO |    D: TIMEOUT (sai số 13.35 m) -> dừng 0s
+2026-07-08T16:29:52 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T16:30:00 | INFO | Ctrl+C -> HẠ CÁNH TẠI CHỖ. (Ctrl+C lần nữa = TẮT MÁY KHẨN CẤP)
+2026-07-08T16:30:04 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T16:30:04 | INFO | cạnh=10m cao=10m dừng=0s v=2.0 laps=vô hạn | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T16:30:04 | INFO | confirmConnection OK
+2026-07-08T16:30:04 | INFO | Takeoff...
+2026-07-08T16:30:07 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T16:30:07 | INFO | -> A (lên 10m): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T16:30:16 | INFO |    A (lên 10m): TỚI (sai số 1.26 m) -> dừng 0s
+2026-07-08T16:30:16 | INFO | --- vòng 1 ---
+2026-07-08T16:30:16 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T16:30:46 | INFO |    B: TIMEOUT (sai số 11.81 m) -> dừng 0s
+2026-07-08T16:30:46 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T16:31:00 | INFO | Ctrl+C -> HẠ CÁNH TẠI CHỖ. (Ctrl+C lần nữa = TẮT MÁY KHẨN CẤP)
+2026-07-08T16:31:02 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T16:31:02 | INFO | cạnh=10m cao=10m dừng=0s v=2.0 laps=vô hạn | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T16:31:02 | INFO | confirmConnection OK
+2026-07-08T16:31:02 | INFO | Takeoff...
+2026-07-08T16:31:06 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T16:31:06 | INFO | -> A (lên 10m): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T16:31:11 | INFO |    A (lên 10m): TỚI (sai số 1.13 m) -> dừng 0s
+2026-07-08T16:31:11 | INFO | --- vòng 1 ---
+2026-07-08T16:31:11 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T16:31:17 | INFO |    B: TỚI (sai số 1.24 m) -> dừng 0s
+2026-07-08T16:31:17 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T16:31:23 | INFO |    C: TỚI (sai số 1.15 m) -> dừng 0s
+2026-07-08T16:31:23 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T16:31:29 | INFO |    D: TỚI (sai số 1.19 m) -> dừng 0s
+2026-07-08T16:31:29 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T16:31:35 | INFO |    A (đóng hình vuông): TỚI (sai số 1.21 m) -> dừng 0s
+2026-07-08T16:31:35 | INFO | --- vòng 2 ---
+2026-07-08T16:31:35 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T16:31:41 | INFO |    B: TỚI (sai số 1.17 m) -> dừng 0s
+2026-07-08T16:31:41 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T16:31:47 | INFO |    C: TỚI (sai số 1.25 m) -> dừng 0s
+2026-07-08T16:31:47 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T16:31:53 | INFO |    D: TỚI (sai số 1.22 m) -> dừng 0s
+2026-07-08T16:31:53 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T16:31:59 | INFO |    A (đóng hình vuông): TỚI (sai số 1.21 m) -> dừng 0s
+2026-07-08T16:31:59 | INFO | --- vòng 3 ---
+2026-07-08T16:31:59 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T16:32:05 | INFO |    B: TỚI (sai số 1.47 m) -> dừng 0s
+2026-07-08T16:32:05 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T16:32:11 | INFO |    C: TỚI (sai số 1.18 m) -> dừng 0s
+2026-07-08T16:32:11 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T16:32:17 | INFO |    D: TỚI (sai số 1.23 m) -> dừng 0s
+2026-07-08T16:32:17 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T16:32:23 | INFO |    A (đóng hình vuông): TỚI (sai số 1.19 m) -> dừng 0s
+2026-07-08T16:32:23 | INFO | --- vòng 4 ---
+2026-07-08T16:32:23 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T16:32:29 | INFO |    B: TỚI (sai số 1.19 m) -> dừng 0s
+2026-07-08T16:32:29 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T16:32:36 | INFO |    C: TỚI (sai số 1.24 m) -> dừng 0s
+2026-07-08T16:32:36 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T16:32:42 | INFO |    D: TỚI (sai số 1.27 m) -> dừng 0s
+2026-07-08T16:32:42 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T16:32:48 | INFO |    A (đóng hình vuông): TỚI (sai số 1.20 m) -> dừng 0s
+2026-07-08T16:32:48 | INFO | --- vòng 5 ---
+2026-07-08T16:32:48 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T16:32:54 | INFO |    B: TỚI (sai số 1.22 m) -> dừng 0s
+2026-07-08T16:32:54 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T16:33:00 | INFO |    C: TỚI (sai số 1.22 m) -> dừng 0s
+2026-07-08T16:33:00 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T16:33:06 | INFO |    D: TỚI (sai số 1.21 m) -> dừng 0s
+2026-07-08T16:33:06 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T16:33:12 | INFO |    A (đóng hình vuông): TỚI (sai số 1.22 m) -> dừng 0s
+2026-07-08T16:33:12 | INFO | --- vòng 6 ---
+2026-07-08T16:33:12 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T16:33:18 | INFO |    B: TỚI (sai số 1.17 m) -> dừng 0s
+2026-07-08T16:33:18 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T16:33:24 | INFO |    C: TỚI (sai số 1.21 m) -> dừng 0s
+2026-07-08T16:33:24 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T16:33:29 | ERROR | LỖI (TransportError): Retry connection over the limit
+2026-07-08T16:43:53 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T16:43:53 | INFO | cạnh=10m cao=10m dừng=0s v=2.0 laps=vô hạn | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T16:43:53 | INFO | confirmConnection OK
+2026-07-08T16:43:53 | INFO | Takeoff...
+2026-07-08T16:43:57 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T16:43:57 | INFO | -> A (lên 10m): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T16:44:01 | INFO |    A (lên 10m): TỚI (sai số 1.31 m) -> dừng 0s
+2026-07-08T16:44:01 | INFO | --- vòng 1 ---
+2026-07-08T16:44:01 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T16:44:07 | INFO |    B: TỚI (sai số 1.42 m) -> dừng 0s
+2026-07-08T16:44:07 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T16:44:12 | INFO |    C: TỚI (sai số 1.48 m) -> dừng 0s
+2026-07-08T16:44:12 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T16:44:18 | INFO |    D: TỚI (sai số 1.43 m) -> dừng 0s
+2026-07-08T16:44:18 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T16:44:24 | INFO |    A (đóng hình vuông): TỚI (sai số 1.46 m) -> dừng 0s
+2026-07-08T16:44:24 | INFO | --- vòng 2 ---
+2026-07-08T16:44:24 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T16:44:30 | INFO |    B: TỚI (sai số 1.17 m) -> dừng 0s
+2026-07-08T16:44:30 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T16:44:36 | INFO |    C: TỚI (sai số 1.28 m) -> dừng 0s
+2026-07-08T16:44:36 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T16:44:42 | INFO |    D: TỚI (sai số 1.24 m) -> dừng 0s
+2026-07-08T16:44:42 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T16:44:48 | INFO |    A (đóng hình vuông): TỚI (sai số 1.41 m) -> dừng 0s
+2026-07-08T16:44:48 | INFO | --- vòng 3 ---
+2026-07-08T16:44:48 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T16:44:54 | INFO |    B: TỚI (sai số 1.21 m) -> dừng 0s
+2026-07-08T16:44:54 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T16:45:00 | INFO |    C: TỚI (sai số 1.22 m) -> dừng 0s
+2026-07-08T16:45:00 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T16:45:06 | INFO |    D: TỚI (sai số 1.20 m) -> dừng 0s
+2026-07-08T16:45:06 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T16:45:12 | INFO |    A (đóng hình vuông): TỚI (sai số 1.22 m) -> dừng 0s
+2026-07-08T16:45:12 | INFO | --- vòng 4 ---
+2026-07-08T16:45:12 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T16:45:18 | INFO |    B: TỚI (sai số 1.17 m) -> dừng 0s
+2026-07-08T16:45:18 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T16:45:24 | INFO | Ctrl+C -> HẠ CÁNH TẠI CHỖ. (Ctrl+C lần nữa = TẮT MÁY KHẨN CẤP)
+2026-07-08T16:45:31 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T16:45:31 | INFO | cạnh=10m cao=20m dừng=0s v=2.0 laps=vô hạn | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T16:45:31 | INFO | confirmConnection OK
+2026-07-08T16:45:31 | INFO | Takeoff...
+2026-07-08T16:45:35 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T16:45:35 | INFO | -> A (lên 20m): bay tới NED=(0.0,0.0,-20.0)
+2026-07-08T16:45:48 | INFO |    A (lên 20m): TỚI (sai số 1.19 m) -> dừng 0s
+2026-07-08T16:45:48 | INFO | --- vòng 1 ---
+2026-07-08T16:45:48 | INFO | -> B: bay tới NED=(10.0,0.0,-20.0)
+2026-07-08T16:45:54 | INFO |    B: TỚI (sai số 1.39 m) -> dừng 0s
+2026-07-08T16:45:54 | INFO | -> C: bay tới NED=(10.0,10.0,-20.0)
+2026-07-08T16:46:00 | INFO |    C: TỚI (sai số 1.15 m) -> dừng 0s
+2026-07-08T16:46:00 | INFO | -> D: bay tới NED=(0.0,10.0,-20.0)
+2026-07-08T16:46:05 | INFO |    D: TỚI (sai số 1.44 m) -> dừng 0s
+2026-07-08T16:46:05 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-20.0)
+2026-07-08T16:46:12 | INFO |    A (đóng hình vuông): TỚI (sai số 1.26 m) -> dừng 0s
+2026-07-08T16:46:12 | INFO | --- vòng 2 ---
+2026-07-08T16:46:12 | INFO | -> B: bay tới NED=(10.0,0.0,-20.0)
+2026-07-08T16:46:18 | INFO |    B: TỚI (sai số 1.18 m) -> dừng 0s
+2026-07-08T16:46:18 | INFO | -> C: bay tới NED=(10.0,10.0,-20.0)
+2026-07-08T16:46:23 | INFO |    C: TỚI (sai số 1.46 m) -> dừng 0s
+2026-07-08T16:46:23 | INFO | -> D: bay tới NED=(0.0,10.0,-20.0)
+2026-07-08T16:46:29 | INFO |    D: TỚI (sai số 1.37 m) -> dừng 0s
+2026-07-08T16:46:29 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-20.0)
+2026-07-08T16:46:35 | INFO |    A (đóng hình vuông): TỚI (sai số 1.43 m) -> dừng 0s
+2026-07-08T16:46:35 | INFO | --- vòng 3 ---
+2026-07-08T16:46:35 | INFO | -> B: bay tới NED=(10.0,0.0,-20.0)
+2026-07-08T16:46:41 | INFO |    B: TỚI (sai số 1.38 m) -> dừng 0s
+2026-07-08T16:46:41 | INFO | -> C: bay tới NED=(10.0,10.0,-20.0)
+2026-07-08T16:46:47 | INFO |    C: TỚI (sai số 1.42 m) -> dừng 0s
+2026-07-08T16:46:47 | INFO | -> D: bay tới NED=(0.0,10.0,-20.0)
+2026-07-08T16:46:53 | INFO |    D: TỚI (sai số 1.39 m) -> dừng 0s
+2026-07-08T16:46:53 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-20.0)
+2026-07-08T16:46:58 | INFO |    A (đóng hình vuông): TỚI (sai số 1.44 m) -> dừng 0s
+2026-07-08T16:46:58 | INFO | --- vòng 4 ---
+2026-07-08T16:46:58 | INFO | -> B: bay tới NED=(10.0,0.0,-20.0)
+2026-07-08T16:47:04 | INFO |    B: TỚI (sai số 1.41 m) -> dừng 0s
+2026-07-08T16:47:04 | INFO | -> C: bay tới NED=(10.0,10.0,-20.0)
+2026-07-08T16:47:10 | INFO |    C: TỚI (sai số 1.40 m) -> dừng 0s
+2026-07-08T16:47:10 | INFO | -> D: bay tới NED=(0.0,10.0,-20.0)
+2026-07-08T16:47:16 | INFO |    D: TỚI (sai số 1.37 m) -> dừng 0s
+2026-07-08T16:47:16 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-20.0)
+2026-07-08T16:47:22 | INFO |    A (đóng hình vuông): TỚI (sai số 1.39 m) -> dừng 0s
+2026-07-08T16:47:22 | INFO | --- vòng 5 ---
+2026-07-08T16:47:22 | INFO | -> B: bay tới NED=(10.0,0.0,-20.0)
+2026-07-08T16:47:28 | INFO |    B: TỚI (sai số 1.39 m) -> dừng 0s
+2026-07-08T16:47:28 | INFO | -> C: bay tới NED=(10.0,10.0,-20.0)
+2026-07-08T16:47:31 | INFO | Ctrl+C -> HẠ CÁNH TẠI CHỖ. (Ctrl+C lần nữa = TẮT MÁY KHẨN CẤP)
+2026-07-08T16:47:43 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T16:47:43 | INFO | cạnh=10m cao=45m dừng=0s v=2.0 laps=vô hạn | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T16:47:43 | INFO | confirmConnection OK
+2026-07-08T16:47:43 | INFO | Takeoff...
+2026-07-08T16:47:47 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T16:47:47 | INFO | -> A (lên 45m): bay tới NED=(0.0,0.0,-45.0)
+2026-07-08T16:48:10 | INFO |    A (lên 45m): TỚI (sai số 1.13 m) -> dừng 0s
+2026-07-08T16:48:10 | INFO | --- vòng 1 ---
+2026-07-08T16:48:10 | INFO | -> B: bay tới NED=(10.0,0.0,-45.0)
+2026-07-08T16:48:16 | INFO |    B: TỚI (sai số 1.20 m) -> dừng 0s
+2026-07-08T16:48:16 | INFO | -> C: bay tới NED=(10.0,10.0,-45.0)
+2026-07-08T16:48:22 | INFO |    C: TỚI (sai số 1.17 m) -> dừng 0s
+2026-07-08T16:48:22 | INFO | -> D: bay tới NED=(0.0,10.0,-45.0)
+2026-07-08T16:48:28 | INFO |    D: TỚI (sai số 1.18 m) -> dừng 0s
+2026-07-08T16:48:28 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-45.0)
+2026-07-08T16:48:33 | INFO |    A (đóng hình vuông): TỚI (sai số 1.23 m) -> dừng 0s
+2026-07-08T16:48:33 | INFO | --- vòng 2 ---
+2026-07-08T16:48:33 | INFO | -> B: bay tới NED=(10.0,0.0,-45.0)
+2026-07-08T16:48:39 | INFO |    B: TỚI (sai số 1.23 m) -> dừng 0s
+2026-07-08T16:48:39 | INFO | -> C: bay tới NED=(10.0,10.0,-45.0)
+2026-07-08T16:48:45 | INFO |    C: TỚI (sai số 1.25 m) -> dừng 0s
+2026-07-08T16:48:45 | INFO | -> D: bay tới NED=(0.0,10.0,-45.0)
+2026-07-08T16:48:51 | INFO |    D: TỚI (sai số 1.27 m) -> dừng 0s
+2026-07-08T16:48:51 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-45.0)
+2026-07-08T16:48:57 | INFO |    A (đóng hình vuông): TỚI (sai số 1.24 m) -> dừng 0s
+2026-07-08T16:48:57 | INFO | --- vòng 3 ---
+2026-07-08T16:48:57 | INFO | -> B: bay tới NED=(10.0,0.0,-45.0)
+2026-07-08T16:49:03 | INFO |    B: TỚI (sai số 1.23 m) -> dừng 0s
+2026-07-08T16:49:03 | INFO | -> C: bay tới NED=(10.0,10.0,-45.0)
+2026-07-08T16:49:08 | INFO |    C: TỚI (sai số 1.23 m) -> dừng 0s
+2026-07-08T16:49:08 | INFO | -> D: bay tới NED=(0.0,10.0,-45.0)
+2026-07-08T16:49:14 | INFO |    D: TỚI (sai số 1.23 m) -> dừng 0s
+2026-07-08T16:49:14 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-45.0)
+2026-07-08T16:49:20 | INFO |    A (đóng hình vuông): TỚI (sai số 1.26 m) -> dừng 0s
+2026-07-08T16:49:20 | INFO | --- vòng 4 ---
+2026-07-08T16:49:20 | INFO | -> B: bay tới NED=(10.0,0.0,-45.0)
+2026-07-08T16:49:33 | ERROR | LỖI (TransportError): Retry connection over the limit
+2026-07-08T17:00:15 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T17:00:15 | INFO | cạnh=10m cao=10m dừng=0s v=2.0 laps=vô hạn | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T17:00:15 | INFO | confirmConnection OK
+2026-07-08T17:00:15 | INFO | Takeoff...
+2026-07-08T17:00:19 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T17:00:19 | INFO | -> A (lên 10m): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T17:00:23 | INFO |    A (lên 10m): TỚI (sai số 1.35 m) -> dừng 0s
+2026-07-08T17:00:23 | INFO | --- vòng 1 ---
+2026-07-08T17:00:23 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T17:00:29 | INFO |    B: TỚI (sai số 1.45 m) -> dừng 0s
+2026-07-08T17:00:29 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T17:00:35 | INFO |    C: TỚI (sai số 1.21 m) -> dừng 0s
+2026-07-08T17:00:35 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T17:00:41 | INFO |    D: TỚI (sai số 1.25 m) -> dừng 0s
+2026-07-08T17:00:41 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T17:00:47 | INFO |    A (đóng hình vuông): TỚI (sai số 1.23 m) -> dừng 0s
+2026-07-08T17:00:47 | INFO | --- vòng 2 ---
+2026-07-08T17:00:47 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T17:00:53 | INFO |    B: TỚI (sai số 1.18 m) -> dừng 0s
+2026-07-08T17:00:53 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T17:00:59 | INFO |    C: TỚI (sai số 1.26 m) -> dừng 0s
+2026-07-08T17:00:59 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T17:01:05 | INFO |    D: TỚI (sai số 1.22 m) -> dừng 0s
+2026-07-08T17:01:05 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T17:01:11 | INFO |    A (đóng hình vuông): TỚI (sai số 1.24 m) -> dừng 0s
+2026-07-08T17:01:11 | INFO | --- vòng 3 ---
+2026-07-08T17:01:11 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T17:01:17 | INFO |    B: TỚI (sai số 1.19 m) -> dừng 0s
+2026-07-08T17:01:17 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T17:01:23 | INFO |    C: TỚI (sai số 1.25 m) -> dừng 0s
+2026-07-08T17:01:23 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T17:01:29 | INFO |    D: TỚI (sai số 1.16 m) -> dừng 0s
+2026-07-08T17:01:29 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T17:01:35 | INFO |    A (đóng hình vuông): TỚI (sai số 1.34 m) -> dừng 0s
+2026-07-08T17:01:35 | INFO | --- vòng 4 ---
+2026-07-08T17:01:35 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T17:01:41 | INFO |    B: TỚI (sai số 1.45 m) -> dừng 0s
+2026-07-08T17:01:41 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T17:01:47 | INFO |    C: TỚI (sai số 1.47 m) -> dừng 0s
+2026-07-08T17:01:47 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T17:01:53 | INFO |    D: TỚI (sai số 1.44 m) -> dừng 0s
+2026-07-08T17:01:53 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T17:01:59 | INFO |    A (đóng hình vuông): TỚI (sai số 1.22 m) -> dừng 0s
+2026-07-08T17:01:59 | INFO | --- vòng 5 ---
+2026-07-08T17:01:59 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T17:02:05 | INFO |    B: TỚI (sai số 1.24 m) -> dừng 0s
+2026-07-08T17:02:05 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T17:02:11 | INFO |    C: TỚI (sai số 1.23 m) -> dừng 0s
+2026-07-08T17:02:11 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T17:02:17 | INFO |    D: TỚI (sai số 1.24 m) -> dừng 0s
+2026-07-08T17:02:17 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T17:02:23 | INFO |    A (đóng hình vuông): TỚI (sai số 1.21 m) -> dừng 0s
+2026-07-08T17:02:23 | INFO | --- vòng 6 ---
+2026-07-08T17:02:23 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T17:02:29 | INFO |    B: TỚI (sai số 1.20 m) -> dừng 0s
+2026-07-08T17:02:29 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T17:02:35 | INFO |    C: TỚI (sai số 1.25 m) -> dừng 0s
+2026-07-08T17:02:35 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T17:02:40 | INFO | Ctrl+C -> HẠ CÁNH TẠI CHỖ. (Ctrl+C lần nữa = TẮT MÁY KHẨN CẤP)
+2026-07-08T17:02:47 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T17:02:47 | INFO | cạnh=10m cao=20m dừng=0s v=2.0 laps=vô hạn | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T17:02:47 | INFO | confirmConnection OK
+2026-07-08T17:02:47 | INFO | Takeoff...
+2026-07-08T17:02:50 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T17:02:50 | INFO | -> A (lên 20m): bay tới NED=(0.0,0.0,-20.0)
+2026-07-08T17:03:02 | INFO |    A (lên 20m): TỚI (sai số 1.19 m) -> dừng 0s
+2026-07-08T17:03:02 | INFO | --- vòng 1 ---
+2026-07-08T17:03:02 | INFO | -> B: bay tới NED=(10.0,0.0,-20.0)
+2026-07-08T17:03:07 | INFO |    B: TỚI (sai số 1.28 m) -> dừng 0s
+2026-07-08T17:03:07 | INFO | -> C: bay tới NED=(10.0,10.0,-20.0)
+2026-07-08T17:03:13 | INFO |    C: TỚI (sai số 1.24 m) -> dừng 0s
+2026-07-08T17:03:13 | INFO | -> D: bay tới NED=(0.0,10.0,-20.0)
+2026-07-08T17:03:19 | INFO |    D: TỚI (sai số 1.39 m) -> dừng 0s
+2026-07-08T17:03:19 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-20.0)
+2026-07-08T17:03:25 | INFO |    A (đóng hình vuông): TỚI (sai số 1.43 m) -> dừng 0s
+2026-07-08T17:03:25 | INFO | --- vòng 2 ---
+2026-07-08T17:03:25 | INFO | -> B: bay tới NED=(10.0,0.0,-20.0)
+2026-07-08T17:03:31 | INFO |    B: TỚI (sai số 1.40 m) -> dừng 0s
+2026-07-08T17:03:31 | INFO | -> C: bay tới NED=(10.0,10.0,-20.0)
+2026-07-08T17:03:37 | INFO |    C: TỚI (sai số 1.43 m) -> dừng 0s
+2026-07-08T17:03:37 | INFO | -> D: bay tới NED=(0.0,10.0,-20.0)
+2026-07-08T17:03:42 | INFO |    D: TỚI (sai số 1.40 m) -> dừng 0s
+2026-07-08T17:03:42 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-20.0)
+2026-07-08T17:03:48 | INFO |    A (đóng hình vuông): TỚI (sai số 1.45 m) -> dừng 0s
+2026-07-08T17:03:48 | INFO | --- vòng 3 ---
+2026-07-08T17:03:48 | INFO | -> B: bay tới NED=(10.0,0.0,-20.0)
+2026-07-08T17:03:54 | INFO |    B: TỚI (sai số 1.47 m) -> dừng 0s
+2026-07-08T17:03:54 | INFO | -> C: bay tới NED=(10.0,10.0,-20.0)
+2026-07-08T17:04:00 | INFO |    C: TỚI (sai số 1.40 m) -> dừng 0s
+2026-07-08T17:04:00 | INFO | -> D: bay tới NED=(0.0,10.0,-20.0)
+2026-07-08T17:04:06 | INFO |    D: TỚI (sai số 1.41 m) -> dừng 0s
+2026-07-08T17:04:06 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-20.0)
+2026-07-08T17:04:12 | INFO |    A (đóng hình vuông): TỚI (sai số 1.50 m) -> dừng 0s
+2026-07-08T17:04:12 | INFO | --- vòng 4 ---
+2026-07-08T17:04:12 | INFO | -> B: bay tới NED=(10.0,0.0,-20.0)
+2026-07-08T17:04:17 | INFO |    B: TỚI (sai số 1.45 m) -> dừng 0s
+2026-07-08T17:04:17 | INFO | -> C: bay tới NED=(10.0,10.0,-20.0)
+2026-07-08T17:04:23 | INFO |    C: TỚI (sai số 1.35 m) -> dừng 0s
+2026-07-08T17:04:23 | INFO | -> D: bay tới NED=(0.0,10.0,-20.0)
+2026-07-08T17:04:29 | INFO |    D: TỚI (sai số 1.38 m) -> dừng 0s
+2026-07-08T17:04:29 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-20.0)
+2026-07-08T17:04:35 | INFO |    A (đóng hình vuông): TỚI (sai số 1.48 m) -> dừng 0s
+2026-07-08T17:04:35 | INFO | --- vòng 5 ---
+2026-07-08T17:04:35 | INFO | -> B: bay tới NED=(10.0,0.0,-20.0)
+2026-07-08T17:04:41 | INFO |    B: TỚI (sai số 1.38 m) -> dừng 0s
+2026-07-08T17:04:41 | INFO | -> C: bay tới NED=(10.0,10.0,-20.0)
+2026-07-08T17:04:43 | INFO | Ctrl+C -> HẠ CÁNH TẠI CHỖ. (Ctrl+C lần nữa = TẮT MÁY KHẨN CẤP)
+2026-07-08T17:04:51 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T17:04:51 | INFO | cạnh=10m cao=45m dừng=0s v=2.0 laps=vô hạn | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T17:04:51 | INFO | confirmConnection OK
+2026-07-08T17:04:51 | INFO | Takeoff...
+2026-07-08T17:04:54 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T17:04:54 | INFO | -> A (lên 45m): bay tới NED=(0.0,0.0,-45.0)
+2026-07-08T17:05:18 | INFO |    A (lên 45m): TỚI (sai số 1.15 m) -> dừng 0s
+2026-07-08T17:05:18 | INFO | --- vòng 1 ---
+2026-07-08T17:05:18 | INFO | -> B: bay tới NED=(10.0,0.0,-45.0)
+2026-07-08T17:05:24 | INFO |    B: TỚI (sai số 1.23 m) -> dừng 0s
+2026-07-08T17:05:24 | INFO | -> C: bay tới NED=(10.0,10.0,-45.0)
+2026-07-08T17:05:29 | INFO |    C: TỚI (sai số 1.18 m) -> dừng 0s
+2026-07-08T17:05:29 | INFO | -> D: bay tới NED=(0.0,10.0,-45.0)
+2026-07-08T17:05:35 | INFO |    D: TỚI (sai số 1.17 m) -> dừng 0s
+2026-07-08T17:05:35 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-45.0)
+2026-07-08T17:05:41 | INFO |    A (đóng hình vuông): TỚI (sai số 1.22 m) -> dừng 0s
+2026-07-08T17:05:41 | INFO | --- vòng 2 ---
+2026-07-08T17:05:41 | INFO | -> B: bay tới NED=(10.0,0.0,-45.0)
+2026-07-08T17:05:47 | INFO |    B: TỚI (sai số 1.24 m) -> dừng 0s
+2026-07-08T17:05:47 | INFO | -> C: bay tới NED=(10.0,10.0,-45.0)
+2026-07-08T17:05:53 | INFO |    C: TỚI (sai số 1.24 m) -> dừng 0s
+2026-07-08T17:05:53 | INFO | -> D: bay tới NED=(0.0,10.0,-45.0)
+2026-07-08T17:05:58 | INFO |    D: TỚI (sai số 1.25 m) -> dừng 0s
+2026-07-08T17:05:58 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-45.0)
+2026-07-08T17:06:04 | INFO |    A (đóng hình vuông): TỚI (sai số 1.31 m) -> dừng 0s
+2026-07-08T17:06:04 | INFO | --- vòng 3 ---
+2026-07-08T17:06:04 | INFO | -> B: bay tới NED=(10.0,0.0,-45.0)
+2026-07-08T17:06:10 | INFO |    B: TỚI (sai số 1.19 m) -> dừng 0s
+2026-07-08T17:06:10 | INFO | -> C: bay tới NED=(10.0,10.0,-45.0)
+2026-07-08T17:06:16 | INFO |    C: TỚI (sai số 1.32 m) -> dừng 0s
+2026-07-08T17:06:16 | INFO | -> D: bay tới NED=(0.0,10.0,-45.0)
+2026-07-08T17:06:22 | INFO |    D: TỚI (sai số 1.20 m) -> dừng 0s
+2026-07-08T17:06:22 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-45.0)
+2026-07-08T17:06:28 | INFO |    A (đóng hình vuông): TỚI (sai số 1.31 m) -> dừng 0s
+2026-07-08T17:06:28 | INFO | --- vòng 4 ---
+2026-07-08T17:06:28 | INFO | -> B: bay tới NED=(10.0,0.0,-45.0)
+2026-07-08T17:06:34 | INFO |    B: TỚI (sai số 1.20 m) -> dừng 0s
+2026-07-08T17:06:34 | INFO | -> C: bay tới NED=(10.0,10.0,-45.0)
+2026-07-08T17:06:39 | INFO |    C: TỚI (sai số 1.25 m) -> dừng 0s
+2026-07-08T17:06:39 | INFO | -> D: bay tới NED=(0.0,10.0,-45.0)
+2026-07-08T17:06:45 | INFO |    D: TỚI (sai số 1.31 m) -> dừng 0s
+2026-07-08T17:06:45 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-45.0)
+2026-07-08T17:06:51 | INFO |    A (đóng hình vuông): TỚI (sai số 1.19 m) -> dừng 0s
+2026-07-08T17:06:51 | INFO | --- vòng 5 ---
+2026-07-08T17:06:51 | INFO | -> B: bay tới NED=(10.0,0.0,-45.0)
+2026-07-08T17:06:57 | INFO |    B: TỚI (sai số 1.43 m) -> dừng 0s
+2026-07-08T17:06:57 | INFO | -> C: bay tới NED=(10.0,10.0,-45.0)
+2026-07-08T17:07:03 | INFO |    C: TỚI (sai số 1.18 m) -> dừng 0s
+2026-07-08T17:07:03 | INFO | -> D: bay tới NED=(0.0,10.0,-45.0)
+2026-07-08T17:07:09 | INFO |    D: TỚI (sai số 1.25 m) -> dừng 0s
+2026-07-08T17:07:09 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-45.0)
+2026-07-08T17:07:14 | INFO |    A (đóng hình vuông): TỚI (sai số 1.27 m) -> dừng 0s
+2026-07-08T17:07:14 | INFO | --- vòng 6 ---
+2026-07-08T17:07:14 | INFO | -> B: bay tới NED=(10.0,0.0,-45.0)
+2026-07-08T17:07:20 | INFO |    B: TỚI (sai số 1.21 m) -> dừng 0s
+2026-07-08T17:07:20 | INFO | -> C: bay tới NED=(10.0,10.0,-45.0)
+2026-07-08T17:07:26 | INFO |    C: TỚI (sai số 1.26 m) -> dừng 0s
+2026-07-08T17:07:26 | INFO | -> D: bay tới NED=(0.0,10.0,-45.0)
+2026-07-08T17:07:32 | INFO |    D: TỚI (sai số 1.21 m) -> dừng 0s
+2026-07-08T17:07:32 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-45.0)
+2026-07-08T17:07:38 | INFO |    A (đóng hình vuông): TỚI (sai số 1.21 m) -> dừng 0s
+2026-07-08T17:07:38 | INFO | --- vòng 7 ---
+2026-07-08T17:07:38 | INFO | -> B: bay tới NED=(10.0,0.0,-45.0)
+2026-07-08T17:07:44 | INFO |    B: TỚI (sai số 1.21 m) -> dừng 0s
+2026-07-08T17:07:44 | INFO | -> C: bay tới NED=(10.0,10.0,-45.0)
+2026-07-08T17:07:49 | INFO |    C: TỚI (sai số 1.25 m) -> dừng 0s
+2026-07-08T17:07:49 | INFO | -> D: bay tới NED=(0.0,10.0,-45.0)
+2026-07-08T17:07:55 | INFO |    D: TỚI (sai số 1.20 m) -> dừng 0s
+2026-07-08T17:07:55 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-45.0)
+2026-07-08T17:08:01 | INFO |    A (đóng hình vuông): TỚI (sai số 1.25 m) -> dừng 0s
+2026-07-08T17:08:01 | INFO | --- vòng 8 ---
+2026-07-08T17:08:01 | INFO | -> B: bay tới NED=(10.0,0.0,-45.0)
+2026-07-08T17:08:07 | INFO |    B: TỚI (sai số 1.21 m) -> dừng 0s
+2026-07-08T17:08:07 | INFO | -> C: bay tới NED=(10.0,10.0,-45.0)
+2026-07-08T17:08:13 | INFO |    C: TỚI (sai số 1.25 m) -> dừng 0s
+2026-07-08T17:08:13 | INFO | -> D: bay tới NED=(0.0,10.0,-45.0)
+2026-07-08T17:08:19 | INFO |    D: TỚI (sai số 1.18 m) -> dừng 0s
+2026-07-08T17:08:19 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-45.0)
+2026-07-08T17:08:25 | INFO |    A (đóng hình vuông): TỚI (sai số 1.23 m) -> dừng 0s
+2026-07-08T17:08:25 | INFO | --- vòng 9 ---
+2026-07-08T17:08:25 | INFO | -> B: bay tới NED=(10.0,0.0,-45.0)
+2026-07-08T17:08:30 | INFO |    B: TỚI (sai số 1.21 m) -> dừng 0s
+2026-07-08T17:08:30 | INFO | -> C: bay tới NED=(10.0,10.0,-45.0)
+2026-07-08T17:08:36 | INFO |    C: TỚI (sai số 1.21 m) -> dừng 0s
+2026-07-08T17:08:36 | INFO | -> D: bay tới NED=(0.0,10.0,-45.0)
+2026-07-08T17:08:42 | INFO |    D: TỚI (sai số 1.29 m) -> dừng 0s
+2026-07-08T17:08:42 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-45.0)
+2026-07-08T17:08:48 | INFO |    A (đóng hình vuông): TỚI (sai số 1.21 m) -> dừng 0s
+2026-07-08T17:08:48 | INFO | --- vòng 10 ---
+2026-07-08T17:08:48 | INFO | -> B: bay tới NED=(10.0,0.0,-45.0)
+2026-07-08T17:08:54 | INFO |    B: TỚI (sai số 1.22 m) -> dừng 0s
+2026-07-08T17:08:54 | INFO | -> C: bay tới NED=(10.0,10.0,-45.0)
+2026-07-08T17:09:00 | INFO |    C: TỚI (sai số 1.22 m) -> dừng 0s
+2026-07-08T17:09:00 | INFO | -> D: bay tới NED=(0.0,10.0,-45.0)
+2026-07-08T17:09:05 | INFO |    D: TỚI (sai số 1.23 m) -> dừng 0s
+2026-07-08T17:09:05 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-45.0)
+2026-07-08T17:09:11 | INFO |    A (đóng hình vuông): TỚI (sai số 1.29 m) -> dừng 0s
+2026-07-08T17:09:11 | INFO | --- vòng 11 ---
+2026-07-08T17:09:11 | INFO | -> B: bay tới NED=(10.0,0.0,-45.0)
+2026-07-08T17:09:17 | INFO |    B: TỚI (sai số 1.49 m) -> dừng 0s
+2026-07-08T17:09:17 | INFO | -> C: bay tới NED=(10.0,10.0,-45.0)
+2026-07-08T17:09:23 | INFO |    C: TỚI (sai số 1.45 m) -> dừng 0s
+2026-07-08T17:09:23 | INFO | -> D: bay tới NED=(0.0,10.0,-45.0)
+2026-07-08T17:09:33 | ERROR | LỖI (TransportError): Retry connection over the limit
+2026-07-08T17:14:14 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T17:14:14 | INFO | cạnh=10m cao=10m dừng=0s v=2.0 laps=vô hạn | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T17:14:14 | INFO | confirmConnection OK
+2026-07-08T17:14:14 | INFO | Takeoff...
+2026-07-08T17:14:17 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T17:14:17 | INFO | -> A (lên 10m): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T17:14:22 | INFO |    A (lên 10m): TỚI (sai số 1.32 m) -> dừng 0s
+2026-07-08T17:14:22 | INFO | --- vòng 1 ---
+2026-07-08T17:14:22 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T17:14:27 | INFO |    B: TỚI (sai số 1.39 m) -> dừng 0s
+2026-07-08T17:14:27 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T17:14:33 | INFO |    C: TỚI (sai số 1.50 m) -> dừng 0s
+2026-07-08T17:14:33 | INFO | -> D: bay tới NED=(0.0,10.0,-10.0)
+2026-07-08T17:14:39 | INFO |    D: TỚI (sai số 1.41 m) -> dừng 0s
+2026-07-08T17:14:39 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T17:14:45 | INFO |    A (đóng hình vuông): TỚI (sai số 1.17 m) -> dừng 0s
+2026-07-08T17:14:45 | INFO | --- vòng 2 ---
+2026-07-08T17:14:45 | INFO | -> B: bay tới NED=(10.0,0.0,-10.0)
+2026-07-08T17:14:51 | INFO |    B: TỚI (sai số 1.18 m) -> dừng 0s
+2026-07-08T17:14:51 | INFO | -> C: bay tới NED=(10.0,10.0,-10.0)
+2026-07-08T17:14:53 | INFO | Ctrl+C -> HẠ CÁNH TẠI CHỖ. (Ctrl+C lần nữa = TẮT MÁY KHẨN CẤP)
+2026-07-08T17:14:53 | INFO | Ctrl+C (2) -> TẮT MÁY KHẨN CẤP: disarm ngay, động cơ dừng.
+2026-07-08T17:15:04 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T17:15:04 | INFO | cạnh=15m cao=10m dừng=0s v=2.0 laps=vô hạn | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T17:15:04 | INFO | confirmConnection OK
+2026-07-08T17:15:04 | INFO | Takeoff...
+2026-07-08T17:15:07 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T17:15:07 | INFO | -> A (lên 10m): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T17:15:15 | INFO |    A (lên 10m): TỚI (sai số 1.13 m) -> dừng 0s
+2026-07-08T17:15:15 | INFO | --- vòng 1 ---
+2026-07-08T17:15:15 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-08T17:15:23 | INFO |    B: TỚI (sai số 1.46 m) -> dừng 0s
+2026-07-08T17:15:23 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-08T17:15:32 | INFO |    C: TỚI (sai số 1.34 m) -> dừng 0s
+2026-07-08T17:15:32 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-08T17:15:41 | INFO |    D: TỚI (sai số 1.47 m) -> dừng 0s
+2026-07-08T17:15:41 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T17:15:49 | INFO |    A (đóng hình vuông): TỚI (sai số 1.44 m) -> dừng 0s
+2026-07-08T17:15:49 | INFO | --- vòng 2 ---
+2026-07-08T17:15:49 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-08T17:15:58 | INFO |    B: TỚI (sai số 1.38 m) -> dừng 0s
+2026-07-08T17:15:58 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-08T17:16:07 | INFO |    C: TỚI (sai số 1.17 m) -> dừng 0s
+2026-07-08T17:16:07 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-08T17:16:16 | INFO |    D: TỚI (sai số 1.50 m) -> dừng 0s
+2026-07-08T17:16:16 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T17:16:24 | INFO |    A (đóng hình vuông): TỚI (sai số 1.45 m) -> dừng 0s
+2026-07-08T17:16:24 | INFO | --- vòng 3 ---
+2026-07-08T17:16:24 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-08T17:16:33 | INFO |    B: TỚI (sai số 1.38 m) -> dừng 0s
+2026-07-08T17:16:33 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-08T17:16:42 | INFO |    C: TỚI (sai số 1.22 m) -> dừng 0s
+2026-07-08T17:16:42 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-08T17:16:51 | INFO |    D: TỚI (sai số 1.18 m) -> dừng 0s
+2026-07-08T17:16:51 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T17:17:00 | INFO |    A (đóng hình vuông): TỚI (sai số 1.17 m) -> dừng 0s
+2026-07-08T17:17:00 | INFO | --- vòng 4 ---
+2026-07-08T17:17:00 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-08T17:17:08 | INFO |    B: TỚI (sai số 1.43 m) -> dừng 0s
+2026-07-08T17:17:08 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-08T17:17:17 | INFO |    C: TỚI (sai số 1.18 m) -> dừng 0s
+2026-07-08T17:17:17 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-08T17:17:26 | INFO |    D: TỚI (sai số 1.50 m) -> dừng 0s
+2026-07-08T17:17:26 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T17:17:34 | INFO |    A (đóng hình vuông): TỚI (sai số 1.40 m) -> dừng 0s
+2026-07-08T17:17:34 | INFO | --- vòng 5 ---
+2026-07-08T17:17:34 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-08T17:17:43 | INFO |    B: TỚI (sai số 1.45 m) -> dừng 0s
+2026-07-08T17:17:43 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-08T17:17:52 | INFO |    C: TỚI (sai số 1.49 m) -> dừng 0s
+2026-07-08T17:17:52 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-08T17:18:00 | INFO |    D: TỚI (sai số 1.46 m) -> dừng 0s
+2026-07-08T17:18:00 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T17:18:09 | INFO |    A (đóng hình vuông): TỚI (sai số 1.41 m) -> dừng 0s
+2026-07-08T17:18:09 | INFO | --- vòng 6 ---
+2026-07-08T17:18:09 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-08T17:18:18 | INFO |    B: TỚI (sai số 1.45 m) -> dừng 0s
+2026-07-08T17:18:18 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-08T17:18:27 | INFO |    C: TỚI (sai số 1.18 m) -> dừng 0s
+2026-07-08T17:18:27 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-08T17:18:35 | INFO |    D: TỚI (sai số 1.47 m) -> dừng 0s
+2026-07-08T17:18:35 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T17:18:44 | INFO |    A (đóng hình vuông): TỚI (sai số 1.41 m) -> dừng 0s
+2026-07-08T17:18:44 | INFO | --- vòng 7 ---
+2026-07-08T17:18:44 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-08T17:18:53 | INFO |    B: TỚI (sai số 1.43 m) -> dừng 0s
+2026-07-08T17:18:53 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-08T17:19:01 | INFO |    C: TỚI (sai số 1.19 m) -> dừng 0s
+2026-07-08T17:19:01 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-08T17:19:10 | INFO |    D: TỚI (sai số 1.16 m) -> dừng 0s
+2026-07-08T17:19:10 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T17:19:19 | INFO |    A (đóng hình vuông): TỚI (sai số 1.45 m) -> dừng 0s
+2026-07-08T17:19:19 | INFO | --- vòng 8 ---
+2026-07-08T17:19:19 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-08T17:19:28 | INFO |    B: TỚI (sai số 1.40 m) -> dừng 0s
+2026-07-08T17:19:28 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-08T17:19:36 | INFO |    C: TỚI (sai số 1.17 m) -> dừng 0s
+2026-07-08T17:19:36 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-08T17:19:45 | INFO |    D: TỚI (sai số 1.45 m) -> dừng 0s
+2026-07-08T17:19:45 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-08T17:19:54 | INFO |    A (đóng hình vuông): TỚI (sai số 1.34 m) -> dừng 0s
+2026-07-08T17:19:54 | INFO | --- vòng 9 ---
+2026-07-08T17:19:54 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-08T17:20:02 | INFO |    B: TỚI (sai số 1.36 m) -> dừng 0s
+2026-07-08T17:20:02 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-08T17:20:11 | INFO |    C: TỚI (sai số 1.19 m) -> dừng 0s
+2026-07-08T17:20:11 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-08T17:20:12 | INFO | Ctrl+C -> HẠ CÁNH TẠI CHỖ. (Ctrl+C lần nữa = TẮT MÁY KHẨN CẤP)
+2026-07-08T17:20:21 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-08T17:20:21 | INFO | cạnh=15m cao=50m dừng=0s v=2.0 laps=vô hạn | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-08T17:20:22 | INFO | confirmConnection OK
+2026-07-08T17:20:22 | INFO | Takeoff...
+2026-07-08T17:20:25 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-08T17:20:25 | INFO | -> A (lên 50m): bay tới NED=(0.0,0.0,-50.0)
+2026-07-08T17:20:53 | INFO |    A (lên 50m): TỚI (sai số 1.19 m) -> dừng 0s
+2026-07-08T17:20:53 | INFO | --- vòng 1 ---
+2026-07-08T17:20:53 | INFO | -> B: bay tới NED=(15.0,0.0,-50.0)
+2026-07-08T17:21:02 | INFO |    B: TỚI (sai số 1.27 m) -> dừng 0s
+2026-07-08T17:21:02 | INFO | -> C: bay tới NED=(15.0,15.0,-50.0)
+2026-07-08T17:21:10 | INFO |    C: TỚI (sai số 1.21 m) -> dừng 0s
+2026-07-08T17:21:10 | INFO | -> D: bay tới NED=(0.0,15.0,-50.0)
+2026-07-08T17:21:18 | INFO |    D: TỚI (sai số 1.22 m) -> dừng 0s
+2026-07-08T17:21:18 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-50.0)
+2026-07-08T17:21:27 | INFO |    A (đóng hình vuông): TỚI (sai số 1.35 m) -> dừng 0s
+2026-07-08T17:21:27 | INFO | --- vòng 2 ---
+2026-07-08T17:21:27 | INFO | -> B: bay tới NED=(15.0,0.0,-50.0)
+2026-07-08T17:21:35 | INFO |    B: TỚI (sai số 1.32 m) -> dừng 0s
+2026-07-08T17:21:35 | INFO | -> C: bay tới NED=(15.0,15.0,-50.0)
+2026-07-08T17:21:44 | INFO |    C: TỚI (sai số 1.32 m) -> dừng 0s
+2026-07-08T17:21:44 | INFO | -> D: bay tới NED=(0.0,15.0,-50.0)
+2026-07-08T17:21:52 | INFO |    D: TỚI (sai số 1.32 m) -> dừng 0s
+2026-07-08T17:21:52 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-50.0)
+2026-07-08T17:22:01 | INFO |    A (đóng hình vuông): TỚI (sai số 1.29 m) -> dừng 0s
+2026-07-08T17:22:01 | INFO | --- vòng 3 ---
+2026-07-08T17:22:01 | INFO | -> B: bay tới NED=(15.0,0.0,-50.0)
+2026-07-08T17:22:09 | INFO |    B: TỚI (sai số 1.32 m) -> dừng 0s
+2026-07-08T17:22:09 | INFO | -> C: bay tới NED=(15.0,15.0,-50.0)
+2026-07-08T17:22:18 | INFO |    C: TỚI (sai số 1.27 m) -> dừng 0s
+2026-07-08T17:22:18 | INFO | -> D: bay tới NED=(0.0,15.0,-50.0)
+2026-07-08T17:22:26 | INFO |    D: TỚI (sai số 1.32 m) -> dừng 0s
+2026-07-08T17:22:26 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-50.0)
+2026-07-08T17:22:34 | INFO |    A (đóng hình vuông): TỚI (sai số 1.29 m) -> dừng 0s
+2026-07-08T17:22:34 | INFO | --- vòng 4 ---
+2026-07-08T17:22:34 | INFO | -> B: bay tới NED=(15.0,0.0,-50.0)
+2026-07-08T17:22:43 | INFO |    B: TỚI (sai số 1.27 m) -> dừng 0s
+2026-07-08T17:22:43 | INFO | -> C: bay tới NED=(15.0,15.0,-50.0)
+2026-07-08T17:22:51 | INFO |    C: TỚI (sai số 1.31 m) -> dừng 0s
+2026-07-08T17:22:51 | INFO | -> D: bay tới NED=(0.0,15.0,-50.0)
+2026-07-08T17:23:00 | INFO |    D: TỚI (sai số 1.29 m) -> dừng 0s
+2026-07-08T17:23:00 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-50.0)
+2026-07-08T17:23:08 | INFO |    A (đóng hình vuông): TỚI (sai số 1.30 m) -> dừng 0s
+2026-07-08T17:23:08 | INFO | --- vòng 5 ---
+2026-07-08T17:23:08 | INFO | -> B: bay tới NED=(15.0,0.0,-50.0)
+2026-07-08T17:23:17 | INFO |    B: TỚI (sai số 1.28 m) -> dừng 0s
+2026-07-08T17:23:17 | INFO | -> C: bay tới NED=(15.0,15.0,-50.0)
+2026-07-08T17:23:25 | INFO |    C: TỚI (sai số 1.30 m) -> dừng 0s
+2026-07-08T17:23:25 | INFO | -> D: bay tới NED=(0.0,15.0,-50.0)
+2026-07-08T17:23:34 | INFO |    D: TỚI (sai số 1.31 m) -> dừng 0s
+2026-07-08T17:23:34 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-50.0)
+2026-07-08T17:23:42 | INFO |    A (đóng hình vuông): TỚI (sai số 1.29 m) -> dừng 0s
+2026-07-08T17:23:42 | INFO | --- vòng 6 ---
+2026-07-08T17:23:42 | INFO | -> B: bay tới NED=(15.0,0.0,-50.0)
+2026-07-08T17:23:51 | INFO |    B: TỚI (sai số 1.30 m) -> dừng 0s
+2026-07-08T17:23:51 | INFO | -> C: bay tới NED=(15.0,15.0,-50.0)
+2026-07-08T17:23:59 | INFO |    C: TỚI (sai số 1.31 m) -> dừng 0s
+2026-07-08T17:23:59 | INFO | -> D: bay tới NED=(0.0,15.0,-50.0)
+2026-07-08T17:24:07 | INFO |    D: TỚI (sai số 1.29 m) -> dừng 0s
+2026-07-08T17:24:07 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-50.0)
+2026-07-08T17:24:16 | INFO |    A (đóng hình vuông): TỚI (sai số 1.30 m) -> dừng 0s
+2026-07-08T17:24:16 | INFO | --- vòng 7 ---
+2026-07-08T17:24:16 | INFO | -> B: bay tới NED=(15.0,0.0,-50.0)
+2026-07-08T17:24:24 | INFO |    B: TỚI (sai số 1.28 m) -> dừng 0s
+2026-07-08T17:24:24 | INFO | -> C: bay tới NED=(15.0,15.0,-50.0)
+2026-07-08T17:24:33 | INFO |    C: TỚI (sai số 1.29 m) -> dừng 0s
+2026-07-08T17:24:33 | INFO | -> D: bay tới NED=(0.0,15.0,-50.0)
+2026-07-08T17:24:41 | INFO |    D: TỚI (sai số 1.26 m) -> dừng 0s
+2026-07-08T17:24:41 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-50.0)
+2026-07-08T17:24:50 | INFO |    A (đóng hình vuông): TỚI (sai số 1.27 m) -> dừng 0s
+2026-07-08T17:24:50 | INFO | --- vòng 8 ---
+2026-07-08T17:24:50 | INFO | -> B: bay tới NED=(15.0,0.0,-50.0)
+2026-07-08T17:24:58 | INFO |    B: TỚI (sai số 1.29 m) -> dừng 0s
+2026-07-08T17:24:58 | INFO | -> C: bay tới NED=(15.0,15.0,-50.0)
+2026-07-08T17:25:07 | INFO |    C: TỚI (sai số 1.28 m) -> dừng 0s
+2026-07-08T17:25:07 | INFO | -> D: bay tới NED=(0.0,15.0,-50.0)
+2026-07-08T17:25:15 | INFO |    D: TỚI (sai số 1.29 m) -> dừng 0s
+2026-07-08T17:25:15 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-50.0)
+2026-07-08T17:25:24 | INFO |    A (đóng hình vuông): TỚI (sai số 1.29 m) -> dừng 0s
+2026-07-08T17:25:24 | INFO | --- vòng 9 ---
+2026-07-08T17:25:24 | INFO | -> B: bay tới NED=(15.0,0.0,-50.0)
+2026-07-08T17:25:32 | INFO |    B: TỚI (sai số 1.31 m) -> dừng 0s
+2026-07-08T17:25:32 | INFO | -> C: bay tới NED=(15.0,15.0,-50.0)
+2026-07-08T17:25:41 | INFO |    C: TỚI (sai số 1.26 m) -> dừng 0s
+2026-07-08T17:25:41 | INFO | -> D: bay tới NED=(0.0,15.0,-50.0)
+2026-07-08T17:25:49 | INFO |    D: TỚI (sai số 1.34 m) -> dừng 0s
+2026-07-08T17:25:49 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-50.0)
+2026-07-08T17:25:57 | INFO |    A (đóng hình vuông): TỚI (sai số 1.24 m) -> dừng 0s
+2026-07-08T17:25:57 | INFO | --- vòng 10 ---
+2026-07-08T17:25:57 | INFO | -> B: bay tới NED=(15.0,0.0,-50.0)
+2026-07-08T17:26:03 | INFO | Ctrl+C -> HẠ CÁNH TẠI CHỖ. (Ctrl+C lần nữa = TẮT MÁY KHẨN CẤP)
+2026-07-09T14:27:39 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-09T14:27:39 | INFO | cạnh=15m cao=10m dừng=0s v=2.0 laps=vô hạn | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-09T14:27:39 | INFO | confirmConnection OK
+2026-07-09T14:27:39 | INFO | Takeoff...
+2026-07-09T14:27:43 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-09T14:27:43 | INFO | -> A (lên 10m): bay tới NED=(0.0,0.0,-10.0)
+2026-07-09T14:27:47 | INFO |    A (lên 10m): TỚI (sai số 1.36 m) -> dừng 0s
+2026-07-09T14:27:47 | INFO | --- vòng 1 ---
+2026-07-09T14:27:47 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-09T14:27:56 | INFO |    B: TỚI (sai số 1.19 m) -> dừng 0s
+2026-07-09T14:27:56 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-09T14:28:05 | INFO |    C: TỚI (sai số 1.25 m) -> dừng 0s
+2026-07-09T14:28:05 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-09T14:28:14 | INFO |    D: TỚI (sai số 1.42 m) -> dừng 0s
+2026-07-09T14:28:14 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-09T14:28:22 | INFO |    A (đóng hình vuông): TỚI (sai số 1.35 m) -> dừng 0s
+2026-07-09T14:28:22 | INFO | --- vòng 2 ---
+2026-07-09T14:28:22 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-09T14:28:31 | INFO |    B: TỚI (sai số 1.27 m) -> dừng 0s
+2026-07-09T14:28:31 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-09T14:28:40 | INFO |    C: TỚI (sai số 1.22 m) -> dừng 0s
+2026-07-09T14:28:40 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-09T14:28:49 | INFO |    D: TỚI (sai số 1.16 m) -> dừng 0s
+2026-07-09T14:28:49 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-09T14:28:58 | INFO |    A (đóng hình vuông): TỚI (sai số 1.24 m) -> dừng 0s
+2026-07-09T14:28:58 | INFO | --- vòng 3 ---
+2026-07-09T14:28:58 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-09T14:29:07 | INFO |    B: TỚI (sai số 1.18 m) -> dừng 0s
+2026-07-09T14:29:07 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-09T14:29:16 | INFO |    C: TỚI (sai số 1.28 m) -> dừng 0s
+2026-07-09T14:29:16 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-09T14:29:24 | INFO |    D: TỚI (sai số 1.49 m) -> dừng 0s
+2026-07-09T14:29:24 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-09T14:29:33 | INFO |    A (đóng hình vuông): TỚI (sai số 1.44 m) -> dừng 0s
+2026-07-09T14:29:33 | INFO | --- vòng 4 ---
+2026-07-09T14:29:33 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-09T14:29:42 | INFO |    B: TỚI (sai số 1.50 m) -> dừng 0s
+2026-07-09T14:29:42 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-09T14:29:50 | INFO |    C: TỚI (sai số 1.27 m) -> dừng 0s
+2026-07-09T14:29:50 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-09T14:29:59 | INFO |    D: TỚI (sai số 1.20 m) -> dừng 0s
+2026-07-09T14:29:59 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-09T14:30:08 | INFO |    A (đóng hình vuông): TỚI (sai số 1.44 m) -> dừng 0s
+2026-07-09T14:30:08 | INFO | --- vòng 5 ---
+2026-07-09T14:30:08 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-09T14:30:17 | INFO |    B: TỚI (sai số 1.49 m) -> dừng 0s
+2026-07-09T14:30:17 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-09T14:30:25 | INFO |    C: TỚI (sai số 1.24 m) -> dừng 0s
+2026-07-09T14:30:25 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-09T14:30:34 | INFO |    D: TỚI (sai số 1.18 m) -> dừng 0s
+2026-07-09T14:30:34 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-09T14:30:43 | INFO |    A (đóng hình vuông): TỚI (sai số 1.18 m) -> dừng 0s
+2026-07-09T14:30:43 | INFO | --- vòng 6 ---
+2026-07-09T14:30:43 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-09T14:30:52 | INFO |    B: TỚI (sai số 1.20 m) -> dừng 0s
+2026-07-09T14:30:52 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-09T14:31:01 | INFO |    C: TỚI (sai số 1.35 m) -> dừng 0s
+2026-07-09T14:31:01 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-09T14:31:10 | INFO |    D: TỚI (sai số 1.45 m) -> dừng 0s
+2026-07-09T14:31:10 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-09T14:31:19 | INFO |    A (đóng hình vuông): TỚI (sai số 1.20 m) -> dừng 0s
+2026-07-09T14:31:19 | INFO | --- vòng 7 ---
+2026-07-09T14:31:19 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-09T14:31:27 | INFO |    B: TỚI (sai số 1.19 m) -> dừng 0s
+2026-07-09T14:31:27 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-09T14:31:36 | INFO |    C: TỚI (sai số 1.30 m) -> dừng 0s
+2026-07-09T14:31:36 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-09T14:31:45 | INFO |    D: TỚI (sai số 1.27 m) -> dừng 0s
+2026-07-09T14:31:45 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-09T14:31:54 | INFO |    A (đóng hình vuông): TỚI (sai số 1.20 m) -> dừng 0s
+2026-07-09T14:31:54 | INFO | --- vòng 8 ---
+2026-07-09T14:31:54 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-09T14:32:03 | INFO |    B: TỚI (sai số 1.44 m) -> dừng 0s
+2026-07-09T14:32:03 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-09T14:32:12 | INFO |    C: TỚI (sai số 1.18 m) -> dừng 0s
+2026-07-09T14:32:12 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-09T14:32:20 | INFO |    D: TỚI (sai số 1.21 m) -> dừng 0s
+2026-07-09T14:32:20 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-09T14:32:29 | INFO |    A (đóng hình vuông): TỚI (sai số 1.45 m) -> dừng 0s
+2026-07-09T14:32:29 | INFO | --- vòng 9 ---
+2026-07-09T14:32:29 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-09T14:32:38 | INFO |    B: TỚI (sai số 1.44 m) -> dừng 0s
+2026-07-09T14:32:38 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-09T14:32:47 | INFO |    C: TỚI (sai số 1.19 m) -> dừng 0s
+2026-07-09T14:32:47 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-09T14:32:55 | INFO |    D: TỚI (sai số 1.47 m) -> dừng 0s
+2026-07-09T14:32:55 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-09T14:33:04 | INFO |    A (đóng hình vuông): TỚI (sai số 1.42 m) -> dừng 0s
+2026-07-09T14:33:04 | INFO | --- vòng 10 ---
+2026-07-09T14:33:04 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-09T14:33:13 | INFO |    B: TỚI (sai số 1.19 m) -> dừng 0s
+2026-07-09T14:33:13 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-09T14:33:22 | INFO |    C: TỚI (sai số 1.21 m) -> dừng 0s
+2026-07-09T14:33:22 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-09T14:33:30 | INFO |    D: TỚI (sai số 1.48 m) -> dừng 0s
+2026-07-09T14:33:30 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-09T14:33:39 | INFO |    A (đóng hình vuông): TỚI (sai số 1.39 m) -> dừng 0s
+2026-07-09T14:33:39 | INFO | --- vòng 11 ---
+2026-07-09T14:33:39 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-09T14:33:48 | INFO |    B: TỚI (sai số 1.29 m) -> dừng 0s
+2026-07-09T14:33:48 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-09T14:33:57 | INFO |    C: TỚI (sai số 1.39 m) -> dừng 0s
+2026-07-09T14:33:57 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-09T14:34:06 | INFO |    D: TỚI (sai số 1.21 m) -> dừng 0s
+2026-07-09T14:34:06 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-09T14:34:14 | INFO |    A (đóng hình vuông): TỚI (sai số 1.47 m) -> dừng 0s
+2026-07-09T14:34:14 | INFO | --- vòng 12 ---
+2026-07-09T14:34:14 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-09T14:34:23 | INFO |    B: TỚI (sai số 1.44 m) -> dừng 0s
+2026-07-09T14:34:23 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-09T14:34:32 | INFO |    C: TỚI (sai số 1.50 m) -> dừng 0s
+2026-07-09T14:34:32 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-09T14:34:40 | INFO |    D: TỚI (sai số 1.49 m) -> dừng 0s
+2026-07-09T14:34:40 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-09T14:34:49 | INFO |    A (đóng hình vuông): TỚI (sai số 1.46 m) -> dừng 0s
+2026-07-09T14:34:49 | INFO | --- vòng 13 ---
+2026-07-09T14:34:49 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-09T14:34:58 | INFO |    B: TỚI (sai số 1.43 m) -> dừng 0s
+2026-07-09T14:34:58 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-09T14:35:07 | INFO |    C: TỚI (sai số 1.18 m) -> dừng 0s
+2026-07-09T14:35:07 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-09T14:35:16 | INFO |    D: TỚI (sai số 1.21 m) -> dừng 0s
+2026-07-09T14:35:16 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-09T14:35:24 | INFO |    A (đóng hình vuông): TỚI (sai số 1.19 m) -> dừng 0s
+2026-07-09T14:35:24 | INFO | --- vòng 14 ---
+2026-07-09T14:35:24 | INFO | -> B: bay tới NED=(15.0,0.0,-10.0)
+2026-07-09T14:35:33 | INFO |    B: TỚI (sai số 1.18 m) -> dừng 0s
+2026-07-09T14:35:33 | INFO | -> C: bay tới NED=(15.0,15.0,-10.0)
+2026-07-09T14:35:42 | INFO |    C: TỚI (sai số 1.30 m) -> dừng 0s
+2026-07-09T14:35:42 | INFO | -> D: bay tới NED=(0.0,15.0,-10.0)
+2026-07-09T14:35:51 | INFO |    D: TỚI (sai số 1.23 m) -> dừng 0s
+2026-07-09T14:35:51 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-10.0)
+2026-07-09T14:35:58 | INFO | Ctrl+C -> HẠ CÁNH TẠI CHỖ. (Ctrl+C lần nữa = TẮT MÁY KHẨN CẤP)
+2026-07-09T14:42:36 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-09T14:42:36 | INFO | cạnh=15m cao=15m dừng=0s v=2.0 laps=vô hạn | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-09T14:42:36 | INFO | confirmConnection OK
+2026-07-09T14:42:36 | INFO | Takeoff...
+2026-07-09T14:42:40 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-09T14:42:40 | INFO | -> A (lên 15m): bay tới NED=(0.0,0.0,-15.0)
+2026-07-09T14:42:47 | INFO |    A (lên 15m): TỚI (sai số 1.44 m) -> dừng 0s
+2026-07-09T14:42:47 | INFO | --- vòng 1 ---
+2026-07-09T14:42:47 | INFO | -> B: bay tới NED=(15.0,0.0,-15.0)
+2026-07-09T14:42:55 | INFO |    B: TỚI (sai số 1.39 m) -> dừng 0s
+2026-07-09T14:42:55 | INFO | -> C: bay tới NED=(15.0,15.0,-15.0)
+2026-07-09T14:43:04 | INFO |    C: TỚI (sai số 1.36 m) -> dừng 0s
+2026-07-09T14:43:04 | INFO | -> D: bay tới NED=(0.0,15.0,-15.0)
+2026-07-09T14:43:13 | INFO |    D: TỚI (sai số 1.35 m) -> dừng 0s
+2026-07-09T14:43:13 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-15.0)
+2026-07-09T14:43:21 | INFO |    A (đóng hình vuông): TỚI (sai số 1.19 m) -> dừng 0s
+2026-07-09T14:43:21 | INFO | --- vòng 2 ---
+2026-07-09T14:43:21 | INFO | -> B: bay tới NED=(15.0,0.0,-15.0)
+2026-07-09T14:43:30 | INFO |    B: TỚI (sai số 1.49 m) -> dừng 0s
+2026-07-09T14:43:30 | INFO | -> C: bay tới NED=(15.0,15.0,-15.0)
+2026-07-09T14:43:39 | INFO |    C: TỚI (sai số 1.47 m) -> dừng 0s
+2026-07-09T14:43:39 | INFO | -> D: bay tới NED=(0.0,15.0,-15.0)
+2026-07-09T14:43:42 | INFO | Ctrl+C -> HẠ CÁNH TẠI CHỖ. (Ctrl+C lần nữa = TẮT MÁY KHẨN CẤP)
+2026-07-09T14:43:56 | INFO | === Bay hình vuông 4 điểm (chỉ bay + dừng) ===
+2026-07-09T14:43:56 | INFO | cạnh=15m cao=45m dừng=0s v=2.0 laps=vô hạn | q=về A rồi hạ, Ctrl+C=hạ tại chỗ, Ctrl+C x2=tắt máy khẩn cấp
+2026-07-09T14:43:56 | INFO | confirmConnection OK
+2026-07-09T14:43:56 | INFO | Takeoff...
+2026-07-09T14:44:00 | INFO | Đã vẽ hình vuông (4 góc + đường) trong world.
+2026-07-09T14:44:00 | INFO | -> A (lên 45m): bay tới NED=(0.0,0.0,-45.0)
+2026-07-09T14:44:22 | INFO |    A (lên 45m): TỚI (sai số 1.27 m) -> dừng 0s
+2026-07-09T14:44:22 | INFO | --- vòng 1 ---
+2026-07-09T14:44:22 | INFO | -> B: bay tới NED=(15.0,0.0,-45.0)
+2026-07-09T14:44:31 | INFO |    B: TỚI (sai số 1.30 m) -> dừng 0s
+2026-07-09T14:44:31 | INFO | -> C: bay tới NED=(15.0,15.0,-45.0)
+2026-07-09T14:44:39 | INFO |    C: TỚI (sai số 1.25 m) -> dừng 0s
+2026-07-09T14:44:39 | INFO | -> D: bay tới NED=(0.0,15.0,-45.0)
+2026-07-09T14:44:48 | INFO |    D: TỚI (sai số 1.26 m) -> dừng 0s
+2026-07-09T14:44:48 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-45.0)
+2026-07-09T14:44:56 | INFO |    A (đóng hình vuông): TỚI (sai số 1.41 m) -> dừng 0s
+2026-07-09T14:44:56 | INFO | --- vòng 2 ---
+2026-07-09T14:44:56 | INFO | -> B: bay tới NED=(15.0,0.0,-45.0)
+2026-07-09T14:45:05 | INFO |    B: TỚI (sai số 1.41 m) -> dừng 0s
+2026-07-09T14:45:05 | INFO | -> C: bay tới NED=(15.0,15.0,-45.0)
+2026-07-09T14:45:13 | INFO |    C: TỚI (sai số 1.16 m) -> dừng 0s
+2026-07-09T14:45:13 | INFO | -> D: bay tới NED=(0.0,15.0,-45.0)
+2026-07-09T14:45:22 | INFO |    D: TỚI (sai số 1.38 m) -> dừng 0s
+2026-07-09T14:45:22 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-45.0)
+2026-07-09T14:45:30 | INFO |    A (đóng hình vuông): TỚI (sai số 1.41 m) -> dừng 0s
+2026-07-09T14:45:30 | INFO | --- vòng 3 ---
+2026-07-09T14:45:30 | INFO | -> B: bay tới NED=(15.0,0.0,-45.0)
+2026-07-09T14:45:39 | INFO |    B: TỚI (sai số 1.28 m) -> dừng 0s
+2026-07-09T14:45:39 | INFO | -> C: bay tới NED=(15.0,15.0,-45.0)
+2026-07-09T14:45:47 | INFO |    C: TỚI (sai số 1.38 m) -> dừng 0s
+2026-07-09T14:45:47 | INFO | -> D: bay tới NED=(0.0,15.0,-45.0)
+2026-07-09T14:45:56 | INFO |    D: TỚI (sai số 1.34 m) -> dừng 0s
+2026-07-09T14:45:56 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-45.0)
+2026-07-09T14:46:04 | INFO |    A (đóng hình vuông): TỚI (sai số 1.39 m) -> dừng 0s
+2026-07-09T14:46:04 | INFO | --- vòng 4 ---
+2026-07-09T14:46:04 | INFO | -> B: bay tới NED=(15.0,0.0,-45.0)
+2026-07-09T14:46:13 | INFO |    B: TỚI (sai số 1.34 m) -> dừng 0s
+2026-07-09T14:46:13 | INFO | -> C: bay tới NED=(15.0,15.0,-45.0)
+2026-07-09T14:46:21 | INFO |    C: TỚI (sai số 1.39 m) -> dừng 0s
+2026-07-09T14:46:21 | INFO | -> D: bay tới NED=(0.0,15.0,-45.0)
+2026-07-09T14:46:30 | INFO |    D: TỚI (sai số 1.33 m) -> dừng 0s
+2026-07-09T14:46:30 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-45.0)
+2026-07-09T14:46:38 | INFO |    A (đóng hình vuông): TỚI (sai số 1.36 m) -> dừng 0s
+2026-07-09T14:46:38 | INFO | --- vòng 5 ---
+2026-07-09T14:46:38 | INFO | -> B: bay tới NED=(15.0,0.0,-45.0)
+2026-07-09T14:46:46 | INFO |    B: TỚI (sai số 1.36 m) -> dừng 0s
+2026-07-09T14:46:46 | INFO | -> C: bay tới NED=(15.0,15.0,-45.0)
+2026-07-09T14:46:55 | INFO |    C: TỚI (sai số 1.40 m) -> dừng 0s
+2026-07-09T14:46:55 | INFO | -> D: bay tới NED=(0.0,15.0,-45.0)
+2026-07-09T14:47:03 | INFO |    D: TỚI (sai số 1.32 m) -> dừng 0s
+2026-07-09T14:47:03 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-45.0)
+2026-07-09T14:47:12 | INFO |    A (đóng hình vuông): TỚI (sai số 1.37 m) -> dừng 0s
+2026-07-09T14:47:12 | INFO | --- vòng 6 ---
+2026-07-09T14:47:12 | INFO | -> B: bay tới NED=(15.0,0.0,-45.0)
+2026-07-09T14:47:20 | INFO |    B: TỚI (sai số 1.35 m) -> dừng 0s
+2026-07-09T14:47:20 | INFO | -> C: bay tới NED=(15.0,15.0,-45.0)
+2026-07-09T14:47:29 | INFO |    C: TỚI (sai số 1.36 m) -> dừng 0s
+2026-07-09T14:47:29 | INFO | -> D: bay tới NED=(0.0,15.0,-45.0)
+2026-07-09T14:47:37 | INFO |    D: TỚI (sai số 1.35 m) -> dừng 0s
+2026-07-09T14:47:37 | INFO | -> A (đóng hình vuông): bay tới NED=(0.0,0.0,-45.0)
+2026-07-09T14:47:46 | INFO |    A (đóng hình vuông): TỚI (sai số 1.38 m) -> dừng 0s
+2026-07-09T14:47:46 | INFO | --- vòng 7 ---
+2026-07-09T14:47:46 | INFO | -> B: bay tới NED=(15.0,0.0,-45.0)
+2026-07-09T14:47:54 | INFO |    B: TỚI (sai số 1.36 m) -> dừng 0s
+2026-07-09T14:47:54 | INFO | -> C: bay tới NED=(15.0,15.0,-45.0)
+2026-07-09T14:48:03 | INFO |    C: TỚI (sai số 1.45 m) -> dừng 0s
+2026-07-09T14:48:03 | INFO | -> D: bay tới NED=(0.0,15.0,-45.0)
+2026-07-09T14:48:04 | INFO | Ctrl+C -> HẠ CÁNH TẠI CHỖ. (Ctrl+C lần nữa = TẮT MÁY KHẨN CẤP)
+2026-07-09T14:48:05 | INFO | Ctrl+C (2) -> TẮT MÁY KHẨN CẤP: disarm ngay, động cơ dừng.

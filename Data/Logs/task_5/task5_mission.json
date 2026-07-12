@@ -1,0 +1,231 @@
+{
+  "mission": "obstacle_survey",
+  "num_waypoints": 7,
+  "reached": 7,
+  "mission_time_s": 95.24,
+  "error_mean_m": 2.126,
+  "error_max_m": 3.347,
+  "num_images": 14,
+  "num_pointclouds": 7,
+  "reach_threshold_m": 5.0,
+  "interrupted": false,
+  "waypoints": [
+    {
+      "name": "wp1",
+      "target": [
+        5.0,
+        10.0,
+        -30.0
+      ],
+      "actual": [
+        4.861215591430664,
+        9.503301620483398,
+        -27.95874786376953
+      ],
+      "error_m": 2.105,
+      "time_s": 9.46,
+      "reached": true,
+      "interrupted": false,
+      "gps": [
+        47.6415395,
+        -122.13986,
+        151.86
+      ],
+      "lidar_points": 1631,
+      "lidar_files": [
+        "C:\\BK_ni\\CTUAV\\UAV\\Airsim\\Data\\lidar\\task5_wp1_lidar.npy",
+        "C:\\BK_ni\\CTUAV\\UAV\\Airsim\\Data\\lidar\\task5_wp1_lidar.png"
+      ],
+      "images": [
+        "C:\\BK_ni\\CTUAV\\UAV\\Airsim\\Data\\images\\task5_wp1_rgb.png",
+        "C:\\BK_ni\\CTUAV\\UAV\\Airsim\\Data\\images\\task5_wp1_depth.png"
+      ]
+    },
+    {
+      "name": "wp2",
+      "target": [
+        70.0,
+        10.0,
+        -30.0
+      ],
+      "actual": [
+        68.39041137695312,
+        9.978876113891602,
+        -29.94003677368164
+      ],
+      "error_m": 1.611,
+      "time_s": 14.7,
+      "reached": true,
+      "interrupted": false,
+      "gps": [
+        47.6421109,
+        -122.1398535,
+        153.84
+      ],
+      "lidar_points": 1556,
+      "lidar_files": [
+        "C:\\BK_ni\\CTUAV\\UAV\\Airsim\\Data\\lidar\\task5_wp2_lidar.npy",
+        "C:\\BK_ni\\CTUAV\\UAV\\Airsim\\Data\\lidar\\task5_wp2_lidar.png"
+      ],
+      "images": [
+        "C:\\BK_ni\\CTUAV\\UAV\\Airsim\\Data\\images\\task5_wp2_rgb.png",
+        "C:\\BK_ni\\CTUAV\\UAV\\Airsim\\Data\\images\\task5_wp2_depth.png"
+      ]
+    },
+    {
+      "name": "wp3",
+      "target": [
+        70.0,
+        60.0,
+        -30.0
+      ],
+      "actual": [
+        69.97874450683594,
+        57.996917724609375,
+        -30.669221878051758
+      ],
+      "error_m": 2.112,
+      "time_s": 14.1,
+      "reached": true,
+      "interrupted": false,
+      "gps": [
+        47.6421252,
+        -122.1392146,
+        154.57
+      ],
+      "lidar_points": 1244,
+      "lidar_files": [
+        "C:\\BK_ni\\CTUAV\\UAV\\Airsim\\Data\\lidar\\task5_wp3_lidar.npy",
+        "C:\\BK_ni\\CTUAV\\UAV\\Airsim\\Data\\lidar\\task5_wp3_lidar.png"
+      ],
+      "images": [
+        "C:\\BK_ni\\CTUAV\\UAV\\Airsim\\Data\\images\\task5_wp3_rgb.png",
+        "C:\\BK_ni\\CTUAV\\UAV\\Airsim\\Data\\images\\task5_wp3_depth.png"
+      ]
+    },
+    {
+      "name": "wp4",
+      "target": [
+        -30.0,
+        60.0,
+        -20.0
+      ],
+      "actual": [
+        -28.82318687438965,
+        60.02735137939453,
+        -21.05841064453125
+      ],
+      "error_m": 1.583,
+      "time_s": 22.76,
+      "reached": true,
+      "interrupted": false,
+      "gps": [
+        47.6412367,
+        -122.1391875,
+        144.96
+      ],
+      "lidar_points": 2398,
+      "lidar_files": [
+        "C:\\BK_ni\\CTUAV\\UAV\\Airsim\\Data\\lidar\\task5_wp4_lidar.npy",
+        "C:\\BK_ni\\CTUAV\\UAV\\Airsim\\Data\\lidar\\task5_wp4_lidar.png"
+      ],
+      "images": [
+        "C:\\BK_ni\\CTUAV\\UAV\\Airsim\\Data\\images\\task5_wp4_rgb.png",
+        "C:\\BK_ni\\CTUAV\\UAV\\Airsim\\Data\\images\\task5_wp4_depth.png"
+      ]
+    },
+    {
+      "name": "wp5",
+      "target": [
+        -30.0,
+        30.0,
+        -20.0
+      ],
+      "actual": [
+        -30.0317440032959,
+        31.678525924682617,
+        -21.004657745361328
+      ],
+      "error_m": 1.956,
+      "time_s": 7.45,
+      "reached": true,
+      "interrupted": false,
+      "gps": [
+        47.6412257,
+        -122.1395647,
+        144.91
+      ],
+      "lidar_points": 2875,
+      "lidar_files": [
+        "C:\\BK_ni\\CTUAV\\UAV\\Airsim\\Data\\lidar\\task5_wp5_lidar.npy",
+        "C:\\BK_ni\\CTUAV\\UAV\\Airsim\\Data\\lidar\\task5_wp5_lidar.png"
+      ],
+      "images": [
+        "C:\\BK_ni\\CTUAV\\UAV\\Airsim\\Data\\images\\task5_wp5_rgb.png",
+        "C:\\BK_ni\\CTUAV\\UAV\\Airsim\\Data\\images\\task5_wp5_depth.png"
+      ]
+    },
+    {
+      "name": "wp6",
+      "target": [
+        -22.0,
+        -8.0,
+        -50.0
+      ],
+      "actual": [
+        -22.16803550720215,
+        -7.260034561157227,
+        -47.96860885620117
+      ],
+      "error_m": 2.168,
+      "time_s": 10.87,
+      "reached": true,
+      "interrupted": false,
+      "gps": [
+        47.6412965,
+        -122.140083,
+        171.87
+      ],
+      "lidar_points": 242,
+      "lidar_files": [
+        "C:\\BK_ni\\CTUAV\\UAV\\Airsim\\Data\\lidar\\task5_wp6_lidar.npy",
+        "C:\\BK_ni\\CTUAV\\UAV\\Airsim\\Data\\lidar\\task5_wp6_lidar.png"
+      ],
+      "images": [
+        "C:\\BK_ni\\CTUAV\\UAV\\Airsim\\Data\\images\\task5_wp6_rgb.png",
+        "C:\\BK_ni\\CTUAV\\UAV\\Airsim\\Data\\images\\task5_wp6_depth.png"
+      ]
+    },
+    {
+      "name": "wp7",
+      "target": [
+        -5.0,
+        -18.0,
+        -0.0
+      ],
+      "actual": [
+        -5.726350784301758,
+        -17.602067947387695,
+        -3.243298292160034
+      ],
+      "error_m": 3.347,
+      "time_s": 13.7,
+      "reached": true,
+      "interrupted": false,
+      "gps": [
+        47.6414443,
+        -122.1402206,
+        127.14
+      ],
+      "lidar_points": 4765,
+      "lidar_files": [
+        "C:\\BK_ni\\CTUAV\\UAV\\Airsim\\Data\\lidar\\task5_wp7_lidar.npy",
+        "C:\\BK_ni\\CTUAV\\UAV\\Airsim\\Data\\lidar\\task5_wp7_lidar.png"
+      ],
+      "images": [
+        "C:\\BK_ni\\CTUAV\\UAV\\Airsim\\Data\\images\\task5_wp7_rgb.png",
+        "C:\\BK_ni\\CTUAV\\UAV\\Airsim\\Data\\images\\task5_wp7_depth.png"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+# (Ni yêu cầu push đầy đủ để clone-and-run: GIỮ Plugins/, Content/, .uproject.
+#  Rác build nặng vẫn bị loại ở .gitignore gốc: Binaries/ Intermediate/ *.lib *.pdb ...)
+# Don't add packaged binaries
+Packaged/
+
+# don't check-in generated files
+*.sln
+*_BuiltData.uasset
+/.kdev/
+/*.kdev4
+/*.pro
+/*.workspace
+/*CodeCompletionFolders.txt
+/*CodeLitePreProcessor.txt
+/*.pri
+/CMakeLists.txt
+/Makefile
+
+# avoid checking in MacOS XCode assets
+*.xcworkspace
+/.vsconfig
+/Builds/*

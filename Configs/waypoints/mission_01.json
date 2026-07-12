@@ -1,0 +1,14 @@
+{
+  "mission_name": "obstacle_survey",
+  "note": "x=Bắc, y=Đông (NED, mét); alt_m=độ cao dương-lên -> script đổi sang z NED (âm).",
+  "default_velocity_mps": 5.0,
+  "waypoints": [
+    { "name": "wp1", "x": 5.0,  "y": 10.0,   "alt_m": 30.0 },
+    { "name": "wp2", "x": 70.0,  "y": 10.0,  "alt_m": 30.0 },
+    { "name": "wp3", "x": 70.0,  "y": 60.0,  "alt_m": 30.0, "velocity_mps": 4.0 },
+    { "name": "wp4", "x": -30.0,  "y": 60.0,  "alt_m": 20.0 },
+    { "name": "wp5", "x": -30.0, "y": 30.0,  "alt_m": 20.0 },
+    { "name": "wp6", "x": -22.0, "y": -8.0,  "alt_m": 50.0 },
+    { "name": "wp7", "x": -5.0,  "y": -18.0, "alt_m": 0.0, "velocity_mps": 4.0 }
+  ]
+}

@@ -1,0 +1,8 @@
+2026-07-08T18:24:21 | INFO | === Task 2: capture RGB + depth ===
+2026-07-08T18:24:21 | INFO | vehicle=Drone1 camera=front_center frames=30
+2026-07-08T18:24:21 | INFO | confirmConnection OK
+2026-07-08T18:24:21 | INFO | Chụp khung đầu (có thể chậm do compile shader / editor phải ở foreground)...
+2026-07-08T18:24:21 | INFO | RGB shape=(1080, 1920, 3) | Depth shape=(480, 640) (min=0.26 max=16328.00 m)
+2026-07-08T18:24:21 | INFO | Lưu 3 ảnh -> C:\BK_ni\CTUAV\UAV\Airsim\Data\images
+2026-07-08T18:24:27 | INFO | FPS (RGB 1920x1080 + depth 640x480): 5.43 fps | 184.2 ms/frame
+2026-07-08T18:24:27 | INFO | KẾT QUẢ: OK

@@ -1,0 +1,15 @@
+2026-07-08T16:31:38 | INFO | === Task 1: connect test ===
+2026-07-08T16:31:38 | INFO | ip=127.0.0.1 port=41451 vehicle=Drone1 samples=20
+2026-07-08T16:31:38 | INFO | confirmConnection OK
+2026-07-08T16:31:38 | INFO | Vehicles: ['Drone1']
+2026-07-08T16:31:38 | INFO | Chế độ OBSERVE: không chiếm quyền điều khiển (đọc state + đo độ trễ).
+2026-07-08T16:31:38 | INFO | NED (m): x=3.837 y=0.446 z=-10.723 | cao=10.723 m
+2026-07-08T16:31:38 | INFO | Độ trễ RPC 20 mẫu: mean=0.403 min=0.232 max=0.855 ms
+2026-07-08T16:31:38 | INFO | KẾT QUẢ: OK
+2026-07-08T17:39:27 | INFO | === Task 1: connect test ===
+2026-07-08T17:39:27 | INFO | ip=127.0.0.1 port=41451 vehicle=Drone1 samples=20
+2026-07-08T17:39:28 | INFO | confirmConnection OK
+2026-07-08T17:39:28 | INFO | Vehicles: ['Drone1']
+2026-07-08T17:39:28 | INFO | NED (m): x=0.000 y=0.000 z=0.702 | cao=-0.702 m
+2026-07-08T17:39:28 | INFO | Độ trễ RPC 20 mẫu: mean=0.373 min=0.297 max=0.502 ms
+2026-07-08T17:39:28 | INFO | KẾT QUẢ: OK

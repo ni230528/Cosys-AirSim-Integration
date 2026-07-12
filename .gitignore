@@ -1,0 +1,44 @@
+# ==== Không push lên GitHub (yêu cầu của Ni) ====
+
+# Toàn bộ thư mục .claude
+.claude/
+
+# Các thư mục nội bộ
+feedback/
+markdown/
+docs/
+Report/
+
+# File hướng dẫn nội bộ
+CLAUDE.md
+AGENTS.md
+
+# HANDOFF bàn giao trong Data của từng task (giữ lại phần còn lại của Data)
+Data/Logs/task_*/HANDOFF.md
+
+# ==== UnrealProject: chỉ push source/template, bỏ rác build tự sinh ====
+# (giữ .uproject, Config/, Source/, Content/, Plugins/AirSim/Source + Content;
+#  bỏ mọi thứ tự sinh khi build — người clone build lại)
+UnrealProject/Binaries/
+UnrealProject/Intermediate/
+UnrealProject/Saved/
+UnrealProject/DerivedDataCache/
+UnrealProject/.vs/
+UnrealProject/*.sln
+UnrealProject/Plugins/*/Binaries/
+UnrealProject/Plugins/*/Intermediate/
+# Thư viện AirLib biên dịch sẵn (tự sinh khi build, >100MB)
+UnrealProject/Plugins/AirSim/Source/AirLib/lib/
+# Rác build C++/UE nói chung
+*.pdb
+*.lib
+*.pch
+*.obj
+*.exp
+*.ipch
+
+# ==== Rác build / hệ điều hành (nên bỏ) ====
+__pycache__/
+*.pyc
+Thumbs.db
+.DS_Store

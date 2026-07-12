@@ -1,0 +1,528 @@
+2026-07-08T16:48:35 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T16:48:35 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T16:48:35 | INFO | confirmConnection OK
+2026-07-08T16:48:35 | INFO | Điểm/scan: 8192 | time_stamp: 1783504072530338816
+2026-07-08T16:48:35 | INFO | Mật độ  0- 10 m:   8087 điểm
+2026-07-08T16:48:35 | INFO | Mật độ 10- 25 m:      0 điểm
+2026-07-08T16:48:35 | INFO | Mật độ 25- 50 m:      0 điểm
+2026-07-08T16:48:35 | INFO | Mật độ 50-100 m:    105 điểm
+2026-07-08T16:48:36 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T16:48:36 | INFO | Points/sec: 3267488 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T16:48:36 | INFO | KẾT QUẢ: OK
+2026-07-08T16:59:22 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T16:59:22 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T16:59:22 | INFO | confirmConnection OK
+2026-07-08T16:59:22 | INFO | Điểm/scan: 8192 | time_stamp: 1783504755326088960
+2026-07-08T16:59:22 | INFO | Mật độ  0- 10 m:   5285 điểm
+2026-07-08T16:59:22 | INFO | Mật độ 10- 25 m:   1508 điểm
+2026-07-08T16:59:22 | INFO | Mật độ 25- 50 m:    604 điểm
+2026-07-08T16:59:22 | INFO | Mật độ 50-100 m:    795 điểm
+2026-07-08T16:59:22 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T16:59:22 | INFO | Points/sec: 3426970 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T16:59:22 | INFO | KẾT QUẢ: OK
+2026-07-08T17:00:28 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:00:28 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:00:28 | INFO | confirmConnection OK
+2026-07-08T17:00:28 | INFO | Điểm/scan: 8192 | time_stamp: 1783504817445414144
+2026-07-08T17:00:28 | INFO | Mật độ  0- 10 m:   3881 điểm
+2026-07-08T17:00:28 | INFO | Mật độ 10- 25 m:   1197 điểm
+2026-07-08T17:00:28 | INFO | Mật độ 25- 50 m:   1459 điểm
+2026-07-08T17:00:28 | INFO | Mật độ 50-100 m:   1655 điểm
+2026-07-08T17:00:28 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:00:28 | INFO | Points/sec: 2954036 (163840 điểm / 0.06 s, 20 frame)
+2026-07-08T17:00:28 | INFO | KẾT QUẢ: OK
+2026-07-08T17:00:33 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:00:33 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:00:33 | INFO | confirmConnection OK
+2026-07-08T17:00:33 | INFO | Điểm/scan: 8192 | time_stamp: 1783504822239516416
+2026-07-08T17:00:33 | INFO | Mật độ  0- 10 m:   5030 điểm
+2026-07-08T17:00:33 | INFO | Mật độ 10- 25 m:    586 điểm
+2026-07-08T17:00:33 | INFO | Mật độ 25- 50 m:    922 điểm
+2026-07-08T17:00:33 | INFO | Mật độ 50-100 m:   1654 điểm
+2026-07-08T17:00:34 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:00:34 | INFO | Points/sec: 3061074 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:00:34 | INFO | KẾT QUẢ: OK
+2026-07-08T17:00:38 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:00:38 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:00:39 | INFO | confirmConnection OK
+2026-07-08T17:00:39 | INFO | Điểm/scan: 8192 | time_stamp: 1783504827135620864
+2026-07-08T17:00:39 | INFO | Mật độ  0- 10 m:   4227 điểm
+2026-07-08T17:00:39 | INFO | Mật độ 10- 25 m:   1493 điểm
+2026-07-08T17:00:39 | INFO | Mật độ 25- 50 m:    865 điểm
+2026-07-08T17:00:39 | INFO | Mật độ 50-100 m:   1607 điểm
+2026-07-08T17:00:39 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:00:39 | INFO | Points/sec: 3088168 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:00:39 | INFO | KẾT QUẢ: OK
+2026-07-08T17:00:44 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:00:44 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:00:44 | INFO | confirmConnection OK
+2026-07-08T17:00:44 | INFO | Điểm/scan: 8192 | time_stamp: 1783504832133727488
+2026-07-08T17:00:44 | INFO | Mật độ  0- 10 m:   4547 điểm
+2026-07-08T17:00:44 | INFO | Mật độ 10- 25 m:    879 điểm
+2026-07-08T17:00:44 | INFO | Mật độ 25- 50 m:    855 điểm
+2026-07-08T17:00:44 | INFO | Mật độ 50-100 m:   1911 điểm
+2026-07-08T17:00:44 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:00:44 | INFO | Points/sec: 3036042 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:00:44 | INFO | KẾT QUẢ: OK
+2026-07-08T17:00:49 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:00:49 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:00:49 | INFO | confirmConnection OK
+2026-07-08T17:00:50 | INFO | Điểm/scan: 8192 | time_stamp: 1783504837539842816
+2026-07-08T17:00:50 | INFO | Mật độ  0- 10 m:   4513 điểm
+2026-07-08T17:00:50 | INFO | Mật độ 10- 25 m:    793 điểm
+2026-07-08T17:00:50 | INFO | Mật độ 25- 50 m:    945 điểm
+2026-07-08T17:00:50 | INFO | Mật độ 50-100 m:   1941 điểm
+2026-07-08T17:00:50 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:00:50 | INFO | Points/sec: 3041323 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:00:50 | INFO | KẾT QUẢ: OK
+2026-07-08T17:00:56 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:00:56 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:00:56 | INFO | confirmConnection OK
+2026-07-08T17:00:56 | INFO | Điểm/scan: 8192 | time_stamp: 1783504843659973376
+2026-07-08T17:00:56 | INFO | Mật độ  0- 10 m:   4869 điểm
+2026-07-08T17:00:56 | INFO | Mật độ 10- 25 m:    554 điểm
+2026-07-08T17:00:56 | INFO | Mật độ 25- 50 m:    768 điểm
+2026-07-08T17:00:56 | INFO | Mật độ 50-100 m:   2001 điểm
+2026-07-08T17:00:56 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:00:57 | INFO | Points/sec: 2990234 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:00:57 | INFO | KẾT QUẢ: OK
+2026-07-08T17:01:57 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:01:57 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:01:57 | INFO | confirmConnection OK
+2026-07-08T17:01:57 | INFO | Điểm/scan: 8192 | time_stamp: 1783504901087198464
+2026-07-08T17:01:57 | INFO | Mật độ  0- 10 m:   4588 điểm
+2026-07-08T17:01:57 | INFO | Mật độ 10- 25 m:    750 điểm
+2026-07-08T17:01:57 | INFO | Mật độ 25- 50 m:    996 điểm
+2026-07-08T17:01:57 | INFO | Mật độ 50-100 m:   1858 điểm
+2026-07-08T17:01:58 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:01:58 | INFO | Points/sec: 3162928 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:01:58 | INFO | KẾT QUẢ: OK
+2026-07-08T17:02:00 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:02:00 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:02:00 | INFO | confirmConnection OK
+2026-07-08T17:02:00 | INFO | Điểm/scan: 8192 | time_stamp: 1783504903637252864
+2026-07-08T17:02:00 | INFO | Mật độ  0- 10 m:   4642 điểm
+2026-07-08T17:02:00 | INFO | Mật độ 10- 25 m:    867 điểm
+2026-07-08T17:02:00 | INFO | Mật độ 25- 50 m:   1348 điểm
+2026-07-08T17:02:00 | INFO | Mật độ 50-100 m:   1335 điểm
+2026-07-08T17:02:00 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:02:00 | INFO | Points/sec: 3053316 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:02:00 | INFO | KẾT QUẢ: OK
+2026-07-08T17:02:11 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:02:11 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:02:11 | INFO | confirmConnection OK
+2026-07-08T17:02:11 | INFO | Điểm/scan: 8192 | time_stamp: 1783504913633466112
+2026-07-08T17:02:11 | INFO | Mật độ  0- 10 m:   5432 điểm
+2026-07-08T17:02:11 | INFO | Mật độ 10- 25 m:    425 điểm
+2026-07-08T17:02:11 | INFO | Mật độ 25- 50 m:    934 điểm
+2026-07-08T17:02:11 | INFO | Mật độ 50-100 m:   1401 điểm
+2026-07-08T17:02:11 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:02:11 | INFO | Points/sec: 3190932 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:02:11 | INFO | KẾT QUẢ: OK
+2026-07-08T17:03:04 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:03:04 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:03:04 | INFO | confirmConnection OK
+2026-07-08T17:03:04 | INFO | Điểm/scan: 8192 | time_stamp: 1783504964022541056
+2026-07-08T17:03:04 | INFO | Mật độ  0- 10 m:   6233 điểm
+2026-07-08T17:03:04 | INFO | Mật độ 10- 25 m:     64 điểm
+2026-07-08T17:03:04 | INFO | Mật độ 25- 50 m:    528 điểm
+2026-07-08T17:03:04 | INFO | Mật độ 50-100 m:   1367 điểm
+2026-07-08T17:03:05 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:03:05 | INFO | Points/sec: 3090452 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:03:05 | INFO | KẾT QUẢ: OK
+2026-07-08T17:03:07 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:03:07 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:03:07 | INFO | confirmConnection OK
+2026-07-08T17:03:07 | INFO | Điểm/scan: 8192 | time_stamp: 1783504966878601984
+2026-07-08T17:03:07 | INFO | Mật độ  0- 10 m:   6181 điểm
+2026-07-08T17:03:07 | INFO | Mật độ 10- 25 m:     85 điểm
+2026-07-08T17:03:07 | INFO | Mật độ 25- 50 m:    484 điểm
+2026-07-08T17:03:07 | INFO | Mật độ 50-100 m:   1442 điểm
+2026-07-08T17:03:08 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:03:08 | INFO | Points/sec: 2978465 (163840 điểm / 0.06 s, 20 frame)
+2026-07-08T17:03:08 | INFO | KẾT QUẢ: OK
+2026-07-08T17:03:11 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:03:11 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:03:11 | INFO | confirmConnection OK
+2026-07-08T17:03:11 | INFO | Điểm/scan: 8192 | time_stamp: 1783504970244673792
+2026-07-08T17:03:11 | INFO | Mật độ  0- 10 m:   6300 điểm
+2026-07-08T17:03:11 | INFO | Mật độ 10- 25 m:     80 điểm
+2026-07-08T17:03:11 | INFO | Mật độ 25- 50 m:    373 điểm
+2026-07-08T17:03:11 | INFO | Mật độ 50-100 m:   1439 điểm
+2026-07-08T17:03:11 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:03:11 | INFO | Points/sec: 2855704 (163840 điểm / 0.06 s, 20 frame)
+2026-07-08T17:03:11 | INFO | KẾT QUẢ: OK
+2026-07-08T17:03:16 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:03:16 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:03:16 | INFO | confirmConnection OK
+2026-07-08T17:03:16 | INFO | Điểm/scan: 8192 | time_stamp: 1783504974936773888
+2026-07-08T17:03:16 | INFO | Mật độ  0- 10 m:   6477 điểm
+2026-07-08T17:03:16 | INFO | Mật độ 10- 25 m:      0 điểm
+2026-07-08T17:03:16 | INFO | Mật độ 25- 50 m:    329 điểm
+2026-07-08T17:03:16 | INFO | Mật độ 50-100 m:   1386 điểm
+2026-07-08T17:03:16 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:03:16 | INFO | Points/sec: 3173250 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:03:16 | INFO | KẾT QUẢ: OK
+2026-07-08T17:03:27 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:03:27 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:03:28 | INFO | confirmConnection OK
+2026-07-08T17:03:28 | INFO | Điểm/scan: 8192 | time_stamp: 1783504985953008896
+2026-07-08T17:03:28 | INFO | Mật độ  0- 10 m:   6512 điểm
+2026-07-08T17:03:28 | INFO | Mật độ 10- 25 m:      0 điểm
+2026-07-08T17:03:28 | INFO | Mật độ 25- 50 m:    459 điểm
+2026-07-08T17:03:28 | INFO | Mật độ 50-100 m:   1221 điểm
+2026-07-08T17:03:28 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:03:28 | INFO | Points/sec: 2857831 (163840 điểm / 0.06 s, 20 frame)
+2026-07-08T17:03:28 | INFO | KẾT QUẢ: OK
+2026-07-08T17:03:30 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:03:30 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:03:30 | INFO | confirmConnection OK
+2026-07-08T17:03:30 | INFO | Điểm/scan: 8192 | time_stamp: 1783504988299058944
+2026-07-08T17:03:30 | INFO | Mật độ  0- 10 m:   6441 điểm
+2026-07-08T17:03:30 | INFO | Mật độ 10- 25 m:      0 điểm
+2026-07-08T17:03:30 | INFO | Mật độ 25- 50 m:    409 điểm
+2026-07-08T17:03:30 | INFO | Mật độ 50-100 m:   1342 điểm
+2026-07-08T17:03:30 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:03:30 | INFO | Points/sec: 3123380 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:03:30 | INFO | KẾT QUẢ: OK
+2026-07-08T17:03:32 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:03:32 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:03:33 | INFO | confirmConnection OK
+2026-07-08T17:03:33 | INFO | Điểm/scan: 8192 | time_stamp: 1783504990645108992
+2026-07-08T17:03:33 | INFO | Mật độ  0- 10 m:   6398 điểm
+2026-07-08T17:03:33 | INFO | Mật độ 10- 25 m:      0 điểm
+2026-07-08T17:03:33 | INFO | Mật độ 25- 50 m:    364 điểm
+2026-07-08T17:03:33 | INFO | Mật độ 50-100 m:   1430 điểm
+2026-07-08T17:03:33 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:03:33 | INFO | Points/sec: 3022482 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:03:33 | INFO | KẾT QUẢ: OK
+2026-07-08T17:03:35 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:03:35 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:03:35 | INFO | confirmConnection OK
+2026-07-08T17:03:35 | INFO | Điểm/scan: 8192 | time_stamp: 1783504993297165568
+2026-07-08T17:03:35 | INFO | Mật độ  0- 10 m:   6380 điểm
+2026-07-08T17:03:35 | INFO | Mật độ 10- 25 m:      0 điểm
+2026-07-08T17:03:35 | INFO | Mật độ 25- 50 m:    373 điểm
+2026-07-08T17:03:35 | INFO | Mật độ 50-100 m:   1439 điểm
+2026-07-08T17:03:36 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:03:36 | INFO | Points/sec: 2808928 (163840 điểm / 0.06 s, 20 frame)
+2026-07-08T17:03:36 | INFO | KẾT QUẢ: OK
+2026-07-08T17:04:09 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:04:09 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:04:09 | INFO | confirmConnection OK
+2026-07-08T17:04:09 | INFO | Điểm/scan: 8192 | time_stamp: 1783505024815837952
+2026-07-08T17:04:09 | INFO | Mật độ  0- 10 m:   6526 điểm
+2026-07-08T17:04:09 | INFO | Mật độ 10- 25 m:      0 điểm
+2026-07-08T17:04:09 | INFO | Mật độ 25- 50 m:    403 điểm
+2026-07-08T17:04:09 | INFO | Mật độ 50-100 m:   1263 điểm
+2026-07-08T17:04:09 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:04:09 | INFO | Points/sec: 2919578 (163840 điểm / 0.06 s, 20 frame)
+2026-07-08T17:04:09 | INFO | KẾT QUẢ: OK
+2026-07-08T17:05:25 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:05:25 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:05:25 | INFO | confirmConnection OK
+2026-07-08T17:05:25 | INFO | Điểm/scan: 8192 | time_stamp: 1783505097645391616
+2026-07-08T17:05:25 | INFO | Mật độ  0- 10 m:   8191 điểm
+2026-07-08T17:05:25 | INFO | Mật độ 10- 25 m:      0 điểm
+2026-07-08T17:05:25 | INFO | Mật độ 25- 50 m:      0 điểm
+2026-07-08T17:05:25 | INFO | Mật độ 50-100 m:      1 điểm
+2026-07-08T17:05:26 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:05:26 | INFO | Points/sec: 3308221 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:05:26 | INFO | KẾT QUẢ: OK
+2026-07-08T17:05:34 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:05:34 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:05:34 | INFO | confirmConnection OK
+2026-07-08T17:05:34 | INFO | Điểm/scan: 8192 | time_stamp: 1783505105499559168
+2026-07-08T17:05:34 | INFO | Mật độ  0- 10 m:   8140 điểm
+2026-07-08T17:05:34 | INFO | Mật độ 10- 25 m:      0 điểm
+2026-07-08T17:05:34 | INFO | Mật độ 25- 50 m:      0 điểm
+2026-07-08T17:05:34 | INFO | Mật độ 50-100 m:     52 điểm
+2026-07-08T17:05:34 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:05:34 | INFO | Points/sec: 3124833 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:05:34 | INFO | KẾT QUẢ: OK
+2026-07-08T17:05:40 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:05:40 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:05:40 | INFO | confirmConnection OK
+2026-07-08T17:05:40 | INFO | Điểm/scan: 8192 | time_stamp: 1783505111517687552
+2026-07-08T17:05:40 | INFO | Mật độ  0- 10 m:   8166 điểm
+2026-07-08T17:05:40 | INFO | Mật độ 10- 25 m:      0 điểm
+2026-07-08T17:05:40 | INFO | Mật độ 25- 50 m:      0 điểm
+2026-07-08T17:05:40 | INFO | Mật độ 50-100 m:     26 điểm
+2026-07-08T17:05:40 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:05:40 | INFO | Points/sec: 3341989 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:05:40 | INFO | KẾT QUẢ: OK
+2026-07-08T17:05:59 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:05:59 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:05:59 | INFO | confirmConnection OK
+2026-07-08T17:05:59 | INFO | Điểm/scan: 8192 | time_stamp: 1783505129776077056
+2026-07-08T17:05:59 | INFO | Mật độ  0- 10 m:   8023 điểm
+2026-07-08T17:05:59 | INFO | Mật độ 10- 25 m:      0 điểm
+2026-07-08T17:05:59 | INFO | Mật độ 25- 50 m:      0 điểm
+2026-07-08T17:05:59 | INFO | Mật độ 50-100 m:    169 điểm
+2026-07-08T17:05:59 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:05:59 | INFO | Points/sec: 3152079 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:05:59 | INFO | KẾT QUẢ: OK
+2026-07-08T17:06:11 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:06:11 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:06:11 | INFO | confirmConnection OK
+2026-07-08T17:06:11 | INFO | Điểm/scan: 8192 | time_stamp: 1783505141506327296
+2026-07-08T17:06:11 | INFO | Mật độ  0- 10 m:   8022 điểm
+2026-07-08T17:06:11 | INFO | Mật độ 10- 25 m:      0 điểm
+2026-07-08T17:06:11 | INFO | Mật độ 25- 50 m:     20 điểm
+2026-07-08T17:06:11 | INFO | Mật độ 50-100 m:    150 điểm
+2026-07-08T17:06:11 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:06:11 | INFO | Points/sec: 3436645 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:06:11 | INFO | KẾT QUẢ: OK
+2026-07-08T17:06:20 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:06:20 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:06:20 | INFO | confirmConnection OK
+2026-07-08T17:06:20 | INFO | Điểm/scan: 8192 | time_stamp: 1783505149972507904
+2026-07-08T17:06:20 | INFO | Mật độ  0- 10 m:   8145 điểm
+2026-07-08T17:06:20 | INFO | Mật độ 10- 25 m:      0 điểm
+2026-07-08T17:06:20 | INFO | Mật độ 25- 50 m:      0 điểm
+2026-07-08T17:06:20 | INFO | Mật độ 50-100 m:     47 điểm
+2026-07-08T17:06:20 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:06:20 | INFO | Points/sec: 2889426 (163840 điểm / 0.06 s, 20 frame)
+2026-07-08T17:06:20 | INFO | KẾT QUẢ: OK
+2026-07-08T17:06:32 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:06:32 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:06:32 | INFO | confirmConnection OK
+2026-07-08T17:06:32 | INFO | Điểm/scan: 8192 | time_stamp: 1783505161906762496
+2026-07-08T17:06:32 | INFO | Mật độ  0- 10 m:   8128 điểm
+2026-07-08T17:06:32 | INFO | Mật độ 10- 25 m:      0 điểm
+2026-07-08T17:06:32 | INFO | Mật độ 25- 50 m:      0 điểm
+2026-07-08T17:06:32 | INFO | Mật độ 50-100 m:     64 điểm
+2026-07-08T17:06:32 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:06:32 | INFO | Points/sec: 3152091 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:06:32 | INFO | KẾT QUẢ: OK
+2026-07-08T17:06:33 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:06:33 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:06:33 | INFO | confirmConnection OK
+2026-07-08T17:06:33 | INFO | Điểm/scan: 8192 | time_stamp: 1783505163232790784
+2026-07-08T17:06:33 | INFO | Mật độ  0- 10 m:   8104 điểm
+2026-07-08T17:06:33 | INFO | Mật độ 10- 25 m:      0 điểm
+2026-07-08T17:06:33 | INFO | Mật độ 25- 50 m:      0 điểm
+2026-07-08T17:06:33 | INFO | Mật độ 50-100 m:     88 điểm
+2026-07-08T17:06:34 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:06:34 | INFO | Points/sec: 2550178 (163840 điểm / 0.06 s, 20 frame)
+2026-07-08T17:06:34 | INFO | KẾT QUẢ: OK
+2026-07-08T17:06:35 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:06:35 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:06:35 | INFO | confirmConnection OK
+2026-07-08T17:06:35 | INFO | Điểm/scan: 8192 | time_stamp: 1783505164558819072
+2026-07-08T17:06:35 | INFO | Mật độ  0- 10 m:   8176 điểm
+2026-07-08T17:06:35 | INFO | Mật độ 10- 25 m:      0 điểm
+2026-07-08T17:06:35 | INFO | Mật độ 25- 50 m:      0 điểm
+2026-07-08T17:06:35 | INFO | Mật độ 50-100 m:     16 điểm
+2026-07-08T17:06:35 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:06:35 | INFO | Points/sec: 3012241 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:06:35 | INFO | KẾT QUẢ: OK
+2026-07-08T17:06:36 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:06:36 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:06:36 | INFO | confirmConnection OK
+2026-07-08T17:06:36 | INFO | Điểm/scan: 8192 | time_stamp: 1783505166088851712
+2026-07-08T17:06:36 | INFO | Mật độ  0- 10 m:   8121 điểm
+2026-07-08T17:06:36 | INFO | Mật độ 10- 25 m:      0 điểm
+2026-07-08T17:06:36 | INFO | Mật độ 25- 50 m:      0 điểm
+2026-07-08T17:06:36 | INFO | Mật độ 50-100 m:     71 điểm
+2026-07-08T17:06:37 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:06:37 | INFO | Points/sec: 2994951 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:06:37 | INFO | KẾT QUẢ: OK
+2026-07-08T17:06:38 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:06:38 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:06:38 | INFO | confirmConnection OK
+2026-07-08T17:06:38 | INFO | Điểm/scan: 8192 | time_stamp: 1783505167618884352
+2026-07-08T17:06:38 | INFO | Mật độ  0- 10 m:   8093 điểm
+2026-07-08T17:06:38 | INFO | Mật độ 10- 25 m:      0 điểm
+2026-07-08T17:06:38 | INFO | Mật độ 25- 50 m:      0 điểm
+2026-07-08T17:06:38 | INFO | Mật độ 50-100 m:     99 điểm
+2026-07-08T17:06:38 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:06:38 | INFO | Points/sec: 3289101 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:06:38 | INFO | KẾT QUẢ: OK
+2026-07-08T17:06:39 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:06:39 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:06:39 | INFO | confirmConnection OK
+2026-07-08T17:06:39 | INFO | Điểm/scan: 8192 | time_stamp: 1783505169148916992
+2026-07-08T17:06:39 | INFO | Mật độ  0- 10 m:   8165 điểm
+2026-07-08T17:06:39 | INFO | Mật độ 10- 25 m:      0 điểm
+2026-07-08T17:06:39 | INFO | Mật độ 25- 50 m:      0 điểm
+2026-07-08T17:06:39 | INFO | Mật độ 50-100 m:     27 điểm
+2026-07-08T17:06:40 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:06:40 | INFO | Points/sec: 2963933 (163840 điểm / 0.06 s, 20 frame)
+2026-07-08T17:06:40 | INFO | KẾT QUẢ: OK
+2026-07-08T17:06:41 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:06:41 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:06:41 | INFO | confirmConnection OK
+2026-07-08T17:06:41 | INFO | Điểm/scan: 8192 | time_stamp: 1783505170270940928
+2026-07-08T17:06:41 | INFO | Mật độ  0- 10 m:   8147 điểm
+2026-07-08T17:06:41 | INFO | Mật độ 10- 25 m:      0 điểm
+2026-07-08T17:06:41 | INFO | Mật độ 25- 50 m:      0 điểm
+2026-07-08T17:06:41 | INFO | Mật độ 50-100 m:     45 điểm
+2026-07-08T17:06:41 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:06:41 | INFO | Points/sec: 2984194 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:06:41 | INFO | KẾT QUẢ: OK
+2026-07-08T17:06:48 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:06:48 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:06:48 | INFO | confirmConnection OK
+2026-07-08T17:06:48 | INFO | Điểm/scan: 8192 | time_stamp: 1783505177003084544
+2026-07-08T17:06:48 | INFO | Mật độ  0- 10 m:   8161 điểm
+2026-07-08T17:06:48 | INFO | Mật độ 10- 25 m:      0 điểm
+2026-07-08T17:06:48 | INFO | Mật độ 25- 50 m:      0 điểm
+2026-07-08T17:06:48 | INFO | Mật độ 50-100 m:     31 điểm
+2026-07-08T17:06:48 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:06:48 | INFO | Points/sec: 3023888 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:06:48 | INFO | KẾT QUẢ: OK
+2026-07-08T17:06:50 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:06:50 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:06:50 | INFO | confirmConnection OK
+2026-07-08T17:06:50 | INFO | Điểm/scan: 8192 | time_stamp: 1783505178941125888
+2026-07-08T17:06:50 | INFO | Mật độ  0- 10 m:   8169 điểm
+2026-07-08T17:06:50 | INFO | Mật độ 10- 25 m:      0 điểm
+2026-07-08T17:06:50 | INFO | Mật độ 25- 50 m:      0 điểm
+2026-07-08T17:06:50 | INFO | Mật độ 50-100 m:     23 điểm
+2026-07-08T17:06:50 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:06:50 | INFO | Points/sec: 3159488 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:06:50 | INFO | KẾT QUẢ: OK
+2026-07-08T17:06:52 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:06:52 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:06:52 | INFO | confirmConnection OK
+2026-07-08T17:06:52 | INFO | Điểm/scan: 8192 | time_stamp: 1783505181287175936
+2026-07-08T17:06:52 | INFO | Mật độ  0- 10 m:   7978 điểm
+2026-07-08T17:06:52 | INFO | Mật độ 10- 25 m:      0 điểm
+2026-07-08T17:06:52 | INFO | Mật độ 25- 50 m:      0 điểm
+2026-07-08T17:06:52 | INFO | Mật độ 50-100 m:    214 điểm
+2026-07-08T17:06:53 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:06:53 | INFO | Points/sec: 3242013 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:06:53 | INFO | KẾT QUẢ: OK
+2026-07-08T17:06:58 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:06:58 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:06:58 | INFO | confirmConnection OK
+2026-07-08T17:06:58 | INFO | Điểm/scan: 8192 | time_stamp: 1783505186693291264
+2026-07-08T17:06:58 | INFO | Mật độ  0- 10 m:   8134 điểm
+2026-07-08T17:06:58 | INFO | Mật độ 10- 25 m:      0 điểm
+2026-07-08T17:06:58 | INFO | Mật độ 25- 50 m:     13 điểm
+2026-07-08T17:06:58 | INFO | Mật độ 50-100 m:     45 điểm
+2026-07-08T17:06:58 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:06:58 | INFO | Points/sec: 3197777 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:06:58 | INFO | KẾT QUẢ: OK
+2026-07-08T17:07:04 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:07:04 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:07:04 | INFO | confirmConnection OK
+2026-07-08T17:07:04 | INFO | Điểm/scan: 8192 | time_stamp: 1783505192507415296
+2026-07-08T17:07:04 | INFO | Mật độ  0- 10 m:   8141 điểm
+2026-07-08T17:07:04 | INFO | Mật độ 10- 25 m:      0 điểm
+2026-07-08T17:07:04 | INFO | Mật độ 25- 50 m:      0 điểm
+2026-07-08T17:07:04 | INFO | Mật độ 50-100 m:     51 điểm
+2026-07-08T17:07:04 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:07:04 | INFO | Points/sec: 3233491 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:07:04 | INFO | KẾT QUẢ: OK
+2026-07-08T17:14:31 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:14:31 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:14:31 | INFO | confirmConnection OK
+2026-07-08T17:14:31 | INFO | Điểm/scan: 8192 | time_stamp: 1783505654066277888
+2026-07-08T17:14:31 | INFO | Mật độ  0- 10 m:   4800 điểm
+2026-07-08T17:14:31 | INFO | Mật độ 10- 25 m:    607 điểm
+2026-07-08T17:14:31 | INFO | Mật độ 25- 50 m:    964 điểm
+2026-07-08T17:14:31 | INFO | Mật độ 50-100 m:   1821 điểm
+2026-07-08T17:14:31 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:14:31 | INFO | Points/sec: 3175428 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:14:31 | INFO | KẾT QUẢ: OK
+2026-07-08T17:15:19 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:15:19 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:15:20 | INFO | confirmConnection OK
+2026-07-08T17:15:20 | INFO | Điểm/scan: 8192 | time_stamp: 1783505699967257088
+2026-07-08T17:15:20 | INFO | Mật độ  0- 10 m:   4145 điểm
+2026-07-08T17:15:20 | INFO | Mật độ 10- 25 m:   1084 điểm
+2026-07-08T17:15:20 | INFO | Mật độ 25- 50 m:   1217 điểm
+2026-07-08T17:15:20 | INFO | Mật độ 50-100 m:   1746 điểm
+2026-07-08T17:15:20 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:15:20 | INFO | Points/sec: 3288850 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:15:20 | INFO | KẾT QUẢ: OK
+2026-07-08T17:15:42 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:15:42 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:15:42 | INFO | confirmConnection OK
+2026-07-08T17:15:42 | INFO | Điểm/scan: 8192 | time_stamp: 1783505720673698816
+2026-07-08T17:15:42 | INFO | Mật độ  0- 10 m:   4420 điểm
+2026-07-08T17:15:42 | INFO | Mật độ 10- 25 m:   1429 điểm
+2026-07-08T17:15:42 | INFO | Mật độ 25- 50 m:   1184 điểm
+2026-07-08T17:15:42 | INFO | Mật độ 50-100 m:   1159 điểm
+2026-07-08T17:15:42 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:15:42 | INFO | Points/sec: 3092984 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:15:42 | INFO | KẾT QUẢ: OK
+2026-07-08T17:20:59 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:20:59 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:20:59 | INFO | confirmConnection OK
+2026-07-08T17:20:59 | INFO | Điểm/scan: 8192 | time_stamp: 1783506018724057088
+2026-07-08T17:20:59 | INFO | Mật độ  0- 10 m:   8192 điểm
+2026-07-08T17:20:59 | INFO | Mật độ 10- 25 m:      0 điểm
+2026-07-08T17:20:59 | INFO | Mật độ 25- 50 m:      0 điểm
+2026-07-08T17:20:59 | INFO | Mật độ 50-100 m:      0 điểm
+2026-07-08T17:20:59 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:20:59 | INFO | Points/sec: 3404185 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:20:59 | INFO | KẾT QUẢ: OK
+2026-07-08T17:21:14 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:21:14 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:21:14 | INFO | confirmConnection OK
+2026-07-08T17:21:14 | INFO | Điểm/scan: 8192 | time_stamp: 1783506033616374784
+2026-07-08T17:21:14 | INFO | Mật độ  0- 10 m:   8192 điểm
+2026-07-08T17:21:14 | INFO | Mật độ 10- 25 m:      0 điểm
+2026-07-08T17:21:14 | INFO | Mật độ 25- 50 m:      0 điểm
+2026-07-08T17:21:14 | INFO | Mật độ 50-100 m:      0 điểm
+2026-07-08T17:21:14 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:21:14 | INFO | Points/sec: 3354923 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:21:14 | INFO | KẾT QUẢ: OK
+2026-07-08T17:21:19 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:21:19 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:21:19 | INFO | confirmConnection OK
+2026-07-08T17:21:19 | INFO | Điểm/scan: 8192 | time_stamp: 1783506038716483584
+2026-07-08T17:21:19 | INFO | Mật độ  0- 10 m:   8055 điểm
+2026-07-08T17:21:19 | INFO | Mật độ 10- 25 m:      0 điểm
+2026-07-08T17:21:19 | INFO | Mật độ 25- 50 m:      0 điểm
+2026-07-08T17:21:19 | INFO | Mật độ 50-100 m:    137 điểm
+2026-07-08T17:21:20 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:21:20 | INFO | Points/sec: 3236333 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:21:20 | INFO | KẾT QUẢ: OK
+2026-07-08T17:21:36 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:21:36 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:21:36 | INFO | confirmConnection OK
+2026-07-08T17:21:36 | INFO | Điểm/scan: 8192 | time_stamp: 1783506055036831744
+2026-07-08T17:21:36 | INFO | Mật độ  0- 10 m:   8163 điểm
+2026-07-08T17:21:36 | INFO | Mật độ 10- 25 m:      0 điểm
+2026-07-08T17:21:36 | INFO | Mật độ 25- 50 m:      0 điểm
+2026-07-08T17:21:36 | INFO | Mật độ 50-100 m:     29 điểm
+2026-07-08T17:21:36 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:21:36 | INFO | Points/sec: 3303406 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:21:36 | INFO | KẾT QUẢ: OK
+2026-07-08T17:21:48 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:21:48 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:21:48 | INFO | confirmConnection OK
+2026-07-08T17:21:49 | INFO | Điểm/scan: 8192 | time_stamp: 1783506067073088512
+2026-07-08T17:21:49 | INFO | Mật độ  0- 10 m:   8192 điểm
+2026-07-08T17:21:49 | INFO | Mật độ 10- 25 m:      0 điểm
+2026-07-08T17:21:49 | INFO | Mật độ 25- 50 m:      0 điểm
+2026-07-08T17:21:49 | INFO | Mật độ 50-100 m:      0 điểm
+2026-07-08T17:21:49 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:21:49 | INFO | Points/sec: 3276335 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:21:49 | INFO | KẾT QUẢ: OK
+2026-07-08T17:23:34 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:23:34 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:23:35 | INFO | confirmConnection OK
+2026-07-08T17:23:35 | INFO | Điểm/scan: 8192 | time_stamp: 1783506169993284096
+2026-07-08T17:23:35 | INFO | Mật độ  0- 10 m:   8023 điểm
+2026-07-08T17:23:35 | INFO | Mật độ 10- 25 m:      0 điểm
+2026-07-08T17:23:35 | INFO | Mật độ 25- 50 m:      0 điểm
+2026-07-08T17:23:35 | INFO | Mật độ 50-100 m:    169 điểm
+2026-07-08T17:23:35 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:23:35 | INFO | Points/sec: 3355417 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:23:35 | INFO | KẾT QUẢ: OK
+2026-07-08T17:39:19 | INFO | === Task 3: capture LiDAR ===
+2026-07-08T17:39:19 | INFO | vehicle=Drone1 lidar=LidarMain frames=20
+2026-07-08T17:39:19 | INFO | confirmConnection OK
+2026-07-08T17:39:19 | INFO | Điểm/scan: 8192 | time_stamp: 1783507128167860736
+2026-07-08T17:39:19 | INFO | Mật độ  0- 10 m:   5285 điểm
+2026-07-08T17:39:19 | INFO | Mật độ 10- 25 m:   1508 điểm
+2026-07-08T17:39:19 | INFO | Mật độ 25- 50 m:    604 điểm
+2026-07-08T17:39:19 | INFO | Mật độ 50-100 m:    795 điểm
+2026-07-08T17:39:19 | INFO | Lưu point cloud -> C:\BK_ni\CTUAV\UAV\Airsim\Data\lidar
+2026-07-08T17:39:19 | INFO | Points/sec: 3272827 (163840 điểm / 0.05 s, 20 frame)
+2026-07-08T17:39:19 | INFO | KẾT QUẢ: OK

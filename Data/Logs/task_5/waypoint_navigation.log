@@ -1,0 +1,1259 @@
+2026-07-07T11:04:10 | INFO | === Task 5: waypoint navigation ===
+2026-07-07T11:04:10 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=30s
+2026-07-07T11:04:10 | INFO | confirmConnection OK
+2026-07-07T11:04:10 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-07T11:04:10 | INFO |   wp1: NED=(10.0,0.0,-10.0) cao=10.0m v=5.0 m/s
+2026-07-07T11:04:10 | INFO |   wp2: NED=(25.0,10.0,-20.0) cao=20.0m v=5.0 m/s
+2026-07-07T11:04:10 | INFO |   wp3: NED=(15.0,22.0,-20.0) cao=20.0m v=4.0 m/s
+2026-07-07T11:04:10 | INFO |   wp4: NED=(-5.0,25.0,-14.0) cao=14.0m v=5.0 m/s
+2026-07-07T11:04:10 | INFO |   wp5: NED=(-20.0,15.0,-12.0) cao=12.0m v=5.0 m/s
+2026-07-07T11:04:10 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s
+2026-07-07T11:04:10 | INFO |   wp7: NED=(-5.0,-18.0,-10.0) cao=10.0m v=4.0 m/s
+2026-07-07T11:04:10 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-07T11:04:10 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-07T11:04:44 | INFO | === Task 5: waypoint navigation ===
+2026-07-07T11:04:44 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=30s
+2026-07-07T11:04:44 | INFO | confirmConnection OK
+2026-07-07T11:04:44 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-07T11:04:44 | INFO |   wp1: NED=(10.0,0.0,-20.0) cao=20.0m v=5.0 m/s
+2026-07-07T11:04:44 | INFO |   wp2: NED=(25.0,10.0,-20.0) cao=20.0m v=5.0 m/s
+2026-07-07T11:04:44 | INFO |   wp3: NED=(15.0,22.0,-20.0) cao=20.0m v=4.0 m/s
+2026-07-07T11:04:44 | INFO |   wp4: NED=(-5.0,25.0,-14.0) cao=14.0m v=5.0 m/s
+2026-07-07T11:04:44 | INFO |   wp5: NED=(-20.0,15.0,-12.0) cao=12.0m v=5.0 m/s
+2026-07-07T11:04:44 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s
+2026-07-07T11:04:44 | INFO |   wp7: NED=(-5.0,-18.0,-10.0) cao=10.0m v=4.0 m/s
+2026-07-07T11:04:44 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-07T11:04:44 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-07T11:04:54 | INFO | Đã xoá đường bay preview.
+2026-07-07T11:05:01 | INFO | === Task 5: waypoint navigation ===
+2026-07-07T11:05:01 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=30s
+2026-07-07T11:05:01 | INFO | confirmConnection OK
+2026-07-07T11:05:01 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-07T11:05:01 | INFO |   wp1: NED=(10.0,0.0,-10.0) cao=10.0m v=5.0 m/s
+2026-07-07T11:05:01 | INFO |   wp2: NED=(25.0,10.0,-20.0) cao=20.0m v=5.0 m/s
+2026-07-07T11:05:01 | INFO |   wp3: NED=(15.0,22.0,-20.0) cao=20.0m v=4.0 m/s
+2026-07-07T11:05:01 | INFO |   wp4: NED=(-5.0,25.0,-14.0) cao=14.0m v=5.0 m/s
+2026-07-07T11:05:01 | INFO |   wp5: NED=(-20.0,15.0,-12.0) cao=12.0m v=5.0 m/s
+2026-07-07T11:05:01 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s
+2026-07-07T11:05:01 | INFO |   wp7: NED=(-5.0,-18.0,-10.0) cao=10.0m v=4.0 m/s
+2026-07-07T11:05:01 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-07T11:05:01 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-07T11:05:18 | INFO | === Task 5: waypoint navigation ===
+2026-07-07T11:05:18 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=30s
+2026-07-07T11:05:18 | INFO | confirmConnection OK
+2026-07-07T11:05:18 | INFO | Takeoff...
+2026-07-07T11:05:22 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-07T11:05:26 | INFO | wp1 | đích NED=(10.0,0.0,-10.0) cao=10.0m | thực=(12.09,-0.00,-10.52) | sai số=2.153 m | 4.52s | TỚI
+2026-07-07T11:05:26 | INFO |    gps=(47.6416046, -122.1399863, 134.42) lidar_points=0
+2026-07-07T11:05:32 | INFO | wp2 | đích NED=(25.0,10.0,-20.0) cao=20.0m | thực=(26.83,11.45,-20.50) | sai số=2.391 m | 6.02s | TỚI
+2026-07-07T11:05:32 | INFO |    gps=(47.6417372, -122.139834, 144.4) lidar_points=0
+2026-07-07T11:05:38 | INFO | wp3 | đích NED=(15.0,22.0,-20.0) cao=20.0m | thực=(14.36,22.54,-20.84) | sai số=1.187 m | 6.03s | TỚI
+2026-07-07T11:05:38 | INFO |    gps=(47.641625, -122.1396863, 144.74) lidar_points=0
+2026-07-07T11:05:45 | INFO | wp4 | đích NED=(-5.0,25.0,-14.0) cao=14.0m | thực=(-6.95,25.17,-14.81) | sai số=2.120 m | 6.53s | TỚI
+2026-07-07T11:05:45 | INFO |    gps=(47.6414334, -122.1396513, 138.71) lidar_points=0
+2026-07-07T11:05:51 | INFO | wp5 | đích NED=(-20.0,15.0,-12.0) cao=12.0m | thực=(-21.06,14.03,-13.00) | sai số=1.743 m | 5.53s | TỚI
+2026-07-07T11:05:51 | INFO |    gps=(47.6413065, -122.1397996, 136.9) lidar_points=0
+2026-07-07T11:06:06 | INFO | Hạ cánh an toàn...
+2026-07-07T11:06:15 | ERROR | cleanup lỗi: Client is closed, connection could not be set
+2026-07-07T11:07:39 | INFO | === Task 5: waypoint navigation ===
+2026-07-07T11:07:39 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=30s
+2026-07-07T11:07:39 | INFO | confirmConnection OK
+2026-07-07T11:07:39 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-07T11:07:39 | INFO |   wp1: NED=(10.0,0.0,-10.0) cao=10.0m v=5.0 m/s
+2026-07-07T11:07:39 | INFO |   wp2: NED=(25.0,10.0,-20.0) cao=20.0m v=5.0 m/s
+2026-07-07T11:07:39 | INFO |   wp3: NED=(15.0,22.0,-20.0) cao=20.0m v=4.0 m/s
+2026-07-07T11:07:39 | INFO |   wp4: NED=(-5.0,25.0,-14.0) cao=14.0m v=5.0 m/s
+2026-07-07T11:07:39 | INFO |   wp5: NED=(-20.0,15.0,-12.0) cao=12.0m v=5.0 m/s
+2026-07-07T11:07:39 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s
+2026-07-07T11:07:39 | INFO |   wp7: NED=(-5.0,-18.0,-10.0) cao=10.0m v=4.0 m/s
+2026-07-07T11:07:39 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-07T11:07:39 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-07T11:08:08 | INFO | === Task 5: waypoint navigation ===
+2026-07-07T11:08:08 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=30s
+2026-07-07T11:08:08 | INFO | confirmConnection OK
+2026-07-07T11:08:08 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-07T11:08:08 | INFO |   wp1: NED=(10.0,0.0,-20.0) cao=20.0m v=5.0 m/s
+2026-07-07T11:08:08 | INFO |   wp2: NED=(25.0,10.0,-20.0) cao=20.0m v=5.0 m/s
+2026-07-07T11:08:08 | INFO |   wp3: NED=(15.0,22.0,-20.0) cao=20.0m v=4.0 m/s
+2026-07-07T11:08:08 | INFO |   wp4: NED=(-5.0,25.0,-14.0) cao=14.0m v=5.0 m/s
+2026-07-07T11:08:08 | INFO |   wp5: NED=(-20.0,15.0,-12.0) cao=12.0m v=5.0 m/s
+2026-07-07T11:08:08 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s
+2026-07-07T11:08:08 | INFO |   wp7: NED=(-5.0,-18.0,-10.0) cao=10.0m v=4.0 m/s
+2026-07-07T11:08:08 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-07T11:08:08 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-07T11:08:19 | INFO | Đã xoá đường bay preview.
+2026-07-07T11:08:26 | INFO | === Task 5: waypoint navigation ===
+2026-07-07T11:08:26 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=30s
+2026-07-07T11:08:26 | INFO | confirmConnection OK
+2026-07-07T11:08:26 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-07T11:08:26 | INFO |   wp1: NED=(10.0,0.0,-10.0) cao=10.0m v=5.0 m/s
+2026-07-07T11:08:26 | INFO |   wp2: NED=(25.0,10.0,-20.0) cao=20.0m v=5.0 m/s
+2026-07-07T11:08:26 | INFO |   wp3: NED=(15.0,22.0,-20.0) cao=20.0m v=4.0 m/s
+2026-07-07T11:08:26 | INFO |   wp4: NED=(-5.0,25.0,-14.0) cao=14.0m v=5.0 m/s
+2026-07-07T11:08:26 | INFO |   wp5: NED=(-20.0,15.0,-12.0) cao=12.0m v=5.0 m/s
+2026-07-07T11:08:26 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s
+2026-07-07T11:08:26 | INFO |   wp7: NED=(-5.0,-18.0,-10.0) cao=10.0m v=4.0 m/s
+2026-07-07T11:08:26 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-07T11:08:26 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-07T11:08:34 | INFO | === Task 5: waypoint navigation ===
+2026-07-07T11:08:34 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=30s
+2026-07-07T11:08:34 | INFO | confirmConnection OK
+2026-07-07T11:08:34 | INFO | Takeoff...
+2026-07-07T11:08:38 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-07T11:08:43 | INFO | wp1 | đích NED=(10.0,0.0,-10.0) cao=10.0m | thực=(12.31,-0.00,-10.54) | sai số=2.368 m | 4.51s | TỚI
+2026-07-07T11:08:43 | INFO |    gps=(47.6416065, -122.1399863, 134.44) lidar_points=0
+2026-07-07T11:08:49 | INFO | wp2 | đích NED=(25.0,10.0,-20.0) cao=20.0m | thực=(26.92,11.60,-20.44) | sai số=2.543 m | 6.02s | TỚI
+2026-07-07T11:08:49 | INFO |    gps=(47.641738, -122.1398319, 144.35) lidar_points=0
+2026-07-07T11:08:55 | INFO | wp3 | đích NED=(15.0,22.0,-20.0) cao=20.0m | thực=(13.84,22.93,-20.83) | sai số=1.702 m | 6.02s | TỚI
+2026-07-07T11:08:55 | INFO |    gps=(47.6416204, -122.1396812, 144.73) lidar_points=0
+2026-07-07T11:09:01 | INFO | wp4 | đích NED=(-5.0,25.0,-14.0) cao=14.0m | thực=(-6.03,25.01,-14.68) | sai số=1.238 m | 6.01s | TỚI
+2026-07-07T11:09:01 | INFO |    gps=(47.6414416, -122.1396535, 138.58) lidar_points=0
+2026-07-07T11:09:06 | INFO | wp5 | đích NED=(-20.0,15.0,-12.0) cao=12.0m | thực=(-21.03,14.09,-13.00) | sai số=1.701 m | 5.51s | TỚI
+2026-07-07T11:09:06 | INFO |    gps=(47.6413067, -122.1397988, 136.91) lidar_points=0
+2026-07-07T11:09:13 | INFO | wp6 | đích NED=(-22.0,-8.0,-10.0) cao=10.0m | thực=(-21.98,-10.62,-10.91) | sai số=2.771 m | 7.02s | TỚI
+2026-07-07T11:09:13 | INFO |    gps=(47.6412982, -122.1401276, 134.81) lidar_points=0
+2026-07-07T11:09:20 | INFO | wp7 | đích NED=(-5.0,-18.0,-10.0) cao=10.0m | thực=(-3.09,-18.68,-10.74) | sai số=2.156 m | 7.02s | TỚI
+2026-07-07T11:09:20 | INFO |    gps=(47.641468, -122.1402349, 134.64) lidar_points=0
+2026-07-07T11:09:20 | INFO | --- TỔNG KẾT ---
+2026-07-07T11:09:20 | INFO | Waypoint tới: 7/7 | sai số mean=2.068 max=2.771 min=1.238 m | mission=42.12 s | 0 ảnh | 0 point cloud
+2026-07-07T11:09:20 | INFO | Lưu quỹ đạo -> C:\BK_ni\CTUAV\UAV\Airsim\Data\Logs\task_5\task5_trajectory.png
+2026-07-07T11:09:20 | INFO | Lưu mission log -> C:\BK_ni\CTUAV\UAV\Airsim\Data\Logs\task_5\task5_mission.json
+2026-07-07T11:09:20 | INFO | KẾT QUẢ: OK
+2026-07-07T11:09:20 | INFO | Hạ cánh an toàn...
+2026-07-07T11:23:25 | INFO | === Task 5: waypoint navigation ===
+2026-07-07T11:23:25 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=30s
+2026-07-07T11:23:25 | INFO | confirmConnection OK
+2026-07-07T11:23:25 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-07T11:23:25 | INFO |   wp1: NED=(10.0,0.0,-10.0) cao=10.0m v=5.0 m/s
+2026-07-07T11:23:25 | INFO |   wp2: NED=(25.0,10.0,-20.0) cao=20.0m v=5.0 m/s
+2026-07-07T11:23:25 | INFO |   wp3: NED=(15.0,22.0,-20.0) cao=20.0m v=4.0 m/s
+2026-07-07T11:23:25 | INFO |   wp4: NED=(-5.0,25.0,-14.0) cao=14.0m v=5.0 m/s
+2026-07-07T11:23:25 | INFO |   wp5: NED=(-20.0,15.0,-12.0) cao=12.0m v=5.0 m/s
+2026-07-07T11:23:25 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s
+2026-07-07T11:23:25 | INFO |   wp7: NED=(-5.0,-18.0,-10.0) cao=10.0m v=4.0 m/s
+2026-07-07T11:23:25 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-07T11:23:25 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-07T11:23:51 | INFO | === Task 5: waypoint navigation ===
+2026-07-07T11:23:51 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=30s
+2026-07-07T11:23:51 | INFO | confirmConnection OK
+2026-07-07T11:23:51 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-07T11:23:51 | INFO |   wp1: NED=(10.0,0.0,-5.0) cao=5.0m v=5.0 m/s
+2026-07-07T11:23:51 | INFO |   wp2: NED=(25.0,10.0,-20.0) cao=20.0m v=5.0 m/s
+2026-07-07T11:23:51 | INFO |   wp3: NED=(15.0,22.0,-20.0) cao=20.0m v=4.0 m/s
+2026-07-07T11:23:51 | INFO |   wp4: NED=(-5.0,25.0,-14.0) cao=14.0m v=5.0 m/s
+2026-07-07T11:23:51 | INFO |   wp5: NED=(-20.0,15.0,-12.0) cao=12.0m v=5.0 m/s
+2026-07-07T11:23:51 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s
+2026-07-07T11:23:51 | INFO |   wp7: NED=(-5.0,-18.0,-10.0) cao=10.0m v=4.0 m/s
+2026-07-07T11:23:51 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-07T11:23:51 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-07T11:24:06 | INFO | === Task 5: waypoint navigation ===
+2026-07-07T11:24:06 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-07T11:24:06 | INFO | confirmConnection OK
+2026-07-07T11:24:06 | INFO | Takeoff...
+2026-07-07T11:24:10 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-07T11:24:14 | INFO | wp1 | đích NED=(10.0,0.0,-5.0) cao=5.0m | thực=(12.15,-0.00,-5.24) | sai số=2.166 m | 4.01s | TỚI
+2026-07-07T11:24:14 | INFO |    gps=(47.6416051, -122.1399863, 129.14) lidar_points=0
+2026-07-07T11:24:21 | INFO | wp2 | đích NED=(25.0,10.0,-20.0) cao=20.0m | thực=(26.69,11.55,-20.48) | sai số=2.341 m | 7.02s | TỚI
+2026-07-07T11:24:21 | INFO |    gps=(47.6417359, -122.1398327, 144.38) lidar_points=0
+2026-07-07T11:24:23 | INFO | Hạ cánh an toàn...
+2026-07-07T11:24:43 | INFO | === Task 5: waypoint navigation ===
+2026-07-07T11:24:43 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-07T11:24:43 | INFO | confirmConnection OK
+2026-07-07T11:24:43 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-07T11:24:43 | INFO |   wp1: NED=(10.0,0.0,-1.0) cao=1.0m v=5.0 m/s
+2026-07-07T11:24:43 | INFO |   wp2: NED=(25.0,10.0,-20.0) cao=20.0m v=5.0 m/s
+2026-07-07T11:24:43 | INFO |   wp3: NED=(15.0,22.0,-20.0) cao=20.0m v=4.0 m/s
+2026-07-07T11:24:43 | INFO |   wp4: NED=(-5.0,25.0,-14.0) cao=14.0m v=5.0 m/s
+2026-07-07T11:24:43 | INFO |   wp5: NED=(-20.0,15.0,-12.0) cao=12.0m v=5.0 m/s
+2026-07-07T11:24:43 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s
+2026-07-07T11:24:43 | INFO |   wp7: NED=(-5.0,-18.0,-10.0) cao=10.0m v=4.0 m/s
+2026-07-07T11:24:43 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-07T11:24:43 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-07T11:24:52 | INFO | === Task 5: waypoint navigation ===
+2026-07-07T11:24:52 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-07T11:24:52 | INFO | confirmConnection OK
+2026-07-07T11:24:52 | INFO | Takeoff...
+2026-07-07T11:24:56 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-07T11:25:07 | INFO | wp1 | đích NED=(10.0,0.0,-1.0) cao=1.0m | thực=(18.25,16.02,-14.44) | sai số=22.481 m | 11.03s | MISS/TIMEOUT
+2026-07-07T11:25:07 | INFO |    gps=(47.64166, -122.1397731, 138.34) lidar_points=0
+2026-07-07T11:25:11 | INFO | wp2 | đích NED=(25.0,10.0,-20.0) cao=20.0m | thực=(26.95,8.42,-20.36) | sai số=2.535 m | 4.01s | TỚI
+2026-07-07T11:25:11 | INFO |    gps=(47.6417382, -122.1398743, 144.26) lidar_points=0
+2026-07-07T11:25:17 | INFO | wp3 | đích NED=(15.0,22.0,-20.0) cao=20.0m | thực=(13.98,23.02,-20.83) | sai số=1.665 m | 6.51s | TỚI
+2026-07-07T11:25:17 | INFO |    gps=(47.6416216, -122.13968, 144.73) lidar_points=0
+2026-07-07T11:25:23 | INFO | wp4 | đích NED=(-5.0,25.0,-14.0) cao=14.0m | thực=(-6.94,24.98,-14.74) | sai số=2.073 m | 6.01s | TỚI
+2026-07-07T11:25:23 | INFO |    gps=(47.6414335, -122.1396538, 138.64) lidar_points=0
+2026-07-07T11:25:29 | INFO | wp5 | đích NED=(-20.0,15.0,-12.0) cao=12.0m | thực=(-21.98,13.20,-12.92) | sai số=2.831 m | 5.51s | TỚI
+2026-07-07T11:25:29 | INFO |    gps=(47.6412982, -122.1398106, 136.83) lidar_points=0
+2026-07-07T11:25:37 | ERROR | LỖI (TransportError): Retry connection over the limit
+2026-07-07T11:25:37 | INFO | Hạ cánh an toàn...
+2026-07-07T11:25:37 | ERROR | cleanup lỗi: Client is closed, connection could not be set
+2026-07-07T11:27:08 | INFO | === Task 5: waypoint navigation ===
+2026-07-07T11:27:08 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=30s
+2026-07-07T11:27:08 | INFO | confirmConnection OK
+2026-07-07T11:27:08 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-07T11:27:08 | INFO |   wp1: NED=(10.0,0.0,-1.0) cao=1.0m v=5.0 m/s
+2026-07-07T11:27:08 | INFO |   wp2: NED=(25.0,10.0,-20.0) cao=20.0m v=5.0 m/s
+2026-07-07T11:27:08 | INFO |   wp3: NED=(15.0,22.0,-20.0) cao=20.0m v=4.0 m/s
+2026-07-07T11:27:08 | INFO |   wp4: NED=(-5.0,25.0,-14.0) cao=14.0m v=5.0 m/s
+2026-07-07T11:27:08 | INFO |   wp5: NED=(-20.0,15.0,-12.0) cao=12.0m v=5.0 m/s
+2026-07-07T11:27:08 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s
+2026-07-07T11:27:08 | INFO |   wp7: NED=(-5.0,-18.0,-10.0) cao=10.0m v=4.0 m/s
+2026-07-07T11:27:08 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-07T11:27:08 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-07T11:27:21 | INFO | === Task 5: waypoint navigation ===
+2026-07-07T11:27:21 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=30s
+2026-07-07T11:27:21 | INFO | confirmConnection OK
+2026-07-07T11:27:21 | INFO | Takeoff...
+2026-07-07T11:27:25 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-07T11:27:29 | INFO | wp1 | đích NED=(10.0,0.0,-1.0) cao=1.0m | thực=(12.25,0.00,-2.01) | sai số=2.471 m | 4.01s | TỚI
+2026-07-07T11:27:29 | INFO |    gps=(47.641606, -122.1399863, 125.91) lidar_points=0
+2026-07-07T11:27:30 | INFO | Hạ cánh an toàn...
+2026-07-07T11:27:41 | INFO | === Task 5: waypoint navigation ===
+2026-07-07T11:27:41 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-07T11:27:41 | INFO | confirmConnection OK
+2026-07-07T11:27:41 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-07T11:27:41 | INFO |   wp1: NED=(10.0,0.0,-1.0) cao=1.0m v=5.0 m/s
+2026-07-07T11:27:41 | INFO |   wp2: NED=(25.0,10.0,-20.0) cao=20.0m v=5.0 m/s
+2026-07-07T11:27:41 | INFO |   wp3: NED=(15.0,22.0,-20.0) cao=20.0m v=4.0 m/s
+2026-07-07T11:27:41 | INFO |   wp4: NED=(-5.0,25.0,-14.0) cao=14.0m v=5.0 m/s
+2026-07-07T11:27:41 | INFO |   wp5: NED=(-20.0,15.0,-12.0) cao=12.0m v=5.0 m/s
+2026-07-07T11:27:41 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s
+2026-07-07T11:27:41 | INFO |   wp7: NED=(-5.0,-18.0,-10.0) cao=10.0m v=4.0 m/s
+2026-07-07T11:27:41 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-07T11:27:41 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-07T11:27:50 | INFO | === Task 5: waypoint navigation ===
+2026-07-07T11:27:50 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-07T11:27:50 | INFO | confirmConnection OK
+2026-07-07T11:27:50 | INFO | Takeoff...
+2026-07-07T11:27:54 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-07T11:27:57 | INFO | wp1 | đích NED=(10.0,0.0,-1.0) cao=1.0m | thực=(7.97,-1.23,-1.93) | sai số=2.549 m | 3.51s | TỚI
+2026-07-07T11:27:57 | INFO |    gps=(47.6415675, -122.1400026, 125.83) lidar_points=0
+2026-07-07T11:28:08 | INFO | wp2 | đích NED=(25.0,10.0,-20.0) cao=20.0m | thực=(16.39,4.67,-11.41) | sai số=13.279 m | 11.03s | MISS/TIMEOUT
+2026-07-07T11:28:08 | INFO |    gps=(47.6416432, -122.1399242, 135.32) lidar_points=0
+2026-07-07T11:28:15 | INFO | wp3 | đích NED=(15.0,22.0,-20.0) cao=20.0m | thực=(14.90,23.06,-19.91) | sai số=1.065 m | 6.52s | TỚI
+2026-07-07T11:28:15 | INFO |    gps=(47.6416299, -122.1396795, 143.81) lidar_points=0
+2026-07-07T11:28:21 | INFO | wp4 | đích NED=(-5.0,25.0,-14.0) cao=14.0m | thực=(-7.54,25.18,-14.83) | sai số=2.674 m | 6.52s | TỚI
+2026-07-07T11:28:21 | INFO |    gps=(47.6414281, -122.1396513, 138.73) lidar_points=0
+2026-07-07T11:28:27 | INFO | wp5 | đích NED=(-20.0,15.0,-12.0) cao=12.0m | thực=(-21.85,13.27,-12.95) | sai số=2.705 m | 5.52s | TỚI
+2026-07-07T11:28:27 | INFO |    gps=(47.6412993, -122.1398097, 136.85) lidar_points=0
+2026-07-07T11:28:33 | INFO | wp6 | đích NED=(-22.0,-8.0,-10.0) cao=10.0m | thực=(-21.89,-10.31,-10.99) | sai số=2.514 m | 6.52s | TỚI
+2026-07-07T11:28:33 | INFO |    gps=(47.641299, -122.1401235, 134.89) lidar_points=0
+2026-07-07T11:28:34 | INFO | Hạ cánh an toàn...
+2026-07-07T18:45:35 | INFO | === Task 5: waypoint navigation ===
+2026-07-07T18:45:35 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-07T18:45:35 | INFO | confirmConnection OK
+2026-07-07T18:45:35 | INFO | Takeoff...
+2026-07-07T18:45:39 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-07T18:45:43 | INFO | wp1 | đích NED=(10.0,0.0,-1.0) cao=1.0m | thực=(11.37,0.00,-2.05) | sai số=1.728 m | 4.02s | TỚI
+2026-07-07T18:45:44 | INFO |    lidar: task5_wp1_lidar.png (8192 điểm)
+2026-07-07T18:45:44 | INFO |    gps=(47.6415981, -122.1399863, 125.95) lidar_points=8192
+2026-07-07T18:46:08 | INFO | Hạ cánh an toàn...
+2026-07-08T08:56:00 | INFO | === Task 5: waypoint navigation ===
+2026-07-08T08:56:00 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-08T08:56:00 | INFO | confirmConnection OK
+2026-07-08T08:56:00 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-08T08:56:00 | INFO |   wp1: NED=(10.0,0.0,-1.0) cao=1.0m v=5.0 m/s
+2026-07-08T08:56:00 | INFO |   wp2: NED=(25.0,10.0,-20.0) cao=20.0m v=5.0 m/s
+2026-07-08T08:56:00 | INFO |   wp3: NED=(15.0,22.0,-20.0) cao=20.0m v=4.0 m/s
+2026-07-08T08:56:00 | INFO |   wp4: NED=(-5.0,25.0,-14.0) cao=14.0m v=5.0 m/s
+2026-07-08T08:56:00 | INFO |   wp5: NED=(-20.0,15.0,-12.0) cao=12.0m v=5.0 m/s
+2026-07-08T08:56:00 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s
+2026-07-08T08:56:00 | INFO |   wp7: NED=(-5.0,-18.0,-10.0) cao=10.0m v=4.0 m/s
+2026-07-08T08:56:00 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-08T08:56:00 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-08T08:56:21 | INFO | === Task 5: waypoint navigation ===
+2026-07-08T08:56:21 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-08T08:56:21 | INFO | confirmConnection OK
+2026-07-08T08:56:21 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-08T08:56:21 | INFO |   wp1: NED=(10.0,0.0,-1.0) cao=1.0m v=5.0 m/s
+2026-07-08T08:56:21 | INFO |   wp2: NED=(25.0,10.0,-20.0) cao=20.0m v=5.0 m/s
+2026-07-08T08:56:21 | INFO |   wp3: NED=(15.0,22.0,-20.0) cao=20.0m v=4.0 m/s
+2026-07-08T08:56:21 | INFO |   wp4: NED=(-5.0,25.0,-14.0) cao=14.0m v=5.0 m/s
+2026-07-08T08:56:21 | INFO |   wp5: NED=(-20.0,15.0,-12.0) cao=12.0m v=5.0 m/s
+2026-07-08T08:56:21 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s
+2026-07-08T08:56:21 | INFO |   wp7: NED=(-5.0,-18.0,-10.0) cao=10.0m v=4.0 m/s
+2026-07-08T08:56:21 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-08T08:56:21 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-08T08:56:22 | INFO | Đã xoá đường bay preview.
+2026-07-08T08:59:28 | INFO | === Task 5: waypoint navigation ===
+2026-07-08T08:59:28 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-08T08:59:28 | INFO | confirmConnection OK
+2026-07-08T08:59:28 | INFO | Takeoff...
+2026-07-08T08:59:32 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-08T08:59:36 | INFO | wp1 | đích NED=(10.0,0.0,-1.0) cao=1.0m | thực=(12.19,0.00,-2.02) | sai số=2.415 m | 4.01s | TỚI
+2026-07-08T08:59:36 | INFO |    lidar: task5_wp1_lidar.png (8192 điểm)
+2026-07-08T08:59:36 | INFO |    gps=(47.6416055, -122.1399863, 125.92) lidar_points=8192
+2026-07-08T08:59:47 | INFO | wp2 | đích NED=(25.0,10.0,-20.0) cao=20.0m | thực=(18.38,3.54,-9.11) | sai số=14.287 m | 11.03s | MISS/TIMEOUT
+2026-07-08T08:59:48 | INFO |    lidar: task5_wp2_lidar.png (8192 điểm)
+2026-07-08T08:59:48 | INFO |    gps=(47.6416611, -122.1399392, 133.01) lidar_points=8192
+2026-07-08T08:59:59 | INFO | wp3 | đích NED=(15.0,22.0,-20.0) cao=20.0m | thực=(20.83,3.28,0.70) | sai số=28.513 m | 11.03s | MISS/TIMEOUT
+2026-07-08T08:59:59 | INFO |    lidar: task5_wp3_lidar.png (8192 điểm)
+2026-07-08T08:59:59 | INFO |    gps=(47.6416832, -122.1399427, 123.2) lidar_points=8192
+2026-07-08T09:00:10 | INFO | wp4 | đích NED=(-5.0,25.0,-14.0) cao=14.0m | thực=(20.83,3.28,0.70) | sai số=36.813 m | 11.03s | MISS/TIMEOUT
+2026-07-08T09:00:10 | INFO |    lidar: task5_wp4_lidar.png (8192 điểm)
+2026-07-08T09:00:10 | INFO |    gps=(47.6416832, -122.1399427, 123.2) lidar_points=8192
+2026-07-08T09:00:21 | INFO | wp5 | đích NED=(-20.0,15.0,-12.0) cao=12.0m | thực=(20.83,3.28,0.70) | sai số=44.338 m | 11.02s | MISS/TIMEOUT
+2026-07-08T09:00:21 | INFO |    lidar: task5_wp5_lidar.png (8192 điểm)
+2026-07-08T09:00:21 | INFO |    gps=(47.6416832, -122.1399427, 123.2) lidar_points=8192
+2026-07-08T09:00:32 | INFO | wp6 | đích NED=(-22.0,-8.0,-10.0) cao=10.0m | thực=(20.83,3.28,0.70) | sai số=45.564 m | 11.03s | MISS/TIMEOUT
+2026-07-08T09:00:32 | INFO |    lidar: task5_wp6_lidar.png (8192 điểm)
+2026-07-08T09:00:32 | INFO |    gps=(47.6416832, -122.1399427, 123.2) lidar_points=8192
+2026-07-08T09:00:43 | INFO | wp7 | đích NED=(-5.0,-18.0,-10.0) cao=10.0m | thực=(20.83,3.28,0.70) | sai số=35.134 m | 11.03s | MISS/TIMEOUT
+2026-07-08T09:00:44 | INFO |    lidar: task5_wp7_lidar.png (8192 điểm)
+2026-07-08T09:00:44 | INFO |    gps=(47.6416832, -122.1399427, 123.2) lidar_points=8192
+2026-07-08T09:00:44 | INFO | --- TỔNG KẾT ---
+2026-07-08T09:00:44 | INFO | Waypoint tới: 1/7 | sai số mean=29.581 max=45.564 min=2.415 m | mission=71.51 s | 0 ảnh | 7 point cloud
+2026-07-08T09:00:44 | INFO | Lưu quỹ đạo -> C:\BK_ni\CTUAV\UAV\Airsim\Data\Logs\task_5\task5_trajectory.png
+2026-07-08T09:00:44 | INFO | Lưu mission log -> C:\BK_ni\CTUAV\UAV\Airsim\Data\Logs\task_5\task5_mission.json
+2026-07-08T09:00:44 | INFO | HOLD: đang hover. Enter=chụp tay, gõ 'q' rồi Enter=hạ cánh.
+2026-07-08T09:40:05 | INFO | HOLD xong: 0 ảnh chụp tay.
+2026-07-08T09:40:05 | INFO | KẾT QUẢ: OK
+2026-07-08T09:40:05 | INFO | Hạ cánh an toàn...
+2026-07-08T09:40:15 | INFO | === Task 5: waypoint navigation ===
+2026-07-08T09:40:15 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-08T09:40:15 | INFO | confirmConnection OK
+2026-07-08T09:40:15 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-08T09:40:15 | INFO |   wp1: NED=(10.0,0.0,-1.0) cao=1.0m v=5.0 m/s hold=0s
+2026-07-08T09:40:15 | INFO |   wp2: NED=(25.0,10.0,-20.0) cao=20.0m v=5.0 m/s hold=0s
+2026-07-08T09:40:15 | INFO |   wp3: NED=(15.0,22.0,-20.0) cao=20.0m v=4.0 m/s hold=0s
+2026-07-08T09:40:15 | INFO |   wp4: NED=(-5.0,25.0,-14.0) cao=14.0m v=5.0 m/s hold=0s
+2026-07-08T09:40:15 | INFO |   wp5: NED=(-20.0,15.0,-12.0) cao=12.0m v=5.0 m/s hold=0s
+2026-07-08T09:40:15 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s hold=0s
+2026-07-08T09:40:15 | INFO |   wp7: NED=(-5.0,-18.0,-10.0) cao=10.0m v=4.0 m/s hold=0s
+2026-07-08T09:40:15 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-08T09:40:15 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-08T09:40:23 | INFO | === Task 5: waypoint navigation ===
+2026-07-08T09:40:23 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-08T09:40:23 | INFO | confirmConnection OK
+2026-07-08T09:40:23 | INFO | Takeoff...
+2026-07-08T09:40:27 | INFO | Mẹo: ấn Enter khi đang bay -> hover 5s tại chỗ rồi bay về điểm đầu A.
+2026-07-08T09:40:27 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-08T09:40:31 | INFO | wp1 | đích NED=(10.0,0.0,-1.0) cao=1.0m | thực=(12.24,-0.00,-2.03) | sai số=2.463 m | 4.02s | TỚI
+2026-07-08T09:40:31 | INFO |    lidar: task5_wp1_lidar.png (8192 điểm)
+2026-07-08T09:40:31 | INFO |    gps=(47.6416059, -122.1399863, 125.93) lidar_points=8192
+2026-07-08T09:40:42 | INFO | wp2 | đích NED=(25.0,10.0,-20.0) cao=20.0m | thực=(17.44,3.57,-9.55) | sai số=14.410 m | 11.03s | MISS/TIMEOUT
+2026-07-08T09:40:43 | INFO |    lidar: task5_wp2_lidar.png (8192 điểm)
+2026-07-08T09:40:43 | INFO |    gps=(47.6416526, -122.1399388, 133.45) lidar_points=8192
+2026-07-08T09:40:54 | INFO | wp3 | đích NED=(15.0,22.0,-20.0) cao=20.0m | thực=(17.15,3.29,0.50) | sai số=27.835 m | 11.03s | MISS/TIMEOUT
+2026-07-08T09:40:54 | INFO |    lidar: task5_wp3_lidar.png (8192 điểm)
+2026-07-08T09:40:54 | INFO |    gps=(47.6416501, -122.1399425, 123.42) lidar_points=8192
+2026-07-08T09:41:05 | INFO | wp4 | đích NED=(-5.0,25.0,-14.0) cao=14.0m | thực=(17.14,3.29,0.70) | sai số=34.319 m | 11.03s | MISS/TIMEOUT
+2026-07-08T09:41:05 | INFO |    lidar: task5_wp4_lidar.png (8192 điểm)
+2026-07-08T09:41:05 | INFO |    gps=(47.64165, -122.1399426, 123.2) lidar_points=8192
+2026-07-08T09:41:11 | INFO | Hạ cánh an toàn...
+2026-07-08T09:43:25 | INFO | === Task 5: waypoint navigation ===
+2026-07-08T09:43:25 | ERROR | Không thấy mission JSON: Configs\waypoints\mission_02.json
+2026-07-08T09:44:06 | INFO | === Task 5: waypoint navigation ===
+2026-07-08T09:44:06 | ERROR | Không thấy mission JSON: Configs\waypoints\mission_02.json
+2026-07-08T09:45:51 | INFO | === Task 5: waypoint navigation ===
+2026-07-08T09:45:51 | INFO | Mission 'ab_return' | 2 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-08T09:45:51 | INFO | confirmConnection OK
+2026-07-08T09:45:51 | INFO | Takeoff...
+2026-07-08T09:45:55 | INFO | Mẹo: ấn Enter khi đang bay -> hover 5s tại chỗ rồi bay về điểm đầu A.
+2026-07-08T09:45:55 | INFO | Đã vẽ đường bay demo (2 đoạn) trong world.
+2026-07-08T09:45:59 | INFO | B | đích NED=(5.0,0.0,-5.0) cao=5.0m | thực=(5.63,0.00,-4.72) | sai số=0.689 m | 3.51s | TỚI
+2026-07-08T09:45:59 | INFO |    lidar: task5_B_lidar.png (8192 điểm)
+2026-07-08T09:45:59 | INFO |    gps=(47.6415465, -122.1399863, 128.62) lidar_points=8192
+2026-07-08T09:46:29 | INFO | Hạ cánh an toàn...
+2026-07-08T09:46:32 | INFO | === Task 5: waypoint navigation ===
+2026-07-08T09:46:32 | INFO | Mission 'ab_return' | 2 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-08T09:46:32 | INFO | confirmConnection OK
+2026-07-08T09:46:32 | INFO | Takeoff...
+2026-07-08T09:46:36 | INFO | Mẹo: ấn Enter khi đang bay -> hover 5s tại chỗ rồi bay về điểm đầu A.
+2026-07-08T09:46:36 | INFO | Đã vẽ đường bay demo (2 đoạn) trong world.
+2026-07-08T09:46:38 | INFO | B | đích NED=(5.0,0.0,-5.0) cao=5.0m | thực=(4.80,0.00,-3.83) | sai số=1.188 m | 2.00s | NGẮT
+2026-07-08T09:46:38 | INFO |    lidar: task5_B_lidar.png (8192 điểm)
+2026-07-08T09:46:38 | INFO |    gps=(47.6415391, -122.1399863, 127.73) lidar_points=8192
+2026-07-08T09:46:57 | INFO | Hạ cánh an toàn...
+2026-07-08T09:56:57 | INFO | === Task 5: waypoint navigation ===
+2026-07-08T09:56:57 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-08T09:56:58 | INFO | confirmConnection OK
+2026-07-08T09:56:58 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-08T09:56:58 | INFO |   wp1: NED=(10.0,0.0,-1.0) cao=1.0m v=5.0 m/s hold=0s
+2026-07-08T09:56:58 | INFO |   wp2: NED=(25.0,10.0,-20.0) cao=20.0m v=5.0 m/s hold=0s
+2026-07-08T09:56:58 | INFO |   wp3: NED=(15.0,22.0,-20.0) cao=20.0m v=4.0 m/s hold=0s
+2026-07-08T09:56:58 | INFO |   wp4: NED=(-5.0,25.0,-14.0) cao=14.0m v=5.0 m/s hold=0s
+2026-07-08T09:56:58 | INFO |   wp5: NED=(-20.0,15.0,-12.0) cao=12.0m v=5.0 m/s hold=0s
+2026-07-08T09:56:58 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s hold=0s
+2026-07-08T09:56:58 | INFO |   wp7: NED=(-5.0,-18.0,-10.0) cao=10.0m v=4.0 m/s hold=0s
+2026-07-08T09:56:58 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-08T09:56:58 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-08T09:57:03 | INFO | Đã xoá đường bay preview.
+2026-07-08T09:58:53 | INFO | === Task 5: waypoint navigation ===
+2026-07-08T09:58:53 | INFO | Mission 'ab_return' | 2 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-08T09:58:53 | INFO | confirmConnection OK
+2026-07-08T09:58:53 | INFO | Takeoff...
+2026-07-08T09:58:57 | INFO | Mẹo: ấn Enter khi đang bay -> hover 5s tại chỗ rồi bay về điểm đầu A.
+2026-07-08T09:58:57 | INFO | Đã vẽ đường bay demo (2 đoạn) trong world.
+2026-07-08T09:59:02 | INFO | B | đích NED=(10.0,0.0,-5.0) cao=5.0m | thực=(11.07,0.00,-4.82) | sai số=1.087 m | 5.52s | TỚI
+2026-07-08T09:59:02 | INFO |    lidar: task5_B_lidar.png (8192 điểm)
+2026-07-08T09:59:02 | INFO |    gps=(47.6415954, -122.1399863, 128.72) lidar_points=8192
+2026-07-08T09:59:24 | INFO | Hạ cánh an toàn...
+2026-07-08T10:00:14 | INFO | === Task 5: waypoint navigation ===
+2026-07-08T10:00:14 | INFO | Mission 'ab_return' | 2 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-08T10:00:14 | INFO | confirmConnection OK
+2026-07-08T10:00:14 | INFO | Takeoff...
+2026-07-08T10:00:17 | INFO | Mẹo: ấn Enter khi đang bay -> hover 5s tại chỗ rồi bay về điểm đầu A.
+2026-07-08T10:00:17 | INFO | Đã vẽ đường bay demo (2 đoạn) trong world.
+2026-07-08T10:00:20 | INFO | B | đích NED=(10.0,0.0,-5.0) cao=5.0m | thực=(10.09,0.00,-5.24) | sai số=0.258 m | 2.52s | TỚI
+2026-07-08T10:00:20 | INFO |    lidar: task5_B_lidar.png (8192 điểm)
+2026-07-08T10:00:20 | INFO |    gps=(47.6415866, -122.1399863, 129.14) lidar_points=8192
+2026-07-08T10:00:40 | INFO | Hạ cánh an toàn...
+2026-07-08T10:02:25 | INFO | === Task 5: waypoint navigation ===
+2026-07-08T10:02:25 | INFO | Mission 'ab_return' | 2 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-08T10:02:25 | INFO | confirmConnection OK
+2026-07-08T10:02:25 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-08T10:02:25 | INFO |   B: NED=(20.0,0.0,-5.0) cao=5.0m v=3.0 m/s hold=5s
+2026-07-08T10:02:25 | INFO |   A: NED=(0.0,0.0,-5.0) cao=5.0m v=3.0 m/s hold=5s
+2026-07-08T10:02:25 | INFO | Đã vẽ đường bay demo (2 đoạn) trong world.
+2026-07-08T10:02:25 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-08T10:02:36 | INFO | Đã xoá đường bay preview.
+2026-07-08T10:02:56 | INFO | === Task 5: waypoint navigation ===
+2026-07-08T10:02:56 | INFO | Mission 'ab_return' | 2 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-08T10:02:56 | INFO | confirmConnection OK
+2026-07-08T10:02:56 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-08T10:02:56 | INFO |   B: NED=(30.0,0.0,-5.0) cao=5.0m v=3.0 m/s hold=5s
+2026-07-08T10:02:56 | INFO |   A: NED=(0.0,0.0,-5.0) cao=5.0m v=3.0 m/s hold=5s
+2026-07-08T10:02:56 | INFO | Đã vẽ đường bay demo (2 đoạn) trong world.
+2026-07-08T10:02:56 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-08T10:03:07 | INFO | === Task 5: waypoint navigation ===
+2026-07-08T10:03:07 | INFO | Mission 'ab_return' | 2 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-08T10:03:07 | INFO | confirmConnection OK
+2026-07-08T10:03:07 | INFO | Takeoff...
+2026-07-08T10:03:11 | INFO | Mẹo: ấn Enter khi đang bay -> hover 5s tại chỗ rồi bay về điểm đầu A.
+2026-07-08T10:03:11 | INFO | Đã vẽ đường bay demo (2 đoạn) trong world.
+2026-07-08T10:03:19 | INFO | B | đích NED=(30.0,0.0,-5.0) cao=5.0m | thực=(16.75,0.00,-2.94) | sai số=13.409 m | 7.52s | NGẮT
+2026-07-08T10:03:19 | INFO |    lidar: task5_B_lidar.png (8192 điểm)
+2026-07-08T10:03:19 | INFO |    gps=(47.6416465, -122.1399863, 126.84) lidar_points=8192
+2026-07-08T10:03:51 | ERROR | LỖI (TransportError): Retry connection over the limit
+2026-07-08T10:03:51 | INFO | Hạ cánh an toàn...
+2026-07-08T10:03:51 | ERROR | cleanup lỗi: Client is closed, connection could not be set
+2026-07-08T10:04:33 | INFO | === Task 5: waypoint navigation ===
+2026-07-08T10:04:33 | INFO | Mission 'ab_return' | 2 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-08T10:04:33 | INFO | confirmConnection OK
+2026-07-08T10:04:33 | INFO | Takeoff...
+2026-07-08T10:04:37 | INFO | Mẹo: ấn Enter khi đang bay -> hover 5s tại chỗ rồi bay về điểm đầu A.
+2026-07-08T10:04:37 | INFO | Đã vẽ đường bay demo (2 đoạn) trong world.
+2026-07-08T10:04:41 | INFO | B | đích NED=(30.0,0.0,-5.0) cao=5.0m | thực=(6.14,-0.00,-1.43) | sai số=24.130 m | 3.51s | NGẮT
+2026-07-08T10:04:41 | INFO |    lidar: task5_B_lidar.png (8192 điểm)
+2026-07-08T10:04:41 | INFO |    gps=(47.641551, -122.1399863, 125.33) lidar_points=8192
+2026-07-08T10:05:58 | INFO | Hạ cánh an toàn...
+2026-07-08T10:06:05 | INFO | === Task 5: waypoint navigation ===
+2026-07-08T10:06:05 | INFO | Mission 'ab_return' | 2 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-08T10:06:05 | INFO | confirmConnection OK
+2026-07-08T10:06:05 | INFO | Takeoff...
+2026-07-08T10:06:05 | INFO | Mẹo: ấn Enter khi đang bay -> hover 5s tại chỗ rồi bay về điểm đầu A.
+2026-07-08T10:06:05 | INFO | Đã vẽ đường bay demo (2 đoạn) trong world.
+2026-07-08T10:06:16 | INFO | B | đích NED=(30.0,0.0,-5.0) cao=5.0m | thực=(30.05,-0.00,-4.76) | sai số=0.244 m | 11.03s | MISS/TIMEOUT
+2026-07-08T10:06:17 | INFO |    lidar: task5_B_lidar.png (8192 điểm)
+2026-07-08T10:06:17 | INFO |    gps=(47.6417661, -122.1399863, 128.66) lidar_points=8192
+2026-07-08T10:09:10 | INFO | === Task 5: waypoint navigation ===
+2026-07-08T10:09:10 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-08T10:09:11 | INFO | confirmConnection OK
+2026-07-08T10:09:11 | INFO | Takeoff...
+2026-07-08T10:09:14 | INFO | Mẹo: ấn Enter khi đang bay -> hover 5s tại chỗ rồi bay về điểm đầu A.
+2026-07-08T10:09:14 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-08T10:09:21 | INFO | wp1 | đích NED=(10.0,0.0,-1.0) cao=1.0m | thực=(7.48,0.00,-1.89) | sai số=2.676 m | 6.32s | TỚI
+2026-07-08T10:09:21 | INFO |    lidar: task5_wp1_lidar.png (8192 điểm)
+2026-07-08T10:09:21 | INFO |    gps=(47.6415631, -122.1399863, 125.79) lidar_points=8192
+2026-07-08T10:10:01 | INFO | Hạ cánh an toàn...
+2026-07-08T10:10:04 | INFO | === Task 5: waypoint navigation ===
+2026-07-08T10:10:04 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-08T10:10:16 | INFO | === Task 5: waypoint navigation ===
+2026-07-08T10:10:16 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-08T10:10:20 | INFO | Hạ cánh an toàn...
+2026-07-08T10:12:03 | INFO | === Task 5: waypoint navigation ===
+2026-07-08T10:12:03 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-08T10:12:03 | INFO | confirmConnection OK
+2026-07-08T10:12:03 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-08T10:12:03 | INFO |   wp1: NED=(10.0,0.0,-1.0) cao=1.0m v=5.0 m/s hold=0s
+2026-07-08T10:12:03 | INFO |   wp2: NED=(25.0,10.0,-20.0) cao=20.0m v=5.0 m/s hold=0s
+2026-07-08T10:12:03 | INFO |   wp3: NED=(15.0,22.0,-20.0) cao=20.0m v=4.0 m/s hold=0s
+2026-07-08T10:12:03 | INFO |   wp4: NED=(-5.0,25.0,-14.0) cao=14.0m v=5.0 m/s hold=0s
+2026-07-08T10:12:03 | INFO |   wp5: NED=(-20.0,15.0,-12.0) cao=12.0m v=5.0 m/s hold=0s
+2026-07-08T10:12:03 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s hold=0s
+2026-07-08T10:12:03 | INFO |   wp7: NED=(-5.0,-18.0,-10.0) cao=10.0m v=4.0 m/s hold=0s
+2026-07-08T10:12:03 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-08T10:12:03 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-08T10:12:07 | INFO | === Task 5: waypoint navigation ===
+2026-07-08T10:12:07 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-08T10:12:07 | INFO | confirmConnection OK
+2026-07-08T10:12:07 | INFO | Takeoff...
+2026-07-08T10:12:10 | INFO | Mẹo: ấn Enter khi đang bay -> hover 5s tại chỗ rồi bay về điểm đầu A.
+2026-07-08T10:12:10 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-08T10:12:14 | INFO | wp1 | đích NED=(10.0,0.0,-1.0) cao=1.0m | thực=(12.19,0.00,-2.02) | sai số=2.417 m | 4.01s | TỚI
+2026-07-08T10:12:15 | INFO |    lidar: task5_wp1_lidar.png (8192 điểm)
+2026-07-08T10:12:15 | INFO |    gps=(47.6416055, -122.1399863, 125.92) lidar_points=8192
+2026-07-08T10:12:38 | INFO | === Task 5: waypoint navigation ===
+2026-07-08T10:12:38 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-08T10:12:38 | INFO | confirmConnection OK
+2026-07-08T10:12:38 | INFO | Takeoff...
+2026-07-08T10:12:42 | INFO | Mẹo: ấn Enter khi đang bay -> hover 5s tại chỗ rồi bay về điểm đầu A.
+2026-07-08T10:12:42 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-08T10:12:53 | INFO | wp1 | đích NED=(10.0,0.0,-1.0) cao=1.0m | thực=(9.86,0.00,-3.02) | sai số=2.021 m | 11.03s | MISS/TIMEOUT
+2026-07-08T10:12:53 | INFO |    lidar: task5_wp1_lidar.png (8192 điểm)
+2026-07-08T10:12:53 | INFO |    gps=(47.6415845, -122.1399863, 126.92) lidar_points=8192
+2026-07-08T10:13:53 | ERROR | LỖI (TransportError): Retry connection over the limit
+2026-07-08T10:13:53 | ERROR | LỖI (TransportError): Retry connection over the limit
+2026-07-08T10:13:53 | INFO | Hạ cánh an toàn...
+2026-07-08T10:13:53 | ERROR | cleanup lỗi: Client is closed, connection could not be set
+2026-07-08T10:13:53 | INFO | Hạ cánh an toàn...
+2026-07-08T10:13:53 | ERROR | cleanup lỗi: Client is closed, connection could not be set
+2026-07-08T13:43:35 | INFO | === Task 5: waypoint navigation ===
+2026-07-08T13:43:35 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-08T13:43:35 | INFO | confirmConnection OK
+2026-07-08T13:43:35 | INFO | Takeoff...
+2026-07-08T13:43:38 | INFO | Mẹo: ấn Enter khi đang bay -> hover 5s tại chỗ rồi bay về điểm đầu A.
+2026-07-08T13:43:38 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-08T13:43:42 | INFO | wp1 | đích NED=(10.0,0.0,-1.0) cao=1.0m | thực=(12.44,0.00,-1.98) | sai số=2.630 m | 4.10s | TỚI
+2026-07-08T13:43:43 | INFO |    lidar: task5_wp1_lidar.png (8192 điểm)
+2026-07-08T13:43:43 | INFO |    gps=(47.6416077, -122.1399863, 125.88) lidar_points=8192
+2026-07-08T13:43:46 | INFO | Hạ cánh an toàn...
+2026-07-09T14:54:44 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T14:54:44 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-09T14:54:44 | INFO | confirmConnection OK
+2026-07-09T14:54:44 | INFO | Takeoff...
+2026-07-09T14:54:48 | INFO | Mẹo: ấn Enter khi đang bay -> hover 5s tại chỗ rồi bay về điểm đầu A.
+2026-07-09T14:54:48 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T14:54:52 | INFO | wp1 | đích NED=(10.0,0.0,-1.0) cao=1.0m | thực=(12.27,0.00,-2.00) | sai số=2.481 m | 4.01s | TỚI
+2026-07-09T14:54:52 | INFO |    lidar: task5_wp1_lidar.png (8192 điểm)
+2026-07-09T14:54:52 | INFO |    gps=(47.6416062, -122.1399863, 125.9) lidar_points=8192
+2026-07-09T14:54:54 | INFO | Hạ cánh an toàn...
+2026-07-09T14:55:04 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T14:55:04 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-09T14:55:04 | INFO | confirmConnection OK
+2026-07-09T14:55:04 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-09T14:55:04 | INFO |   wp1: NED=(10.0,0.0,-1.0) cao=1.0m v=5.0 m/s hold=0s
+2026-07-09T14:55:04 | INFO |   wp2: NED=(25.0,10.0,-20.0) cao=20.0m v=5.0 m/s hold=0s
+2026-07-09T14:55:04 | INFO |   wp3: NED=(15.0,22.0,-20.0) cao=20.0m v=4.0 m/s hold=0s
+2026-07-09T14:55:04 | INFO |   wp4: NED=(-5.0,25.0,-14.0) cao=14.0m v=5.0 m/s hold=0s
+2026-07-09T14:55:04 | INFO |   wp5: NED=(-20.0,15.0,-12.0) cao=12.0m v=5.0 m/s hold=0s
+2026-07-09T14:55:04 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s hold=0s
+2026-07-09T14:55:04 | INFO |   wp7: NED=(-5.0,-18.0,-10.0) cao=10.0m v=4.0 m/s hold=0s
+2026-07-09T14:55:04 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T14:55:04 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-09T14:58:19 | INFO | Đã xoá đường bay preview.
+2026-07-09T14:58:20 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T14:58:20 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-09T14:58:20 | INFO | confirmConnection OK
+2026-07-09T14:58:20 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-09T14:58:20 | INFO |   wp1: NED=(10.0,0.0,-20.0) cao=20.0m v=5.0 m/s hold=0s
+2026-07-09T14:58:20 | INFO |   wp2: NED=(25.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T14:58:20 | INFO |   wp3: NED=(15.0,22.0,-45.0) cao=45.0m v=4.0 m/s hold=0s
+2026-07-09T14:58:20 | INFO |   wp4: NED=(-5.0,25.0,-50.0) cao=50.0m v=5.0 m/s hold=0s
+2026-07-09T14:58:20 | INFO |   wp5: NED=(-20.0,15.0,-35.0) cao=35.0m v=5.0 m/s hold=0s
+2026-07-09T14:58:20 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s hold=0s
+2026-07-09T14:58:20 | INFO |   wp7: NED=(-5.0,-18.0,-0.0) cao=0.0m v=4.0 m/s hold=0s
+2026-07-09T14:58:20 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T14:58:20 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-09T14:58:51 | INFO | Đã xoá đường bay preview.
+2026-07-09T14:58:52 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T14:58:52 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-09T14:58:53 | INFO | confirmConnection OK
+2026-07-09T14:58:53 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-09T14:58:53 | INFO |   wp1: NED=(10.0,0.0,-20.0) cao=20.0m v=5.0 m/s hold=0s
+2026-07-09T14:58:53 | INFO |   wp2: NED=(55.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T14:58:53 | INFO |   wp3: NED=(15.0,22.0,-45.0) cao=45.0m v=4.0 m/s hold=0s
+2026-07-09T14:58:53 | INFO |   wp4: NED=(-5.0,25.0,-50.0) cao=50.0m v=5.0 m/s hold=0s
+2026-07-09T14:58:53 | INFO |   wp5: NED=(-20.0,15.0,-35.0) cao=35.0m v=5.0 m/s hold=0s
+2026-07-09T14:58:53 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s hold=0s
+2026-07-09T14:58:53 | INFO |   wp7: NED=(-5.0,-18.0,-0.0) cao=0.0m v=4.0 m/s hold=0s
+2026-07-09T14:58:53 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T14:58:53 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-09T14:59:30 | INFO | Đã xoá đường bay preview.
+2026-07-09T14:59:32 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T14:59:32 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-09T14:59:32 | INFO | confirmConnection OK
+2026-07-09T14:59:32 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-09T14:59:32 | INFO |   wp1: NED=(10.0,0.0,-20.0) cao=20.0m v=5.0 m/s hold=0s
+2026-07-09T14:59:32 | INFO |   wp2: NED=(55.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T14:59:32 | INFO |   wp3: NED=(55.0,30.0,-45.0) cao=45.0m v=4.0 m/s hold=0s
+2026-07-09T14:59:32 | INFO |   wp4: NED=(-5.0,25.0,-50.0) cao=50.0m v=5.0 m/s hold=0s
+2026-07-09T14:59:32 | INFO |   wp5: NED=(-20.0,15.0,-35.0) cao=35.0m v=5.0 m/s hold=0s
+2026-07-09T14:59:32 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s hold=0s
+2026-07-09T14:59:32 | INFO |   wp7: NED=(-5.0,-18.0,-0.0) cao=0.0m v=4.0 m/s hold=0s
+2026-07-09T14:59:32 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T14:59:32 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-09T14:59:55 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T14:59:55 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-09T14:59:55 | INFO | confirmConnection OK
+2026-07-09T14:59:55 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-09T14:59:55 | INFO |   wp1: NED=(5.0,0.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T14:59:55 | INFO |   wp2: NED=(55.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T14:59:55 | INFO |   wp3: NED=(55.0,30.0,-45.0) cao=45.0m v=4.0 m/s hold=0s
+2026-07-09T14:59:55 | INFO |   wp4: NED=(-5.0,25.0,-50.0) cao=50.0m v=5.0 m/s hold=0s
+2026-07-09T14:59:55 | INFO |   wp5: NED=(-20.0,15.0,-35.0) cao=35.0m v=5.0 m/s hold=0s
+2026-07-09T14:59:55 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s hold=0s
+2026-07-09T14:59:55 | INFO |   wp7: NED=(-5.0,-18.0,-0.0) cao=0.0m v=4.0 m/s hold=0s
+2026-07-09T14:59:55 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T14:59:55 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-09T15:00:26 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T15:00:26 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-09T15:00:26 | INFO | confirmConnection OK
+2026-07-09T15:00:26 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-09T15:00:26 | INFO |   wp1: NED=(5.0,0.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:00:26 | INFO |   wp2: NED=(70.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:00:26 | INFO |   wp3: NED=(55.0,30.0,-45.0) cao=45.0m v=4.0 m/s hold=0s
+2026-07-09T15:00:26 | INFO |   wp4: NED=(-5.0,25.0,-50.0) cao=50.0m v=5.0 m/s hold=0s
+2026-07-09T15:00:26 | INFO |   wp5: NED=(-20.0,15.0,-35.0) cao=35.0m v=5.0 m/s hold=0s
+2026-07-09T15:00:26 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s hold=0s
+2026-07-09T15:00:26 | INFO |   wp7: NED=(-5.0,-18.0,-0.0) cao=0.0m v=4.0 m/s hold=0s
+2026-07-09T15:00:26 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T15:00:26 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-09T15:01:12 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T15:01:12 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-09T15:01:12 | INFO | confirmConnection OK
+2026-07-09T15:01:12 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-09T15:01:12 | INFO |   wp1: NED=(5.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:01:12 | INFO |   wp2: NED=(70.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:01:12 | INFO |   wp3: NED=(55.0,30.0,-30.0) cao=30.0m v=4.0 m/s hold=0s
+2026-07-09T15:01:12 | INFO |   wp4: NED=(-5.0,25.0,-50.0) cao=50.0m v=5.0 m/s hold=0s
+2026-07-09T15:01:12 | INFO |   wp5: NED=(-20.0,15.0,-35.0) cao=35.0m v=5.0 m/s hold=0s
+2026-07-09T15:01:12 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s hold=0s
+2026-07-09T15:01:12 | INFO |   wp7: NED=(-5.0,-18.0,-0.0) cao=0.0m v=4.0 m/s hold=0s
+2026-07-09T15:01:12 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T15:01:12 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-09T15:01:46 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T15:01:46 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-09T15:01:46 | INFO | confirmConnection OK
+2026-07-09T15:01:46 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-09T15:01:46 | INFO |   wp1: NED=(5.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:01:46 | INFO |   wp2: NED=(70.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:01:46 | INFO |   wp3: NED=(70.0,60.0,-30.0) cao=30.0m v=4.0 m/s hold=0s
+2026-07-09T15:01:46 | INFO |   wp4: NED=(-5.0,25.0,-50.0) cao=50.0m v=5.0 m/s hold=0s
+2026-07-09T15:01:46 | INFO |   wp5: NED=(-20.0,15.0,-35.0) cao=35.0m v=5.0 m/s hold=0s
+2026-07-09T15:01:46 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s hold=0s
+2026-07-09T15:01:46 | INFO |   wp7: NED=(-5.0,-18.0,-0.0) cao=0.0m v=4.0 m/s hold=0s
+2026-07-09T15:01:46 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T15:01:46 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-09T15:02:54 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T15:02:54 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-09T15:02:54 | INFO | confirmConnection OK
+2026-07-09T15:02:54 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-09T15:02:54 | INFO |   wp1: NED=(5.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:02:54 | INFO |   wp2: NED=(70.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:02:54 | INFO |   wp3: NED=(70.0,60.0,-30.0) cao=30.0m v=4.0 m/s hold=0s
+2026-07-09T15:02:54 | INFO |   wp4: NED=(-5.0,60.0,-50.0) cao=50.0m v=5.0 m/s hold=0s
+2026-07-09T15:02:54 | INFO |   wp5: NED=(-20.0,15.0,-35.0) cao=35.0m v=5.0 m/s hold=0s
+2026-07-09T15:02:54 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s hold=0s
+2026-07-09T15:02:54 | INFO |   wp7: NED=(-5.0,-18.0,-0.0) cao=0.0m v=4.0 m/s hold=0s
+2026-07-09T15:02:54 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T15:02:54 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-09T15:03:13 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T15:03:13 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-09T15:03:14 | INFO | confirmConnection OK
+2026-07-09T15:03:14 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-09T15:03:14 | INFO |   wp1: NED=(5.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:03:14 | INFO |   wp2: NED=(70.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:03:14 | INFO |   wp3: NED=(70.0,60.0,-30.0) cao=30.0m v=4.0 m/s hold=0s
+2026-07-09T15:03:14 | INFO |   wp4: NED=(0.0,60.0,-50.0) cao=50.0m v=5.0 m/s hold=0s
+2026-07-09T15:03:14 | INFO |   wp5: NED=(-20.0,15.0,-35.0) cao=35.0m v=5.0 m/s hold=0s
+2026-07-09T15:03:14 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s hold=0s
+2026-07-09T15:03:14 | INFO |   wp7: NED=(-5.0,-18.0,-0.0) cao=0.0m v=4.0 m/s hold=0s
+2026-07-09T15:03:14 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T15:03:14 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-09T15:03:25 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T15:03:25 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-09T15:03:25 | INFO | confirmConnection OK
+2026-07-09T15:03:25 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-09T15:03:25 | INFO |   wp1: NED=(5.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:03:25 | INFO |   wp2: NED=(70.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:03:25 | INFO |   wp3: NED=(70.0,60.0,-30.0) cao=30.0m v=4.0 m/s hold=0s
+2026-07-09T15:03:25 | INFO |   wp4: NED=(20.0,60.0,-50.0) cao=50.0m v=5.0 m/s hold=0s
+2026-07-09T15:03:25 | INFO |   wp5: NED=(-20.0,15.0,-35.0) cao=35.0m v=5.0 m/s hold=0s
+2026-07-09T15:03:25 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s hold=0s
+2026-07-09T15:03:25 | INFO |   wp7: NED=(-5.0,-18.0,-0.0) cao=0.0m v=4.0 m/s hold=0s
+2026-07-09T15:03:25 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T15:03:25 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-09T15:04:35 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T15:04:35 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-09T15:04:35 | INFO | confirmConnection OK
+2026-07-09T15:04:35 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-09T15:04:35 | INFO |   wp1: NED=(5.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:04:35 | INFO |   wp2: NED=(70.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:04:35 | INFO |   wp3: NED=(70.0,60.0,-30.0) cao=30.0m v=4.0 m/s hold=0s
+2026-07-09T15:04:35 | INFO |   wp4: NED=(20.0,60.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:04:35 | INFO |   wp5: NED=(-20.0,15.0,-35.0) cao=35.0m v=5.0 m/s hold=0s
+2026-07-09T15:04:35 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s hold=0s
+2026-07-09T15:04:35 | INFO |   wp7: NED=(-5.0,-18.0,-0.0) cao=0.0m v=4.0 m/s hold=0s
+2026-07-09T15:04:35 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T15:04:35 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-09T15:04:48 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T15:04:48 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-09T15:04:48 | INFO | confirmConnection OK
+2026-07-09T15:04:48 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-09T15:04:48 | INFO |   wp1: NED=(5.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:04:48 | INFO |   wp2: NED=(70.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:04:48 | INFO |   wp3: NED=(70.0,60.0,-30.0) cao=30.0m v=4.0 m/s hold=0s
+2026-07-09T15:04:48 | INFO |   wp4: NED=(50.0,60.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:04:48 | INFO |   wp5: NED=(-20.0,15.0,-35.0) cao=35.0m v=5.0 m/s hold=0s
+2026-07-09T15:04:48 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s hold=0s
+2026-07-09T15:04:48 | INFO |   wp7: NED=(-5.0,-18.0,-0.0) cao=0.0m v=4.0 m/s hold=0s
+2026-07-09T15:04:48 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T15:04:48 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-09T15:05:00 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T15:05:00 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-09T15:05:00 | INFO | confirmConnection OK
+2026-07-09T15:05:00 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-09T15:05:00 | INFO |   wp1: NED=(5.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:05:00 | INFO |   wp2: NED=(70.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:05:00 | INFO |   wp3: NED=(70.0,60.0,-30.0) cao=30.0m v=4.0 m/s hold=0s
+2026-07-09T15:05:00 | INFO |   wp4: NED=(-50.0,60.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:05:00 | INFO |   wp5: NED=(-20.0,15.0,-35.0) cao=35.0m v=5.0 m/s hold=0s
+2026-07-09T15:05:00 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s hold=0s
+2026-07-09T15:05:00 | INFO |   wp7: NED=(-5.0,-18.0,-0.0) cao=0.0m v=4.0 m/s hold=0s
+2026-07-09T15:05:00 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T15:05:00 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-09T15:05:22 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T15:05:22 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-09T15:05:22 | INFO | confirmConnection OK
+2026-07-09T15:05:22 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-09T15:05:22 | INFO |   wp1: NED=(5.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:05:22 | INFO |   wp2: NED=(70.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:05:22 | INFO |   wp3: NED=(70.0,60.0,-30.0) cao=30.0m v=4.0 m/s hold=0s
+2026-07-09T15:05:22 | INFO |   wp4: NED=(-30.0,60.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:05:22 | INFO |   wp5: NED=(-20.0,15.0,-35.0) cao=35.0m v=5.0 m/s hold=0s
+2026-07-09T15:05:22 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s hold=0s
+2026-07-09T15:05:22 | INFO |   wp7: NED=(-5.0,-18.0,-0.0) cao=0.0m v=4.0 m/s hold=0s
+2026-07-09T15:05:22 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T15:05:22 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-09T15:05:51 | INFO | Đã xoá đường bay preview.
+2026-07-09T15:05:52 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T15:05:52 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-09T15:05:52 | INFO | confirmConnection OK
+2026-07-09T15:05:52 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-09T15:05:52 | INFO |   wp1: NED=(5.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:05:52 | INFO |   wp2: NED=(70.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:05:52 | INFO |   wp3: NED=(70.0,60.0,-30.0) cao=30.0m v=4.0 m/s hold=0s
+2026-07-09T15:05:52 | INFO |   wp4: NED=(-30.0,60.0,-20.0) cao=20.0m v=5.0 m/s hold=0s
+2026-07-09T15:05:52 | INFO |   wp5: NED=(-20.0,15.0,-35.0) cao=35.0m v=5.0 m/s hold=0s
+2026-07-09T15:05:52 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s hold=0s
+2026-07-09T15:05:52 | INFO |   wp7: NED=(-5.0,-18.0,-0.0) cao=0.0m v=4.0 m/s hold=0s
+2026-07-09T15:05:52 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T15:05:52 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-09T15:06:13 | INFO | Đã xoá đường bay preview.
+2026-07-09T15:06:14 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T15:06:14 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-09T15:06:14 | INFO | confirmConnection OK
+2026-07-09T15:06:14 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-09T15:06:14 | INFO |   wp1: NED=(5.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:06:14 | INFO |   wp2: NED=(70.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:06:14 | INFO |   wp3: NED=(70.0,60.0,-30.0) cao=30.0m v=4.0 m/s hold=0s
+2026-07-09T15:06:14 | INFO |   wp4: NED=(-30.0,60.0,-20.0) cao=20.0m v=5.0 m/s hold=0s
+2026-07-09T15:06:14 | INFO |   wp5: NED=(-30.0,15.0,-20.0) cao=20.0m v=5.0 m/s hold=0s
+2026-07-09T15:06:14 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s hold=0s
+2026-07-09T15:06:14 | INFO |   wp7: NED=(-5.0,-18.0,-0.0) cao=0.0m v=4.0 m/s hold=0s
+2026-07-09T15:06:14 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T15:06:14 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-09T15:06:34 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T15:06:34 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-09T15:06:35 | INFO | confirmConnection OK
+2026-07-09T15:06:35 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-09T15:06:35 | INFO |   wp1: NED=(5.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:06:35 | INFO |   wp2: NED=(70.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:06:35 | INFO |   wp3: NED=(70.0,60.0,-30.0) cao=30.0m v=4.0 m/s hold=0s
+2026-07-09T15:06:35 | INFO |   wp4: NED=(-30.0,60.0,-20.0) cao=20.0m v=5.0 m/s hold=0s
+2026-07-09T15:06:35 | INFO |   wp5: NED=(-30.0,10.0,-20.0) cao=20.0m v=5.0 m/s hold=0s
+2026-07-09T15:06:35 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s hold=0s
+2026-07-09T15:06:35 | INFO |   wp7: NED=(-5.0,-18.0,-0.0) cao=0.0m v=4.0 m/s hold=0s
+2026-07-09T15:06:35 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T15:06:35 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-09T15:07:10 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T15:07:10 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-09T15:07:10 | INFO | confirmConnection OK
+2026-07-09T15:07:10 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-09T15:07:10 | INFO |   wp1: NED=(5.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:07:10 | INFO |   wp2: NED=(70.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:07:10 | INFO |   wp3: NED=(70.0,60.0,-30.0) cao=30.0m v=4.0 m/s hold=0s
+2026-07-09T15:07:10 | INFO |   wp4: NED=(-30.0,60.0,-20.0) cao=20.0m v=5.0 m/s hold=0s
+2026-07-09T15:07:10 | INFO |   wp5: NED=(-30.0,30.0,-20.0) cao=20.0m v=5.0 m/s hold=0s
+2026-07-09T15:07:10 | INFO |   wp6: NED=(-22.0,-8.0,-10.0) cao=10.0m v=5.0 m/s hold=0s
+2026-07-09T15:07:10 | INFO |   wp7: NED=(-5.0,-18.0,-0.0) cao=0.0m v=4.0 m/s hold=0s
+2026-07-09T15:07:10 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T15:07:10 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-09T15:07:27 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T15:07:27 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-09T15:07:27 | INFO | confirmConnection OK
+2026-07-09T15:07:27 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-09T15:07:27 | INFO |   wp1: NED=(5.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:07:27 | INFO |   wp2: NED=(70.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T15:07:27 | INFO |   wp3: NED=(70.0,60.0,-30.0) cao=30.0m v=4.0 m/s hold=0s
+2026-07-09T15:07:27 | INFO |   wp4: NED=(-30.0,60.0,-20.0) cao=20.0m v=5.0 m/s hold=0s
+2026-07-09T15:07:27 | INFO |   wp5: NED=(-30.0,30.0,-20.0) cao=20.0m v=5.0 m/s hold=0s
+2026-07-09T15:07:27 | INFO |   wp6: NED=(-22.0,-8.0,-50.0) cao=50.0m v=5.0 m/s hold=0s
+2026-07-09T15:07:27 | INFO |   wp7: NED=(-5.0,-18.0,-0.0) cao=0.0m v=4.0 m/s hold=0s
+2026-07-09T15:07:27 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T15:07:27 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.
+2026-07-09T15:08:34 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T15:08:34 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=10s
+2026-07-09T15:08:34 | INFO | confirmConnection OK
+2026-07-09T15:08:34 | INFO | Takeoff...
+2026-07-09T15:08:38 | INFO | Mẹo: ấn Enter khi đang bay -> hover 5s tại chỗ rồi bay về điểm đầu A.
+2026-07-09T15:08:38 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T15:08:45 | INFO | wp1 | đích NED=(5.0,10.0,-30.0) cao=30.0m | thực=(5.46,8.88,-25.44) | sai số=4.714 m | 6.61s | NGẮT
+2026-07-09T15:08:45 | INFO |    lidar: task5_wp1_lidar.png (8192 điểm)
+2026-07-09T15:08:45 | INFO |    gps=(47.641545, -122.1398682, 149.34) lidar_points=8192
+2026-07-09T15:09:10 | INFO | Hạ cánh an toàn...
+2026-07-09T15:09:58 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T15:09:58 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.0m, timeout/wp=30s
+2026-07-09T15:09:58 | INFO | confirmConnection OK
+2026-07-09T15:09:58 | INFO | Takeoff...
+2026-07-09T15:09:58 | INFO | Mẹo: ấn Enter khi đang bay -> hover 5s tại chỗ rồi bay về điểm đầu A.
+2026-07-09T15:09:58 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T15:10:03 | INFO | wp1 | đích NED=(5.0,10.0,-30.0) cao=30.0m | thực=(4.77,10.55,-31.28) | sai số=1.410 m | 5.01s | TỚI
+2026-07-09T15:10:03 | INFO |    lidar: task5_wp1_lidar.png (8192 điểm)
+2026-07-09T15:10:03 | INFO |    gps=(47.6415388, -122.139846, 155.18) lidar_points=8192
+2026-07-09T15:10:38 | INFO | Hạ cánh an toàn...
+2026-07-09T15:11:07 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T15:11:07 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.0m, timeout/wp=30s
+2026-07-09T15:11:08 | INFO | confirmConnection OK
+2026-07-09T15:11:08 | INFO | Takeoff...
+2026-07-09T15:11:11 | INFO | Mẹo: ấn Enter khi đang bay -> hover 5s tại chỗ rồi bay về điểm đầu A.
+2026-07-09T15:11:11 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T15:11:19 | INFO | wp1 | đích NED=(5.0,10.0,-30.0) cao=30.0m | thực=(5.53,11.06,-31.28) | sai số=1.745 m | 8.02s | TỚI
+2026-07-09T15:11:19 | INFO |    lidar: task5_wp1_lidar.png (8192 điểm)
+2026-07-09T15:11:19 | INFO |    gps=(47.6415456, -122.1398391, 155.18) lidar_points=8192
+2026-07-09T15:11:20 | INFO |    ảnh: task5_wp1_rgb.png (rgb 256x144) + depth
+2026-07-09T15:11:38 | INFO | wp2 | đích NED=(70.0,10.0,-30.0) cao=30.0m | thực=(69.69,9.97,-30.57) | sai số=0.651 m | 18.56s | TỚI
+2026-07-09T15:11:38 | INFO |    lidar: task5_wp2_lidar.png (8192 điểm)
+2026-07-09T15:11:38 | INFO |    gps=(47.6421227, -122.1398536, 154.47) lidar_points=8192
+2026-07-09T15:11:38 | INFO |    ảnh: task5_wp2_rgb.png (rgb 256x144) + depth
+2026-07-09T15:11:54 | INFO | wp3 | đích NED=(70.0,60.0,-30.0) cao=30.0m | thực=(70.04,61.98,-30.72) | sai số=2.104 m | 15.54s | TỚI
+2026-07-09T15:11:54 | INFO |    lidar: task5_wp3_lidar.png (8192 điểm)
+2026-07-09T15:11:54 | INFO |    gps=(47.6421258, -122.1391615, 154.62) lidar_points=8192
+2026-07-09T15:11:54 | INFO |    ảnh: task5_wp3_rgb.png (rgb 256x144) + depth
+2026-07-09T15:12:18 | INFO | wp4 | đích NED=(-30.0,60.0,-20.0) cao=20.0m | thực=(-32.14,59.96,-20.97) | sai số=2.348 m | 23.57s | TỚI
+2026-07-09T15:12:18 | INFO |    lidar: task5_wp4_lidar.png (8192 điểm)
+2026-07-09T15:12:18 | INFO |    gps=(47.6412068, -122.1391884, 144.87) lidar_points=8192
+2026-07-09T15:12:18 | INFO |    ảnh: task5_wp4_rgb.png (rgb 256x144) + depth
+2026-07-09T15:12:27 | INFO | wp5 | đích NED=(-30.0,30.0,-20.0) cao=20.0m | thực=(-29.82,27.46,-20.93) | sai số=2.707 m | 8.52s | TỚI
+2026-07-09T15:12:27 | INFO |    lidar: task5_wp5_lidar.png (8192 điểm)
+2026-07-09T15:12:27 | INFO |    gps=(47.6412276, -122.1396209, 144.83) lidar_points=8192
+2026-07-09T15:12:27 | INFO |    ảnh: task5_wp5_rgb.png (rgb 256x144) + depth
+2026-07-09T15:12:39 | INFO | wp6 | đích NED=(-22.0,-8.0,-50.0) cao=50.0m | thực=(-21.48,-10.23,-50.39) | sai số=2.319 m | 11.53s | TỚI
+2026-07-09T15:12:39 | INFO |    lidar: task5_wp6_lidar.png (8192 điểm)
+2026-07-09T15:12:39 | INFO |    gps=(47.6413027, -122.1401224, 174.29) lidar_points=8192
+2026-07-09T15:12:39 | INFO |    ảnh: task5_wp6_rgb.png (rgb 256x144) + depth
+2026-07-09T15:12:54 | INFO | wp7 | đích NED=(-5.0,-18.0,-0.0) cao=0.0m | thực=(-4.52,-18.19,0.18) | sai số=0.541 m | 15.54s | TỚI
+2026-07-09T15:12:54 | INFO |    lidar: task5_wp7_lidar.png (8192 điểm)
+2026-07-09T15:12:54 | INFO |    gps=(47.6414552, -122.1402284, 123.72) lidar_points=8192
+2026-07-09T15:12:55 | INFO |    ảnh: task5_wp7_rgb.png (rgb 256x144) + depth
+2026-07-09T15:12:55 | INFO | --- TỔNG KẾT ---
+2026-07-09T15:12:55 | INFO | Waypoint tới: 7/7 | sai số mean=1.774 max=2.707 min=0.541 m | mission=103.34 s | 14 ảnh | 7 point cloud
+2026-07-09T15:12:55 | INFO | Lưu quỹ đạo -> C:\BK_ni\CTUAV\UAV\Airsim\Data\Logs\task_5\task5_trajectory.png
+2026-07-09T15:12:55 | INFO | Lưu mission log -> C:\BK_ni\CTUAV\UAV\Airsim\Data\Logs\task_5\task5_mission.json
+2026-07-09T15:12:55 | INFO | KẾT QUẢ: OK
+2026-07-09T15:12:55 | INFO | Hạ cánh an toàn...
+2026-07-09T15:13:38 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T15:13:38 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=30s
+2026-07-09T15:13:38 | INFO | confirmConnection OK
+2026-07-09T15:13:38 | INFO | Takeoff...
+2026-07-09T15:13:42 | INFO | Mẹo: ấn Enter khi đang bay -> hover 5s tại chỗ rồi bay về điểm đầu A.
+2026-07-09T15:13:42 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T15:13:53 | INFO | wp1 | đích NED=(5.0,10.0,-30.0) cao=30.0m | thực=(5.71,12.20,-30.53) | sai số=2.375 m | 10.53s | TỚI
+2026-07-09T15:13:53 | INFO |    lidar: task5_wp1_lidar.png (8192 điểm)
+2026-07-09T15:13:53 | INFO |    gps=(47.6415472, -122.1398239, 154.43) lidar_points=8192
+2026-07-09T15:13:53 | INFO |    ảnh: task5_wp1_rgb.png (rgb 256x144) + depth
+2026-07-09T15:14:09 | INFO | wp2 | đích NED=(70.0,10.0,-30.0) cao=30.0m | thực=(72.46,9.96,-30.90) | sai số=2.622 m | 16.04s | TỚI
+2026-07-09T15:14:09 | INFO |    lidar: task5_wp2_lidar.png (8192 điểm)
+2026-07-09T15:14:09 | INFO |    gps=(47.6421476, -122.1398538, 154.8) lidar_points=8192
+2026-07-09T15:14:09 | INFO |    ảnh: task5_wp2_rgb.png (rgb 256x144) + depth
+2026-07-09T15:14:24 | INFO | wp3 | đích NED=(70.0,60.0,-30.0) cao=30.0m | thực=(69.88,61.37,-30.84) | sai số=1.615 m | 15.04s | TỚI
+2026-07-09T15:14:24 | INFO |    lidar: task5_wp3_lidar.png (8192 điểm)
+2026-07-09T15:14:24 | INFO |    gps=(47.6421243, -122.1391696, 154.74) lidar_points=8192
+2026-07-09T15:14:25 | INFO |    ảnh: task5_wp3_rgb.png (rgb 256x144) + depth
+2026-07-09T15:14:48 | INFO | wp4 | đích NED=(-30.0,60.0,-20.0) cao=20.0m | thực=(-32.51,59.87,-20.92) | sai số=2.673 m | 23.56s | TỚI
+2026-07-09T15:14:48 | INFO |    lidar: task5_wp4_lidar.png (8192 điểm)
+2026-07-09T15:14:48 | INFO |    gps=(47.6412035, -122.1391895, 144.82) lidar_points=8192
+2026-07-09T15:14:48 | INFO |    ảnh: task5_wp4_rgb.png (rgb 256x144) + depth
+2026-07-09T15:14:56 | INFO | wp5 | đích NED=(-30.0,30.0,-20.0) cao=20.0m | thực=(-29.75,28.42,-21.02) | sai số=1.893 m | 8.02s | TỚI
+2026-07-09T15:14:57 | INFO |    lidar: task5_wp5_lidar.png (8192 điểm)
+2026-07-09T15:14:57 | INFO |    gps=(47.6412283, -122.1396081, 144.92) lidar_points=8192
+2026-07-09T15:14:57 | INFO |    ảnh: task5_wp5_rgb.png (rgb 256x144) + depth
+2026-07-09T15:15:08 | INFO | wp6 | đích NED=(-22.0,-8.0,-50.0) cao=50.0m | thực=(-21.42,-10.27,-50.36) | sai số=2.376 m | 11.53s | TỚI
+2026-07-09T15:15:08 | INFO |    lidar: task5_wp6_lidar.png (8192 điểm)
+2026-07-09T15:15:08 | INFO |    gps=(47.6413032, -122.140123, 174.26) lidar_points=8192
+2026-07-09T15:15:08 | INFO |    ảnh: task5_wp6_rgb.png (rgb 256x144) + depth
+2026-07-09T15:15:23 | INFO | wp7 | đích NED=(-5.0,-18.0,-0.0) cao=0.0m | thực=(-4.61,-18.10,0.20) | sai số=0.456 m | 15.04s | TỚI
+2026-07-09T15:15:24 | INFO |    lidar: task5_wp7_lidar.png (8192 điểm)
+2026-07-09T15:15:24 | INFO |    gps=(47.6414544, -122.1402273, 123.7) lidar_points=8192
+2026-07-09T15:15:24 | INFO |    ảnh: task5_wp7_rgb.png (rgb 256x144) + depth
+2026-07-09T15:15:24 | INFO | --- TỔNG KẾT ---
+2026-07-09T15:15:24 | INFO | Waypoint tới: 7/7 | sai số mean=2.001 max=2.673 min=0.456 m | mission=101.72 s | 14 ảnh | 7 point cloud
+2026-07-09T15:15:24 | INFO | Lưu quỹ đạo -> C:\BK_ni\CTUAV\UAV\Airsim\Data\Logs\task_5\task5_trajectory.png
+2026-07-09T15:15:24 | INFO | Lưu mission log -> C:\BK_ni\CTUAV\UAV\Airsim\Data\Logs\task_5\task5_mission.json
+2026-07-09T15:15:24 | INFO | KẾT QUẢ: OK
+2026-07-09T15:15:24 | INFO | Hạ cánh an toàn...
+2026-07-09T15:16:18 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T15:16:18 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<2.0m, timeout/wp=30s
+2026-07-09T15:16:18 | INFO | confirmConnection OK
+2026-07-09T15:16:18 | INFO | Takeoff...
+2026-07-09T15:16:22 | INFO | Mẹo: ấn Enter khi đang bay -> hover 5s tại chỗ rồi bay về điểm đầu A.
+2026-07-09T15:16:22 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T15:16:32 | INFO | wp1 | đích NED=(5.0,10.0,-30.0) cao=30.0m | thực=(5.41,11.43,-30.02) | sai số=1.494 m | 10.03s | TỚI
+2026-07-09T15:16:32 | INFO |    lidar: task5_wp1_lidar.png (8192 điểm)
+2026-07-09T15:16:32 | INFO |    gps=(47.6415445, -122.1398342, 153.93) lidar_points=8192
+2026-07-09T15:16:32 | INFO |    ảnh: task5_wp1_rgb.png (rgb 256x144) + depth
+2026-07-09T15:16:48 | INFO | wp2 | đích NED=(70.0,10.0,-30.0) cao=30.0m | thực=(71.48,10.12,-30.80) | sai số=1.689 m | 15.54s | TỚI
+2026-07-09T15:16:48 | INFO |    lidar: task5_wp2_lidar.png (8192 điểm)
+2026-07-09T15:16:48 | INFO |    gps=(47.6421387, -122.1398516, 154.7) lidar_points=8192
+2026-07-09T15:16:48 | INFO |    ảnh: task5_wp2_rgb.png (rgb 256x144) + depth
+2026-07-09T15:17:02 | INFO | wp3 | đích NED=(70.0,60.0,-30.0) cao=30.0m | thực=(69.84,60.50,-30.84) | sai số=0.994 m | 14.54s | TỚI
+2026-07-09T15:17:03 | INFO |    lidar: task5_wp3_lidar.png (8192 điểm)
+2026-07-09T15:17:03 | INFO |    gps=(47.642124, -122.1391812, 154.74) lidar_points=8192
+2026-07-09T15:17:03 | INFO |    ảnh: task5_wp3_rgb.png (rgb 256x144) + depth
+2026-07-09T15:17:26 | INFO | wp4 | đích NED=(-30.0,60.0,-20.0) cao=20.0m | thực=(-30.93,59.79,-20.96) | sai số=1.352 m | 23.06s | TỚI
+2026-07-09T15:17:26 | INFO |    lidar: task5_wp4_lidar.png (8192 điểm)
+2026-07-09T15:17:26 | INFO |    gps=(47.6412177, -122.1391906, 144.86) lidar_points=8192
+2026-07-09T15:17:26 | INFO |    ảnh: task5_wp4_rgb.png (rgb 256x144) + depth
+2026-07-09T15:17:34 | INFO | wp5 | đích NED=(-30.0,30.0,-20.0) cao=20.0m | thực=(-29.76,27.65,-20.96) | sai số=2.551 m | 8.02s | TỚI
+2026-07-09T15:17:34 | INFO |    lidar: task5_wp5_lidar.png (8192 điểm)
+2026-07-09T15:17:34 | INFO |    gps=(47.6412282, -122.1396184, 144.86) lidar_points=8192
+2026-07-09T15:17:34 | INFO |    ảnh: task5_wp5_rgb.png (rgb 256x144) + depth
+2026-07-09T15:17:45 | INFO | wp6 | đích NED=(-22.0,-8.0,-50.0) cao=50.0m | thực=(-21.59,-9.45,-49.76) | sai số=1.528 m | 11.03s | TỚI
+2026-07-09T15:17:46 | INFO |    lidar: task5_wp6_lidar.png (8192 điểm)
+2026-07-09T15:17:46 | INFO |    gps=(47.6413016, -122.1401121, 173.66) lidar_points=8192
+2026-07-09T15:17:46 | INFO |    ảnh: task5_wp6_rgb.png (rgb 256x144) + depth
+2026-07-09T15:18:00 | INFO | wp7 | đích NED=(-5.0,-18.0,-0.0) cao=0.0m | thực=(-4.85,-17.98,-0.70) | sai số=0.720 m | 14.54s | TỚI
+2026-07-09T15:18:01 | INFO |    lidar: task5_wp7_lidar.png (8192 điểm)
+2026-07-09T15:18:01 | INFO |    gps=(47.6414522, -122.1402256, 124.6) lidar_points=8192
+2026-07-09T15:18:01 | INFO |    ảnh: task5_wp7_rgb.png (rgb 256x144) + depth
+2026-07-09T15:18:01 | INFO | --- TỔNG KẾT ---
+2026-07-09T15:18:01 | INFO | Waypoint tới: 7/7 | sai số mean=1.475 max=2.551 min=0.720 m | mission=98.85 s | 14 ảnh | 7 point cloud
+2026-07-09T15:18:01 | INFO | Lưu quỹ đạo -> C:\BK_ni\CTUAV\UAV\Airsim\Data\Logs\task_5\task5_trajectory.png
+2026-07-09T15:18:01 | INFO | Lưu mission log -> C:\BK_ni\CTUAV\UAV\Airsim\Data\Logs\task_5\task5_mission.json
+2026-07-09T15:18:01 | INFO | KẾT QUẢ: OK
+2026-07-09T15:18:01 | INFO | Hạ cánh an toàn...
+2026-07-09T15:22:14 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T15:22:14 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.5m, timeout/wp=30s
+2026-07-09T15:22:14 | INFO | confirmConnection OK
+2026-07-09T15:22:14 | INFO | Takeoff...
+2026-07-09T15:22:18 | INFO | Mẹo: ấn Enter khi đang bay -> hover 5s tại chỗ rồi bay về điểm đầu A.
+2026-07-09T15:22:18 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T15:22:28 | INFO | wp1 | đích NED=(5.0,10.0,-30.0) cao=30.0m | thực=(5.50,11.70,-30.25) | sai số=1.789 m | 10.03s | TỚI
+2026-07-09T15:22:28 | INFO |    lidar: task5_wp1_lidar.png (8192 điểm)
+2026-07-09T15:22:28 | INFO |    gps=(47.6415453, -122.1398307, 154.16) lidar_points=8192
+2026-07-09T15:22:28 | INFO |    ảnh: task5_wp1_rgb.png (rgb 256x144) + depth
+2026-07-09T15:22:44 | INFO | wp2 | đích NED=(70.0,10.0,-30.0) cao=30.0m | thực=(71.72,10.16,-30.85) | sai số=1.928 m | 15.54s | TỚI
+2026-07-09T15:22:44 | INFO |    lidar: task5_wp2_lidar.png (8192 điểm)
+2026-07-09T15:22:44 | INFO |    gps=(47.6421409, -122.1398512, 154.75) lidar_points=8192
+2026-07-09T15:22:44 | INFO |    ảnh: task5_wp2_rgb.png (rgb 256x144) + depth
+2026-07-09T15:22:58 | INFO | wp3 | đích NED=(70.0,60.0,-30.0) cao=30.0m | thực=(69.80,61.20,-30.81) | sai số=1.462 m | 14.54s | TỚI
+2026-07-09T15:22:59 | INFO |    lidar: task5_wp3_lidar.png (8192 điểm)
+2026-07-09T15:22:59 | INFO |    gps=(47.6421237, -122.1391719, 154.71) lidar_points=8192
+2026-07-09T15:22:59 | INFO |    ảnh: task5_wp3_rgb.png (rgb 256x144) + depth
+2026-07-09T15:23:22 | INFO | wp4 | đích NED=(-30.0,60.0,-20.0) cao=20.0m | thực=(-32.32,59.78,-20.93) | sai số=2.514 m | 23.07s | TỚI
+2026-07-09T15:23:22 | INFO |    lidar: task5_wp4_lidar.png (8192 điểm)
+2026-07-09T15:23:22 | INFO |    gps=(47.6412052, -122.1391908, 144.84) lidar_points=8192
+2026-07-09T15:23:22 | INFO |    ảnh: task5_wp4_rgb.png (rgb 256x144) + depth
+2026-07-09T15:23:30 | INFO | wp5 | đích NED=(-30.0,30.0,-20.0) cao=20.0m | thực=(-29.63,27.50,-20.96) | sai số=2.702 m | 8.02s | TỚI
+2026-07-09T15:23:30 | INFO |    lidar: task5_wp5_lidar.png (8192 điểm)
+2026-07-09T15:23:30 | INFO |    gps=(47.6412293, -122.1396203, 144.86) lidar_points=8192
+2026-07-09T15:23:30 | INFO |    ảnh: task5_wp5_rgb.png (rgb 256x144) + depth
+2026-07-09T15:23:41 | INFO | wp6 | đích NED=(-22.0,-8.0,-50.0) cao=50.0m | thực=(-21.50,-9.98,-50.13) | sai số=2.043 m | 11.03s | TỚI
+2026-07-09T15:23:42 | INFO |    lidar: task5_wp6_lidar.png (8192 điểm)
+2026-07-09T15:23:42 | INFO |    gps=(47.6413025, -122.1401191, 174.03) lidar_points=8192
+2026-07-09T15:23:42 | INFO |    ảnh: task5_wp6_rgb.png (rgb 256x144) + depth
+2026-07-09T15:23:57 | INFO | wp7 | đích NED=(-5.0,-18.0,-0.0) cao=0.0m | thực=(-4.45,-18.20,0.25) | sai số=0.639 m | 15.04s | TỚI
+2026-07-09T15:23:57 | INFO |    lidar: task5_wp7_lidar.png (8192 điểm)
+2026-07-09T15:23:57 | INFO |    gps=(47.6414558, -122.1402286, 123.65) lidar_points=8192
+2026-07-09T15:23:57 | INFO |    ảnh: task5_wp7_rgb.png (rgb 256x144) + depth
+2026-07-09T15:23:57 | INFO | --- TỔNG KẾT ---
+2026-07-09T15:23:57 | INFO | Waypoint tới: 7/7 | sai số mean=1.868 max=2.702 min=0.639 m | mission=99.52 s | 14 ảnh | 7 point cloud
+2026-07-09T15:23:57 | INFO | Lưu quỹ đạo -> C:\BK_ni\CTUAV\UAV\Airsim\Data\Logs\task_5\task5_trajectory.png
+2026-07-09T15:23:57 | INFO | Lưu mission log -> C:\BK_ni\CTUAV\UAV\Airsim\Data\Logs\task_5\task5_mission.json
+2026-07-09T15:23:57 | INFO | KẾT QUẢ: OK
+2026-07-09T15:23:57 | INFO | Hạ cánh an toàn...
+2026-07-09T15:25:40 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T15:25:40 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.0m, timeout/wp=30s
+2026-07-09T15:25:40 | INFO | confirmConnection OK
+2026-07-09T15:25:40 | INFO | Takeoff...
+2026-07-09T15:25:44 | INFO | Mẹo: ấn Enter khi đang bay -> hover 5s tại chỗ rồi bay về điểm đầu A.
+2026-07-09T15:25:44 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T15:25:55 | INFO | wp1 | đích NED=(5.0,10.0,-30.0) cao=30.0m | thực=(5.72,12.49,-30.53) | sai số=2.646 m | 10.53s | TỚI
+2026-07-09T15:25:55 | INFO |    lidar: task5_wp1_lidar.png (8192 điểm)
+2026-07-09T15:25:55 | INFO |    gps=(47.6415473, -122.1398202, 154.43) lidar_points=8192
+2026-07-09T15:25:55 | INFO |    ảnh: task5_wp1_rgb.png (rgb 256x144) + depth
+2026-07-09T15:26:11 | INFO | wp2 | đích NED=(70.0,10.0,-30.0) cao=30.0m | thực=(72.91,10.09,-30.89) | sai số=3.041 m | 16.04s | TỚI
+2026-07-09T15:26:11 | INFO |    lidar: task5_wp2_lidar.png (8192 điểm)
+2026-07-09T15:26:11 | INFO |    gps=(47.6421516, -122.139852, 154.79) lidar_points=8192
+2026-07-09T15:26:11 | INFO |    ảnh: task5_wp2_rgb.png (rgb 256x144) + depth
+2026-07-09T15:26:26 | INFO | wp3 | đích NED=(70.0,60.0,-30.0) cao=30.0m | thực=(69.76,62.17,-30.76) | sai số=2.312 m | 15.04s | TỚI
+2026-07-09T15:26:27 | INFO |    lidar: task5_wp3_lidar.png (8192 điểm)
+2026-07-09T15:26:27 | INFO |    gps=(47.6421233, -122.139159, 154.66) lidar_points=8192
+2026-07-09T15:26:27 | INFO |    ảnh: task5_wp3_rgb.png (rgb 256x144) + depth
+2026-07-09T15:26:50 | INFO | wp4 | đích NED=(-30.0,60.0,-20.0) cao=20.0m | thực=(-32.84,59.77,-20.90) | sai số=2.986 m | 23.56s | TỚI
+2026-07-09T15:26:50 | INFO |    lidar: task5_wp4_lidar.png (8192 điểm)
+2026-07-09T15:26:50 | INFO |    gps=(47.6412005, -122.1391909, 144.8) lidar_points=8192
+2026-07-09T15:26:50 | INFO |    ảnh: task5_wp4_rgb.png (rgb 256x144) + depth
+2026-07-09T15:26:58 | INFO | wp5 | đích NED=(-30.0,30.0,-20.0) cao=20.0m | thực=(-29.65,27.80,-20.94) | sai số=2.416 m | 8.02s | TỚI
+2026-07-09T15:26:59 | INFO |    lidar: task5_wp5_lidar.png (8192 điểm)
+2026-07-09T15:26:59 | INFO |    gps=(47.6412292, -122.1396163, 144.84) lidar_points=8192
+2026-07-09T15:26:59 | INFO |    ảnh: task5_wp5_rgb.png (rgb 256x144) + depth
+2026-07-09T15:27:10 | INFO | wp6 | đích NED=(-22.0,-8.0,-50.0) cao=50.0m | thực=(-21.24,-10.81,-50.43) | sai số=2.939 m | 11.53s | TỚI
+2026-07-09T15:27:10 | INFO |    lidar: task5_wp6_lidar.png (8192 điểm)
+2026-07-09T15:27:10 | INFO |    gps=(47.6413048, -122.1401301, 174.33) lidar_points=8192
+2026-07-09T15:27:11 | INFO |    ảnh: task5_wp6_rgb.png (rgb 256x144) + depth
+2026-07-09T15:27:26 | INFO | wp7 | đích NED=(-5.0,-18.0,-0.0) cao=0.0m | thực=(-4.50,-18.17,0.31) | sai số=0.616 m | 15.04s | TỚI
+2026-07-09T15:27:26 | INFO |    lidar: task5_wp7_lidar.png (8192 điểm)
+2026-07-09T15:27:26 | INFO |    gps=(47.6414554, -122.1402281, 123.58) lidar_points=8192
+2026-07-09T15:27:26 | INFO |    ảnh: task5_wp7_rgb.png (rgb 256x144) + depth
+2026-07-09T15:27:26 | INFO | --- TỔNG KẾT ---
+2026-07-09T15:27:26 | INFO | Waypoint tới: 7/7 | sai số mean=2.422 max=3.041 min=0.616 m | mission=101.68 s | 14 ảnh | 7 point cloud
+2026-07-09T15:27:26 | INFO | Lưu quỹ đạo -> C:\BK_ni\CTUAV\UAV\Airsim\Data\Logs\task_5\task5_trajectory.png
+2026-07-09T15:27:26 | INFO | Lưu mission log -> C:\BK_ni\CTUAV\UAV\Airsim\Data\Logs\task_5\task5_mission.json
+2026-07-09T15:27:26 | INFO | KẾT QUẢ: OK
+2026-07-09T15:27:26 | INFO | Hạ cánh an toàn...
+2026-07-09T15:53:15 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T15:53:15 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.0m, timeout/wp=30s
+2026-07-09T15:53:15 | INFO | confirmConnection OK
+2026-07-09T15:53:15 | INFO | Takeoff...
+2026-07-09T15:53:19 | INFO | Mẹo: ấn Enter khi đang bay -> hover 5s tại chỗ rồi bay về điểm đầu A.
+2026-07-09T15:53:19 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T15:53:29 | INFO | wp1 | đích NED=(5.0,10.0,-30.0) cao=30.0m | thực=(5.77,12.62,-30.47) | sai số=2.771 m | 10.53s | TỚI
+2026-07-09T15:53:29 | INFO |    lidar: task5_wp1_lidar.png (thật 981 / 8192 tia, 7211 không dội về)
+2026-07-09T15:53:29 | INFO |    gps=(47.6415478, -122.1398185, 154.38) lidar_points(thật)=981
+2026-07-09T15:53:30 | INFO |    ảnh: task5_wp1_rgb.png (rgb 256x144) + depth
+2026-07-09T15:54:01 | INFO | wp2 | đích NED=(70.0,10.0,-30.0) cao=30.0m | thực=(74.43,10.90,-30.50) | sai số=4.544 m | 31.08s | MISS/TIMEOUT
+2026-07-09T15:54:01 | INFO |    lidar: task5_wp2_lidar.png (thật 633 / 8192 tia, 7559 không dội về)
+2026-07-09T15:54:01 | INFO |    gps=(47.6421652, -122.1398413, 154.4) lidar_points(thật)=633
+2026-07-09T15:54:01 | INFO |    ảnh: task5_wp2_rgb.png (rgb 256x144) + depth
+2026-07-09T15:54:15 | INFO | wp3 | đích NED=(70.0,60.0,-30.0) cao=30.0m | thực=(69.73,62.19,-30.76) | sai số=2.330 m | 14.54s | TỚI
+2026-07-09T15:54:16 | INFO |    lidar: task5_wp3_lidar.png (thật 1275 / 8192 tia, 6917 không dội về)
+2026-07-09T15:54:16 | INFO |    gps=(47.642123, -122.1391588, 154.66) lidar_points(thật)=1275
+2026-07-09T15:54:16 | INFO |    ảnh: task5_wp3_rgb.png (rgb 256x144) + depth
+2026-07-09T15:54:39 | INFO | wp4 | đích NED=(-30.0,60.0,-20.0) cao=20.0m | thực=(-32.77,59.84,-20.87) | sai số=2.913 m | 23.57s | TỚI
+2026-07-09T15:54:39 | INFO |    lidar: task5_wp4_lidar.png (thật 2093 / 8192 tia, 6099 không dội về)
+2026-07-09T15:54:39 | INFO |    gps=(47.6412011, -122.1391899, 144.78) lidar_points(thật)=2093
+2026-07-09T15:54:40 | INFO |    ảnh: task5_wp4_rgb.png (rgb 256x144) + depth
+2026-07-09T15:54:48 | INFO | wp5 | đích NED=(-30.0,30.0,-20.0) cao=20.0m | thực=(-29.55,27.04,-20.85) | sai số=3.113 m | 8.52s | TỚI
+2026-07-09T15:54:48 | INFO |    lidar: task5_wp5_lidar.png (thật 2466 / 8192 tia, 5726 không dội về)
+2026-07-09T15:54:48 | INFO |    gps=(47.64123, -122.1396265, 144.75) lidar_points(thật)=2466
+2026-07-09T15:54:48 | INFO |    ảnh: task5_wp5_rgb.png (rgb 256x144) + depth
+2026-07-09T15:54:59 | INFO | wp6 | đích NED=(-22.0,-8.0,-50.0) cao=50.0m | thực=(-21.46,-10.30,-50.34) | sai số=2.386 m | 11.03s | TỚI
+2026-07-09T15:55:00 | INFO |    lidar: task5_wp6_lidar.png (thật 135 / 8192 tia, 8057 không dội về)
+2026-07-09T15:55:00 | INFO |    gps=(47.6413028, -122.1401233, 174.25) lidar_points(thật)=135
+2026-07-09T15:55:00 | INFO |    ảnh: task5_wp6_rgb.png (rgb 256x144) + depth
+2026-07-09T15:55:15 | INFO | wp7 | đích NED=(-5.0,-18.0,-0.0) cao=0.0m | thực=(-4.47,-18.21,0.21) | sai số=0.608 m | 15.04s | TỚI
+2026-07-09T15:55:15 | INFO |    lidar: task5_wp7_lidar.png (thật 5265 / 8192 tia, 2927 không dội về)
+2026-07-09T15:55:15 | INFO |    gps=(47.6414557, -122.1402286, 123.69) lidar_points(thật)=5265
+2026-07-09T15:55:15 | INFO |    ảnh: task5_wp7_rgb.png (rgb 256x144) + depth
+2026-07-09T15:55:15 | INFO | --- TỔNG KẾT ---
+2026-07-09T15:55:15 | INFO | Waypoint tới: 6/7 | sai số mean=2.666 max=4.544 min=0.608 m | mission=116.34 s | 14 ảnh | 7 point cloud
+2026-07-09T15:55:15 | INFO | Lưu quỹ đạo -> C:\BK_ni\CTUAV\UAV\Airsim\Data\Logs\task_5\task5_trajectory.png
+2026-07-09T15:55:15 | INFO | Lưu mission log -> C:\BK_ni\CTUAV\UAV\Airsim\Data\Logs\task_5\task5_mission.json
+2026-07-09T15:55:15 | INFO | KẾT QUẢ: OK
+2026-07-09T15:55:15 | INFO | Hạ cánh an toàn...
+2026-07-09T15:56:35 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T15:56:35 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.0m, timeout/wp=30s
+2026-07-09T15:56:35 | INFO | confirmConnection OK
+2026-07-09T15:56:35 | INFO | Takeoff...
+2026-07-09T15:56:39 | INFO | Mẹo: ấn Enter khi đang bay -> hover 5s tại chỗ rồi bay về điểm đầu A.
+2026-07-09T15:56:39 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T15:56:50 | INFO | wp1 | đích NED=(5.0,10.0,-30.0) cao=30.0m | thực=(5.80,12.59,-30.48) | sai số=2.754 m | 10.53s | TỚI
+2026-07-09T15:56:50 | INFO |    lidar: task5_wp1_lidar.png (thật 993 / 8192 tia, 7199 không dội về)
+2026-07-09T15:56:50 | INFO |    gps=(47.6415481, -122.1398188, 154.38) lidar_points(thật)=993
+2026-07-09T15:56:50 | INFO |    ảnh: task5_wp1_rgb.png (rgb 256x144) + depth
+2026-07-09T15:57:21 | INFO | wp2 | đích NED=(70.0,10.0,-30.0) cao=30.0m | thực=(69.06,6.05,-30.51) | sai số=4.096 m | 31.08s | MISS/TIMEOUT
+2026-07-09T15:57:21 | INFO |    lidar: task5_wp2_lidar.png (thật 625 / 8192 tia, 7567 không dội về)
+2026-07-09T15:57:21 | INFO |    gps=(47.6421169, -122.1399058, 154.41) lidar_points(thật)=625
+2026-07-09T15:57:21 | INFO |    ảnh: task5_wp2_rgb.png (rgb 256x144) + depth
+2026-07-09T15:57:38 | INFO | wp3 | đích NED=(70.0,60.0,-30.0) cao=30.0m | thực=(69.97,62.21,-30.77) | sai số=2.338 m | 16.54s | TỚI
+2026-07-09T15:57:38 | INFO |    lidar: task5_wp3_lidar.png (thật 1186 / 8192 tia, 7006 không dội về)
+2026-07-09T15:57:38 | INFO |    gps=(47.6421252, -122.1391585, 154.67) lidar_points(thật)=1186
+2026-07-09T15:57:38 | INFO |    ảnh: task5_wp3_rgb.png (rgb 256x144) + depth
+2026-07-09T15:58:02 | INFO | wp4 | đích NED=(-30.0,60.0,-20.0) cao=20.0m | thực=(-32.70,59.86,-20.95) | sai số=2.869 m | 23.56s | TỚI
+2026-07-09T15:58:02 | INFO |    lidar: task5_wp4_lidar.png (thật 2066 / 8192 tia, 6126 không dội về)
+2026-07-09T15:58:02 | INFO |    gps=(47.6412018, -122.1391898, 144.85) lidar_points(thật)=2066
+2026-07-09T15:58:02 | INFO |    ảnh: task5_wp4_rgb.png (rgb 256x144) + depth
+2026-07-09T15:58:10 | INFO | wp5 | đích NED=(-30.0,30.0,-20.0) cao=20.0m | thực=(-29.59,27.05,-20.85) | sai số=3.092 m | 8.52s | TỚI
+2026-07-09T15:58:11 | INFO |    lidar: task5_wp5_lidar.png (thật 2416 / 8192 tia, 5776 không dội về)
+2026-07-09T15:58:11 | INFO |    gps=(47.6412297, -122.1396263, 144.75) lidar_points(thật)=2416
+2026-07-09T15:58:11 | INFO |    ảnh: task5_wp5_rgb.png (rgb 256x144) + depth
+2026-07-09T15:58:22 | INFO | wp6 | đích NED=(-22.0,-8.0,-50.0) cao=50.0m | thực=(-21.44,-10.39,-50.40) | sai số=2.488 m | 11.03s | TỚI
+2026-07-09T15:58:22 | INFO |    lidar: task5_wp6_lidar.png (thật 156 / 8192 tia, 8036 không dội về)
+2026-07-09T15:58:22 | INFO |    gps=(47.641303, -122.1401246, 174.3) lidar_points(thật)=156
+2026-07-09T15:58:22 | INFO |    ảnh: task5_wp6_rgb.png (rgb 256x144) + depth
+2026-07-09T15:58:37 | INFO | wp7 | đích NED=(-5.0,-18.0,-0.0) cao=0.0m | thực=(-4.47,-18.21,0.25) | sai số=0.623 m | 15.04s | TỚI
+2026-07-09T15:58:37 | INFO |    lidar: task5_wp7_lidar.png (thật 5205 / 8192 tia, 2987 không dội về)
+2026-07-09T15:58:37 | INFO |    gps=(47.6414556, -122.1402287, 123.64) lidar_points(thật)=5205
+2026-07-09T15:58:37 | INFO |    ảnh: task5_wp7_rgb.png (rgb 256x144) + depth
+2026-07-09T15:58:37 | INFO | --- TỔNG KẾT ---
+2026-07-09T15:58:37 | INFO | Waypoint tới: 6/7 | sai số mean=2.609 max=4.096 min=0.623 m | mission=118.33 s | 14 ảnh | 7 point cloud
+2026-07-09T15:58:37 | INFO | Lưu quỹ đạo -> C:\BK_ni\CTUAV\UAV\Airsim\Data\Logs\task_5\task5_trajectory.png
+2026-07-09T15:58:37 | INFO | Lưu mission log -> C:\BK_ni\CTUAV\UAV\Airsim\Data\Logs\task_5\task5_mission.json
+2026-07-09T15:58:37 | INFO | KẾT QUẢ: OK
+2026-07-09T15:58:37 | INFO | Hạ cánh an toàn...
+2026-07-09T15:58:48 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T15:58:48 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.0m, timeout/wp=40s
+2026-07-09T15:58:48 | INFO | confirmConnection OK
+2026-07-09T15:58:48 | INFO | Takeoff...
+2026-07-09T15:58:52 | INFO | Mẹo: ấn Enter khi đang bay -> hover 5s tại chỗ rồi bay về điểm đầu A.
+2026-07-09T15:58:52 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T15:59:03 | INFO | wp1 | đích NED=(5.0,10.0,-30.0) cao=30.0m | thực=(5.83,12.60,-30.48) | sai số=2.775 m | 10.53s | TỚI
+2026-07-09T15:59:03 | INFO |    lidar: task5_wp1_lidar.png (thật 1023 / 8192 tia, 7169 không dội về)
+2026-07-09T15:59:03 | INFO |    gps=(47.6415483, -122.1398187, 154.38) lidar_points(thật)=1023
+2026-07-09T15:59:03 | INFO |    ảnh: task5_wp1_rgb.png (rgb 256x144) + depth
+2026-07-09T15:59:44 | INFO | wp2 | đích NED=(70.0,10.0,-30.0) cao=30.0m | thực=(72.07,6.10,-30.51) | sai số=4.439 m | 41.11s | MISS/TIMEOUT
+2026-07-09T15:59:44 | INFO |    lidar: task5_wp2_lidar.png (thật 565 / 8192 tia, 7627 không dội về)
+2026-07-09T15:59:44 | INFO |    gps=(47.642144, -122.1399051, 154.41) lidar_points(thật)=565
+2026-07-09T15:59:44 | INFO |    ảnh: task5_wp2_rgb.png (rgb 256x144) + depth
+2026-07-09T16:00:01 | INFO | wp3 | đích NED=(70.0,60.0,-30.0) cao=30.0m | thực=(69.83,62.44,-30.71) | sai số=2.552 m | 16.55s | TỚI
+2026-07-09T16:00:01 | INFO |    lidar: task5_wp3_lidar.png (thật 909 / 8192 tia, 7283 không dội về)
+2026-07-09T16:00:01 | INFO |    gps=(47.6421239, -122.1391554, 154.62) lidar_points(thật)=909
+2026-07-09T16:00:01 | INFO |    ảnh: task5_wp3_rgb.png (rgb 256x144) + depth
+2026-07-09T16:00:25 | INFO | wp4 | đích NED=(-30.0,60.0,-20.0) cao=20.0m | thực=(-32.73,59.88,-20.90) | sai số=2.882 m | 23.57s | TỚI
+2026-07-09T16:00:25 | INFO |    lidar: task5_wp4_lidar.png (thật 2183 / 8192 tia, 6009 không dội về)
+2026-07-09T16:00:25 | INFO |    gps=(47.6412015, -122.1391894, 144.8) lidar_points(thật)=2183
+2026-07-09T16:00:25 | INFO |    ảnh: task5_wp4_rgb.png (rgb 256x144) + depth
+2026-07-09T16:00:33 | INFO | wp5 | đích NED=(-30.0,30.0,-20.0) cao=20.0m | thực=(-29.61,27.04,-20.87) | sai số=3.107 m | 8.52s | TỚI
+2026-07-09T16:00:34 | INFO |    lidar: task5_wp5_lidar.png (thật 2392 / 8192 tia, 5800 không dội về)
+2026-07-09T16:00:34 | INFO |    gps=(47.6412295, -122.1396264, 144.77) lidar_points(thật)=2392
+2026-07-09T16:00:34 | INFO |    ảnh: task5_wp5_rgb.png (rgb 256x144) + depth
+2026-07-09T16:00:45 | INFO | wp6 | đích NED=(-22.0,-8.0,-50.0) cao=50.0m | thực=(-21.43,-10.48,-50.29) | sai số=2.557 m | 11.03s | TỚI
+2026-07-09T16:00:45 | INFO |    lidar: task5_wp6_lidar.png (thật 54 / 8192 tia, 8138 không dội về)
+2026-07-09T16:00:45 | INFO |    gps=(47.6413031, -122.1401258, 174.19) lidar_points(thật)=54
+2026-07-09T16:00:45 | INFO |    ảnh: task5_wp6_rgb.png (rgb 256x144) + depth
+2026-07-09T16:01:00 | INFO | wp7 | đích NED=(-5.0,-18.0,-0.0) cao=0.0m | thực=(-4.51,-18.20,0.25) | sai số=0.585 m | 15.05s | TỚI
+2026-07-09T16:01:00 | INFO |    lidar: task5_wp7_lidar.png (thật 5166 / 8192 tia, 3026 không dội về)
+2026-07-09T16:01:00 | INFO |    gps=(47.6414553, -122.1402286, 123.65) lidar_points(thật)=5166
+2026-07-09T16:01:00 | INFO |    ảnh: task5_wp7_rgb.png (rgb 256x144) + depth
+2026-07-09T16:01:00 | INFO | --- TỔNG KẾT ---
+2026-07-09T16:01:00 | INFO | Waypoint tới: 6/7 | sai số mean=2.700 max=4.439 min=0.585 m | mission=128.31 s | 14 ảnh | 7 point cloud
+2026-07-09T16:01:00 | INFO | Lưu quỹ đạo -> C:\BK_ni\CTUAV\UAV\Airsim\Data\Logs\task_5\task5_trajectory.png
+2026-07-09T16:01:00 | INFO | Lưu mission log -> C:\BK_ni\CTUAV\UAV\Airsim\Data\Logs\task_5\task5_mission.json
+2026-07-09T16:01:00 | INFO | KẾT QUẢ: OK
+2026-07-09T16:01:00 | INFO | Hạ cánh an toàn...
+2026-07-09T16:08:14 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T16:08:14 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<1.0m, timeout/wp=40s
+2026-07-09T16:08:14 | INFO | confirmConnection OK
+2026-07-09T16:08:14 | INFO | Takeoff...
+2026-07-09T16:08:18 | INFO | Mẹo: ấn Enter khi đang bay -> hover 5s tại chỗ rồi bay về điểm đầu A.
+2026-07-09T16:08:18 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T16:08:28 | INFO | wp1 | đích NED=(5.0,10.0,-30.0) cao=30.0m | thực=(5.72,12.18,-30.69) | sai số=2.394 m | 10.26s | TỚI
+2026-07-09T16:08:28 | INFO |    lidar: task5_wp1_lidar.png (thật 1317 / 8192 tia, 6875 không dội về)
+2026-07-09T16:08:28 | INFO |    gps=(47.6415473, -122.1398244, 154.59) lidar_points(thật)=1317
+2026-07-09T16:08:28 | INFO |    ảnh: task5_wp1_rgb.png (rgb 256x144) + depth
+2026-07-09T16:08:44 | INFO | wp2 | đích NED=(70.0,10.0,-30.0) cao=30.0m | thực=(72.32,9.94,-30.96) | sai số=2.507 m | 15.50s | TỚI
+2026-07-09T16:08:44 | INFO |    lidar: task5_wp2_lidar.png (thật 1547 / 8192 tia, 6645 không dội về)
+2026-07-09T16:08:44 | INFO |    gps=(47.6421462, -122.139854, 154.86) lidar_points(thật)=1547
+2026-07-09T16:08:44 | INFO |    ảnh: task5_wp2_rgb.png (rgb 256x144) + depth
+2026-07-09T16:08:59 | INFO | wp3 | đích NED=(70.0,60.0,-30.0) cao=30.0m | thực=(69.89,61.70,-30.79) | sai số=1.875 m | 15.10s | TỚI
+2026-07-09T16:08:59 | INFO |    lidar: task5_wp3_lidar.png (thật 1365 / 8192 tia, 6827 không dội về)
+2026-07-09T16:08:59 | INFO |    gps=(47.6421244, -122.1391653, 154.69) lidar_points(thật)=1365
+2026-07-09T16:08:59 | INFO |    ảnh: task5_wp3_rgb.png (rgb 256x144) + depth
+2026-07-09T16:09:23 | INFO | wp4 | đích NED=(-30.0,60.0,-20.0) cao=20.0m | thực=(-32.49,59.93,-20.89) | sai số=2.645 m | 23.56s | TỚI
+2026-07-09T16:09:23 | INFO |    lidar: task5_wp4_lidar.png (thật 2128 / 8192 tia, 6064 không dội về)
+2026-07-09T16:09:23 | INFO |    gps=(47.6412037, -122.1391888, 144.79) lidar_points(thật)=2128
+2026-07-09T16:09:23 | INFO |    ảnh: task5_wp4_rgb.png (rgb 256x144) + depth
+2026-07-09T16:09:32 | INFO | wp5 | đích NED=(-30.0,30.0,-20.0) cao=20.0m | thực=(-29.70,27.25,-20.90) | sai số=2.915 m | 8.45s | TỚI
+2026-07-09T16:09:32 | INFO |    lidar: task5_wp5_lidar.png (thật 2550 / 8192 tia, 5642 không dội về)
+2026-07-09T16:09:32 | INFO |    gps=(47.6412288, -122.1396238, 144.81) lidar_points(thật)=2550
+2026-07-09T16:09:32 | INFO |    ảnh: task5_wp5_rgb.png (rgb 256x144) + depth
+2026-07-09T16:09:43 | INFO | wp6 | đích NED=(-22.0,-8.0,-50.0) cao=50.0m | thực=(-21.44,-10.48,-50.24) | sai số=2.556 m | 11.07s | TỚI
+2026-07-09T16:09:43 | INFO |    lidar: task5_wp6_lidar.png (thật 127 / 8192 tia, 8065 không dội về)
+2026-07-09T16:09:43 | INFO |    gps=(47.641303, -122.1401258, 174.14) lidar_points(thật)=127
+2026-07-09T16:09:43 | INFO |    ảnh: task5_wp6_rgb.png (rgb 256x144) + depth
+2026-07-09T16:09:58 | INFO | wp7 | đích NED=(-5.0,-18.0,-0.0) cao=0.0m | thực=(-4.50,-18.22,0.29) | sai số=0.617 m | 15.09s | TỚI
+2026-07-09T16:09:59 | INFO |    lidar: task5_wp7_lidar.png (thật 5271 / 8192 tia, 2921 không dội về)
+2026-07-09T16:09:59 | INFO |    gps=(47.6414554, -122.1402288, 123.61) lidar_points(thật)=5271
+2026-07-09T16:09:59 | INFO |    ảnh: task5_wp7_rgb.png (rgb 256x144) + depth
+2026-07-09T16:09:59 | INFO | --- TỔNG KẾT ---
+2026-07-09T16:09:59 | INFO | Waypoint tới: 7/7 | sai số mean=2.216 max=2.915 min=0.617 m | mission=100.97 s | 14 ảnh | 7 point cloud
+2026-07-09T16:09:59 | INFO | Lưu quỹ đạo -> C:\BK_ni\CTUAV\UAV\Airsim\Data\Logs\task_5\task5_trajectory.png
+2026-07-09T16:09:59 | INFO | Lưu mission log -> C:\BK_ni\CTUAV\UAV\Airsim\Data\Logs\task_5\task5_mission.json
+2026-07-09T16:09:59 | INFO | KẾT QUẢ: OK
+2026-07-09T16:09:59 | INFO | Hạ cánh an toàn...
+2026-07-09T16:11:18 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T16:11:18 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<3.0m, timeout/wp=40s
+2026-07-09T16:11:18 | INFO | confirmConnection OK
+2026-07-09T16:11:18 | INFO | Takeoff...
+2026-07-09T16:11:22 | INFO | Mẹo: ấn Enter khi đang bay -> hover 5s tại chỗ rồi bay về điểm đầu A.
+2026-07-09T16:11:22 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T16:11:32 | INFO | wp1 | đích NED=(5.0,10.0,-30.0) cao=30.0m | thực=(5.28,10.78,-29.28) | sai số=1.098 m | 9.86s | TỚI
+2026-07-09T16:11:32 | INFO |    lidar: task5_wp1_lidar.png (thật 1491 / 8192 tia, 6701 không dội về)
+2026-07-09T16:11:32 | INFO |    gps=(47.6415433, -122.1398429, 153.18) lidar_points(thật)=1491
+2026-07-09T16:11:32 | INFO |    ảnh: task5_wp1_rgb.png (rgb 256x144) + depth
+2026-07-09T16:11:47 | INFO | wp2 | đích NED=(70.0,10.0,-30.0) cao=30.0m | thực=(70.73,9.99,-30.06) | sai số=0.728 m | 15.11s | TỚI
+2026-07-09T16:11:48 | INFO |    lidar: task5_wp2_lidar.png (thật 1579 / 8192 tia, 6613 không dội về)
+2026-07-09T16:11:48 | INFO |    gps=(47.6421319, -122.1398534, 153.96) lidar_points(thật)=1579
+2026-07-09T16:11:48 | INFO |    ảnh: task5_wp2_rgb.png (rgb 256x144) + depth
+2026-07-09T16:12:02 | INFO | wp3 | đích NED=(70.0,60.0,-30.0) cao=30.0m | thực=(69.99,60.27,-30.76) | sai số=0.812 m | 14.70s | TỚI
+2026-07-09T16:12:03 | INFO |    lidar: task5_wp3_lidar.png (thật 1259 / 8192 tia, 6933 không dội về)
+2026-07-09T16:12:03 | INFO |    gps=(47.6421254, -122.1391843, 154.67) lidar_points(thật)=1259
+2026-07-09T16:12:03 | INFO |    ảnh: task5_wp3_rgb.png (rgb 256x144) + depth
+2026-07-09T16:12:26 | INFO | wp4 | đích NED=(-30.0,60.0,-20.0) cao=20.0m | thực=(-30.38,60.01,-20.92) | sai số=0.996 m | 23.15s | TỚI
+2026-07-09T16:12:26 | INFO |    lidar: task5_wp4_lidar.png (thật 2347 / 8192 tia, 5845 không dội về)
+2026-07-09T16:12:26 | INFO |    gps=(47.6412227, -122.1391877, 144.82) lidar_points(thật)=2347
+2026-07-09T16:12:26 | INFO |    ảnh: task5_wp4_rgb.png (rgb 256x144) + depth
+2026-07-09T16:12:34 | INFO | wp5 | đích NED=(-30.0,30.0,-20.0) cao=20.0m | thực=(-30.02,29.60,-20.95) | sai số=1.034 m | 7.85s | TỚI
+2026-07-09T16:12:34 | INFO |    lidar: task5_wp5_lidar.png (thật 2784 / 8192 tia, 5408 không dội về)
+2026-07-09T16:12:34 | INFO |    gps=(47.6412259, -122.1395923, 144.86) lidar_points(thật)=2784
+2026-07-09T16:12:34 | INFO |    ảnh: task5_wp5_rgb.png (rgb 256x144) + depth
+2026-07-09T16:12:45 | INFO | wp6 | đích NED=(-22.0,-8.0,-50.0) cao=50.0m | thực=(-21.72,-9.31,-49.47) | sai số=1.438 m | 11.07s | TỚI
+2026-07-09T16:12:46 | INFO |    lidar: task5_wp6_lidar.png (thật 162 / 8192 tia, 8030 không dội về)
+2026-07-09T16:12:46 | INFO |    gps=(47.6413005, -122.1401101, 173.37) lidar_points(thật)=162
+2026-07-09T16:12:46 | INFO |    ảnh: task5_wp6_rgb.png (rgb 256x144) + depth
+2026-07-09T16:13:00 | INFO | wp7 | đích NED=(-5.0,-18.0,-0.0) cao=0.0m | thực=(-5.19,-17.92,-1.76) | sai số=1.771 m | 14.29s | TỚI
+2026-07-09T16:13:00 | INFO |    lidar: task5_wp7_lidar.png (thật 4943 / 8192 tia, 3249 không dội về)
+2026-07-09T16:13:00 | INFO |    gps=(47.6414491, -122.1402248, 125.65) lidar_points(thật)=4943
+2026-07-09T16:13:00 | INFO |    ảnh: task5_wp7_rgb.png (rgb 256x144) + depth
+2026-07-09T16:13:00 | INFO | --- TỔNG KẾT ---
+2026-07-09T16:13:00 | INFO | Waypoint tới: 7/7 | sai số mean=1.125 max=1.771 min=0.728 m | mission=98.15 s | 14 ảnh | 7 point cloud
+2026-07-09T16:13:00 | INFO | Lưu quỹ đạo -> C:\BK_ni\CTUAV\UAV\Airsim\Data\Logs\task_5\task5_trajectory.png
+2026-07-09T16:13:00 | INFO | Lưu mission log -> C:\BK_ni\CTUAV\UAV\Airsim\Data\Logs\task_5\task5_mission.json
+2026-07-09T16:13:00 | INFO | KẾT QUẢ: OK
+2026-07-09T16:13:00 | INFO | Hạ cánh an toàn...
+2026-07-09T16:13:57 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T16:13:57 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<5.0m, timeout/wp=40s
+2026-07-09T16:13:57 | INFO | confirmConnection OK
+2026-07-09T16:13:57 | INFO | Takeoff...
+2026-07-09T16:14:01 | INFO | Mẹo: ấn Enter khi đang bay -> hover 5s tại chỗ rồi bay về điểm đầu A.
+2026-07-09T16:14:01 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T16:14:10 | INFO | wp1 | đích NED=(5.0,10.0,-30.0) cao=30.0m | thực=(4.86,9.50,-27.96) | sai số=2.105 m | 9.46s | TỚI
+2026-07-09T16:14:11 | INFO |    lidar: task5_wp1_lidar.png (thật 1631 / 8192 tia, 6561 không dội về)
+2026-07-09T16:14:11 | INFO |    gps=(47.6415395, -122.13986, 151.86) lidar_points(thật)=1631
+2026-07-09T16:14:11 | INFO |    ảnh: task5_wp1_rgb.png (rgb 256x144) + depth
+2026-07-09T16:14:25 | INFO | wp2 | đích NED=(70.0,10.0,-30.0) cao=30.0m | thực=(68.39,9.98,-29.94) | sai số=1.611 m | 14.70s | TỚI
+2026-07-09T16:14:26 | INFO |    lidar: task5_wp2_lidar.png (thật 1556 / 8192 tia, 6636 không dội về)
+2026-07-09T16:14:26 | INFO |    gps=(47.6421109, -122.1398535, 153.84) lidar_points(thật)=1556
+2026-07-09T16:14:26 | INFO |    ảnh: task5_wp2_rgb.png (rgb 256x144) + depth
+2026-07-09T16:14:40 | INFO | wp3 | đích NED=(70.0,60.0,-30.0) cao=30.0m | thực=(69.98,58.00,-30.67) | sai số=2.112 m | 14.10s | TỚI
+2026-07-09T16:14:40 | INFO |    lidar: task5_wp3_lidar.png (thật 1244 / 8192 tia, 6948 không dội về)
+2026-07-09T16:14:40 | INFO |    gps=(47.6421252, -122.1392146, 154.57) lidar_points(thật)=1244
+2026-07-09T16:14:40 | INFO |    ảnh: task5_wp3_rgb.png (rgb 256x144) + depth
+2026-07-09T16:15:03 | INFO | wp4 | đích NED=(-30.0,60.0,-20.0) cao=20.0m | thực=(-28.82,60.03,-21.06) | sai số=1.583 m | 22.76s | TỚI
+2026-07-09T16:15:03 | INFO |    lidar: task5_wp4_lidar.png (thật 2398 / 8192 tia, 5794 không dội về)
+2026-07-09T16:15:03 | INFO |    gps=(47.6412367, -122.1391875, 144.96) lidar_points(thật)=2398
+2026-07-09T16:15:03 | INFO |    ảnh: task5_wp4_rgb.png (rgb 256x144) + depth
+2026-07-09T16:15:11 | INFO | wp5 | đích NED=(-30.0,30.0,-20.0) cao=20.0m | thực=(-30.03,31.68,-21.00) | sai số=1.956 m | 7.45s | TỚI
+2026-07-09T16:15:11 | INFO |    lidar: task5_wp5_lidar.png (thật 2875 / 8192 tia, 5317 không dội về)
+2026-07-09T16:15:11 | INFO |    gps=(47.6412257, -122.1395647, 144.91) lidar_points(thật)=2875
+2026-07-09T16:15:11 | INFO |    ảnh: task5_wp5_rgb.png (rgb 256x144) + depth
+2026-07-09T16:15:22 | INFO | wp6 | đích NED=(-22.0,-8.0,-50.0) cao=50.0m | thực=(-22.17,-7.26,-47.97) | sai số=2.168 m | 10.87s | TỚI
+2026-07-09T16:15:22 | INFO |    lidar: task5_wp6_lidar.png (thật 242 / 8192 tia, 7950 không dội về)
+2026-07-09T16:15:22 | INFO |    gps=(47.6412965, -122.140083, 171.87) lidar_points(thật)=242
+2026-07-09T16:15:22 | INFO |    ảnh: task5_wp6_rgb.png (rgb 256x144) + depth
+2026-07-09T16:15:36 | INFO | wp7 | đích NED=(-5.0,-18.0,-0.0) cao=0.0m | thực=(-5.73,-17.60,-3.24) | sai số=3.347 m | 13.70s | TỚI
+2026-07-09T16:15:36 | INFO |    lidar: task5_wp7_lidar.png (thật 4765 / 8192 tia, 3427 không dội về)
+2026-07-09T16:15:36 | INFO |    gps=(47.6414443, -122.1402206, 127.14) lidar_points(thật)=4765
+2026-07-09T16:15:36 | INFO |    ảnh: task5_wp7_rgb.png (rgb 256x144) + depth
+2026-07-09T16:15:36 | INFO | --- TỔNG KẾT ---
+2026-07-09T16:15:36 | INFO | Waypoint tới: 7/7 | sai số mean=2.126 max=3.347 min=1.583 m | mission=95.24 s | 14 ảnh | 7 point cloud
+2026-07-09T16:15:36 | INFO | Lưu quỹ đạo -> C:\BK_ni\CTUAV\UAV\Airsim\Data\Logs\task_5\task5_trajectory.png
+2026-07-09T16:15:36 | INFO | Lưu mission log -> C:\BK_ni\CTUAV\UAV\Airsim\Data\Logs\task_5\task5_mission.json
+2026-07-09T16:15:36 | INFO | KẾT QUẢ: OK
+2026-07-09T16:15:36 | INFO | Hạ cánh an toàn...
+2026-07-09T16:20:56 | INFO | === Task 5: waypoint navigation ===
+2026-07-09T16:20:56 | INFO | Mission 'obstacle_survey' | 7 waypoint | reach<5.0m, timeout/wp=40s
+2026-07-09T16:20:56 | INFO | confirmConnection OK
+2026-07-09T16:20:56 | INFO | PREVIEW: vẽ đường bay để xem trước, không cất cánh.
+2026-07-09T16:20:56 | INFO |   wp1: NED=(5.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T16:20:56 | INFO |   wp2: NED=(70.0,10.0,-30.0) cao=30.0m v=5.0 m/s hold=0s
+2026-07-09T16:20:56 | INFO |   wp3: NED=(70.0,60.0,-30.0) cao=30.0m v=4.0 m/s hold=0s
+2026-07-09T16:20:56 | INFO |   wp4: NED=(-30.0,60.0,-20.0) cao=20.0m v=5.0 m/s hold=0s
+2026-07-09T16:20:56 | INFO |   wp5: NED=(-30.0,30.0,-20.0) cao=20.0m v=5.0 m/s hold=0s
+2026-07-09T16:20:56 | INFO |   wp6: NED=(-22.0,-8.0,-50.0) cao=50.0m v=5.0 m/s hold=0s
+2026-07-09T16:20:56 | INFO |   wp7: NED=(-5.0,-18.0,-0.0) cao=0.0m v=4.0 m/s hold=0s
+2026-07-09T16:20:56 | INFO | Đã vẽ đường bay demo (7 đoạn) trong world.
+2026-07-09T16:20:56 | INFO | Đã vẽ trong viewport. Enter=thoát & GIỮ đường, 'q'=thoát & XOÁ đường.

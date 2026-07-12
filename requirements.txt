@@ -1,0 +1,4 @@
+cosysairsim>=3.3.0
+
+numpy
+matplotlib

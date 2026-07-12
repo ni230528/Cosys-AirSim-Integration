@@ -1,0 +1,194 @@
+2026-07-06T15:44:41 | INFO | === Task 4: so sánh noisy vs clean ===
+2026-07-06T15:44:41 | INFO | SEED=42 | range_noise_std=0.050 m | drop_prob=0.050  (cùng seed => cùng output)
+2026-07-06T15:44:46 | ERROR | THẤT BẠI: Không kết nối RPC 127.0.0.1:41451 — kiểm tra sim đã Play + Output Log 'RPC listening'. Chi tiết: Retry connection over the limit
+2026-07-06T15:46:22 | INFO | === Task 4: so sánh noisy vs clean ===
+2026-07-06T15:46:22 | INFO | SEED=42 | range_noise_std=0.050 m | drop_prob=0.050  (cùng seed => cùng output)
+2026-07-06T15:46:22 | INFO | confirmConnection OK.
+2026-07-06T15:46:55 | INFO | === Task 4: so sánh noisy vs clean ===
+2026-07-06T15:46:55 | INFO | SEED=42 | range_noise_std=0.050 m | drop_prob=0.050  (cùng seed => cùng output)
+2026-07-06T15:46:56 | INFO | confirmConnection OK.
+2026-07-06T15:49:41 | ERROR | LỖI (TransportError): Retry connection over the limit
+2026-07-06T15:50:32 | INFO | === Task 4: so sánh noisy vs clean ===
+2026-07-06T15:50:32 | INFO | SEED=42 | range_noise_std=0.050 m | drop_prob=0.050  (cùng seed => cùng output)
+2026-07-06T15:50:32 | INFO | confirmConnection OK.
+2026-07-06T15:58:12 | INFO | === Task 4: so sánh noisy vs clean ===
+2026-07-06T15:58:12 | INFO | SEED=42 | range_noise_std=0.050 m | drop_prob=0.050  (cùng seed => cùng output)
+2026-07-06T15:58:12 | INFO | confirmConnection OK.
+2026-07-06T15:59:44 | INFO | === Task 4: so sánh noisy vs clean ===
+2026-07-06T15:59:44 | INFO | SEED=42 | range_noise_std=0.050 m | drop_prob=0.050  (cùng seed => cùng output)
+2026-07-06T15:59:44 | INFO | confirmConnection OK.
+2026-07-06T16:03:27 | INFO | === Task 4: so sánh noisy vs clean ===
+2026-07-06T16:03:27 | INFO | SEED=42 | range_noise_std=0.050 m | drop_prob=0.050  (cùng seed => cùng output)
+2026-07-06T16:03:27 | INFO | confirmConnection OK.
+2026-07-06T16:03:28 | INFO | RGB chênh clean-noisy: 4.18 / 255 (trung bình |Δpixel|)
+2026-07-06T16:03:28 | INFO | Depth chênh clean-noisy: 0.008 m (trung bình |Δ|)
+2026-07-06T16:03:28 | INFO | LiDAR: 8192 điểm clean -> 7794 noisy (rơi 398, 4.9%); range noise std 0.050 m
+2026-07-06T16:03:28 | INFO | Đã lưu ảnh so sánh vào C:\BK_ni\CTUAV\UAV\Airsim\Data\images
+2026-07-06T16:03:28 | INFO | KẾT QUẢ: capture + so sánh noisy/clean + log seed OK
+2026-07-06T16:25:20 | INFO | === Task 4: noise clean vs noisy ===
+2026-07-06T16:25:20 | INFO | SEED=42 | range_std=0.300 m | drop_prob=0.150
+2026-07-06T16:25:20 | INFO | confirmConnection OK
+2026-07-06T16:25:21 | INFO | RGB |Δ|: 4.18/255
+2026-07-06T16:25:21 | INFO | Depth |Δ|: 0.008 m
+2026-07-06T16:25:22 | INFO | LiDAR: 8192 -> 6979 (rơi 1213, 14.8%), std 0.300 m
+2026-07-06T16:25:22 | INFO | Lưu ảnh -> C:\BK_ni\CTUAV\UAV\Airsim\Data\images
+2026-07-06T16:25:22 | INFO | KẾT QUẢ: OK
+2026-07-06T16:39:53 | INFO | === Task 4: noise clean vs noisy ===
+2026-07-06T16:39:53 | INFO | SEED=42 | range_std=0.300 m | drop_prob=0.150
+2026-07-06T17:04:57 | INFO | === Task 4: noise clean vs noisy ===
+2026-07-06T17:04:57 | INFO | SEED=42 | range_std=0.300 m | drop_prob=0.150
+2026-07-06T17:04:58 | INFO | confirmConnection OK
+2026-07-06T17:04:58 | INFO | RGB |Δ|: 4.18/255
+2026-07-06T17:04:58 | INFO | Depth |Δ|: 0.008 m
+2026-07-06T17:04:59 | INFO | LiDAR: 8192 -> 6979 (mất 1213, 14.8%), std 0.300 m
+2026-07-06T17:04:59 | INFO | Lưu ảnh -> C:\BK_ni\CTUAV\UAV\Airsim\Data\images
+2026-07-06T17:04:59 | INFO | KẾT QUẢ: OK
+2026-07-08T10:08:04 | INFO | === Task 4: noise clean vs noisy ===
+2026-07-08T10:08:04 | INFO | SEED=42 | range_std=0.300 m | drop_prob=0.150
+2026-07-08T10:08:04 | INFO | confirmConnection OK
+2026-07-08T10:08:04 | ERROR | LỖI (RPCError): rpclib: function 'simGetImages' (called with 2 arg(s)) threw an exception. The exception contained this information: invalid map<K, T> key.
+2026-07-08T13:23:36 | INFO | === Task 4: noise clean vs noisy ===
+2026-07-08T13:23:36 | INFO | SEED=42 | range_std=0.300 m | drop_prob=0.150
+2026-07-08T13:23:36 | INFO | confirmConnection OK
+2026-07-08T14:10:28 | INFO | === Task 4: noise clean vs noisy ===
+2026-07-08T14:10:28 | INFO | SEED=42 | range_std=0.300 m | drop_prob=0.150
+2026-07-08T14:10:28 | INFO | confirmConnection OK
+2026-07-08T14:11:42 | ERROR | LỖI (TransportError): Retry connection over the limit
+2026-07-08T14:14:55 | INFO | === Task 4: noise clean vs noisy ===
+2026-07-08T14:14:55 | INFO | SEED=42 | range_std=0.300 m | drop_prob=0.150
+2026-07-08T14:14:56 | INFO | confirmConnection OK
+2026-07-08T14:14:56 | INFO | RGB |Δ|: 54.47/255
+2026-07-08T14:14:56 | INFO | Depth |Δ|: 0.473 m
+2026-07-08T14:14:57 | INFO | LiDAR: 8192 -> 6979 (mất 1213, 14.8%), std 0.300 m
+2026-07-08T14:14:57 | INFO | Lưu ảnh -> C:\BK_ni\CTUAV\UAV\Airsim\Data\images
+2026-07-08T14:14:57 | INFO | KẾT QUẢ: OK
+2026-07-08T14:15:04 | INFO | === Task 4: noise clean vs noisy ===
+2026-07-08T14:15:04 | INFO | SEED=42 | range_std=0.300 m | drop_prob=0.150
+2026-07-08T14:15:04 | INFO | confirmConnection OK
+2026-07-08T14:15:04 | INFO | RGB |Δ|: 0.28/255
+2026-07-08T14:15:04 | INFO | Depth |Δ|: 0.058 m
+2026-07-08T14:15:05 | INFO | LiDAR: 8192 -> 6979 (mất 1213, 14.8%), std 0.300 m
+2026-07-08T14:15:05 | INFO | Lưu ảnh -> C:\BK_ni\CTUAV\UAV\Airsim\Data\images
+2026-07-08T14:15:05 | INFO | KẾT QUẢ: OK
+2026-07-09T14:19:15 | INFO | === Task 4: noise clean vs noisy ===
+2026-07-09T14:19:15 | INFO | SEED=42 | range_std=0.300 m | drop_prob=0.150
+2026-07-09T14:19:16 | INFO | confirmConnection OK
+2026-07-09T14:19:16 | ERROR | LỖI (RPCError): rpclib: function 'simGetImages' (called with 2 arg(s)) threw an exception. The exception contained this information: invalid map<K, T> key.
+2026-07-09T14:22:27 | INFO | === Task 4: noise clean vs noisy ===
+2026-07-09T14:22:27 | INFO | SEED=42 | range_std=0.300 m | drop_prob=0.150
+2026-07-09T14:22:27 | INFO | confirmConnection OK
+2026-07-09T14:22:27 | ERROR | LỖI (RPCError): rpclib: function 'simGetImages' (called with 2 arg(s)) threw an exception. The exception contained this information: invalid map<K, T> key.
+2026-07-09T14:22:33 | INFO | === Task 4: noise clean vs noisy ===
+2026-07-09T14:22:33 | INFO | SEED=42 | range_std=0.300 m | drop_prob=0.150
+2026-07-09T14:22:33 | INFO | confirmConnection OK
+2026-07-09T14:22:33 | ERROR | LỖI (RPCError): rpclib: function 'simGetImages' (called with 2 arg(s)) threw an exception. The exception contained this information: invalid map<K, T> key.
+2026-07-09T14:23:31 | INFO | === Task 4: noise clean vs noisy ===
+2026-07-09T14:23:31 | INFO | SEED=42 | range_std=0.300 m | drop_prob=0.150
+2026-07-09T14:23:31 | INFO | confirmConnection OK
+2026-07-09T14:24:19 | INFO | === Task 4: noise clean vs noisy ===
+2026-07-09T14:24:19 | INFO | SEED=42 | range_std=0.300 m | drop_prob=0.150
+2026-07-09T14:24:19 | INFO | confirmConnection OK
+2026-07-09T14:24:19 | INFO | RGB |Δ|: 4.18/255
+2026-07-09T14:24:19 | INFO | Depth |Δ|: 0.008 m
+2026-07-09T14:24:20 | INFO | LiDAR: 8192 -> 6979 (mất 1213, 14.8%), std 0.300 m
+2026-07-09T14:24:20 | INFO | Lưu ảnh -> C:\BK_ni\CTUAV\UAV\Airsim\Data\images
+2026-07-09T14:24:20 | INFO | KẾT QUẢ: OK
+2026-07-09T14:24:46 | INFO | === Task 4: noise clean vs noisy ===
+2026-07-09T14:24:46 | INFO | SEED=42 | range_std=0.300 m | drop_prob=0.150
+2026-07-09T14:24:47 | INFO | confirmConnection OK
+2026-07-09T14:24:52 | INFO | === Task 4: noise clean vs noisy ===
+2026-07-09T14:24:52 | INFO | SEED=42 | range_std=0.300 m | drop_prob=0.150
+2026-07-09T14:24:52 | INFO | confirmConnection OK
+2026-07-09T14:24:52 | INFO | RGB |Δ|: 0.19/255
+2026-07-09T14:24:52 | INFO | Depth |Δ|: 0.030 m
+2026-07-09T14:24:53 | INFO | LiDAR: 8192 -> 6979 (mất 1213, 14.8%), std 0.300 m
+2026-07-09T14:24:53 | INFO | Lưu ảnh -> C:\BK_ni\CTUAV\UAV\Airsim\Data\images
+2026-07-09T14:24:53 | INFO | KẾT QUẢ: OK
+2026-07-09T14:27:50 | INFO | === Task 4: noise clean vs noisy ===
+2026-07-09T14:27:50 | INFO | SEED=42 | range_std=0.300 m | drop_prob=0.150
+2026-07-09T14:27:51 | INFO | confirmConnection OK
+2026-07-09T14:27:51 | INFO | RGB |Δ|: 0.27/255
+2026-07-09T14:27:51 | INFO | Depth |Δ|: 0.023 m
+2026-07-09T14:27:51 | INFO | LiDAR: 8192 -> 6979 (mất 1213, 14.8%), std 0.300 m
+2026-07-09T14:27:52 | INFO | Lưu ảnh -> C:\BK_ni\CTUAV\UAV\Airsim\Data\images
+2026-07-09T14:27:52 | INFO | KẾT QUẢ: OK
+2026-07-09T14:28:00 | INFO | === Task 4: noise clean vs noisy ===
+2026-07-09T14:28:00 | INFO | SEED=42 | range_std=0.300 m | drop_prob=0.150
+2026-07-09T14:28:00 | INFO | confirmConnection OK
+2026-07-09T14:28:00 | INFO | RGB |Δ|: 0.20/255
+2026-07-09T14:28:00 | INFO | Depth |Δ|: 0.035 m
+2026-07-09T14:28:01 | INFO | LiDAR: 8192 -> 6979 (mất 1213, 14.8%), std 0.300 m
+2026-07-09T14:28:01 | INFO | Lưu ảnh -> C:\BK_ni\CTUAV\UAV\Airsim\Data\images
+2026-07-09T14:28:01 | INFO | KẾT QUẢ: OK
+2026-07-09T14:28:13 | INFO | === Task 4: noise clean vs noisy ===
+2026-07-09T14:28:13 | INFO | SEED=42 | range_std=0.300 m | drop_prob=0.150
+2026-07-09T14:28:13 | INFO | confirmConnection OK
+2026-07-09T14:28:13 | INFO | RGB |Δ|: 0.19/255
+2026-07-09T14:28:13 | INFO | Depth |Δ|: 0.025 m
+2026-07-09T14:28:14 | INFO | LiDAR: 8192 -> 6979 (mất 1213, 14.8%), std 0.300 m
+2026-07-09T14:28:14 | INFO | Lưu ảnh -> C:\BK_ni\CTUAV\UAV\Airsim\Data\images
+2026-07-09T14:28:14 | INFO | KẾT QUẢ: OK
+2026-07-09T14:28:20 | INFO | === Task 4: noise clean vs noisy ===
+2026-07-09T14:28:20 | INFO | SEED=42 | range_std=0.300 m | drop_prob=0.150
+2026-07-09T14:28:20 | INFO | confirmConnection OK
+2026-07-09T14:28:20 | INFO | RGB |Δ|: 0.22/255
+2026-07-09T14:28:20 | INFO | Depth |Δ|: 0.012 m
+2026-07-09T14:28:21 | INFO | LiDAR: 8192 -> 6979 (mất 1213, 14.8%), std 0.300 m
+2026-07-09T14:28:21 | INFO | Lưu ảnh -> C:\BK_ni\CTUAV\UAV\Airsim\Data\images
+2026-07-09T14:28:21 | INFO | KẾT QUẢ: OK
+2026-07-09T14:28:27 | INFO | === Task 4: noise clean vs noisy ===
+2026-07-09T14:28:27 | INFO | SEED=42 | range_std=0.300 m | drop_prob=0.150
+2026-07-09T14:28:27 | INFO | confirmConnection OK
+2026-07-09T14:28:29 | INFO | RGB |Δ|: 0.25/255
+2026-07-09T14:28:29 | INFO | Depth |Δ|: 0.023 m
+2026-07-09T14:28:30 | INFO | LiDAR: 8192 -> 6979 (mất 1213, 14.8%), std 0.300 m
+2026-07-09T14:28:30 | INFO | Lưu ảnh -> C:\BK_ni\CTUAV\UAV\Airsim\Data\images
+2026-07-09T14:28:30 | INFO | KẾT QUẢ: OK
+2026-07-09T14:28:56 | INFO | === Task 4: noise clean vs noisy ===
+2026-07-09T14:28:56 | INFO | SEED=42 | range_std=0.300 m | drop_prob=0.150
+2026-07-09T14:28:56 | INFO | confirmConnection OK
+2026-07-09T14:28:56 | INFO | RGB |Δ|: 0.26/255
+2026-07-09T14:28:56 | INFO | Depth |Δ|: 0.015 m
+2026-07-09T14:28:57 | INFO | LiDAR: 8192 -> 6979 (mất 1213, 14.8%), std 0.300 m
+2026-07-09T14:28:57 | INFO | Lưu ảnh -> C:\BK_ni\CTUAV\UAV\Airsim\Data\images
+2026-07-09T14:28:57 | INFO | KẾT QUẢ: OK
+2026-07-09T14:31:02 | INFO | === Task 4: noise clean vs noisy ===
+2026-07-09T14:31:02 | INFO | SEED=42 | range_std=0.300 m | drop_prob=0.150
+2026-07-09T14:31:02 | INFO | confirmConnection OK
+2026-07-09T14:31:02 | INFO | RGB |Δ|: 0.05/255
+2026-07-09T14:31:02 | INFO | Depth |Δ|: 0.001 m
+2026-07-09T14:31:03 | INFO | LiDAR: 8192 -> 6979 (mất 1213, 14.8%), std 0.300 m
+2026-07-09T14:31:03 | INFO | Lưu ảnh -> C:\BK_ni\CTUAV\UAV\Airsim\Data\images
+2026-07-09T14:31:03 | INFO | KẾT QUẢ: OK
+2026-07-09T14:39:06 | INFO | === Task 4: noise clean vs noisy ===
+2026-07-09T14:39:06 | INFO | SEED=42 | range_std=0.300 m | drop_prob=0.150
+2026-07-09T14:39:06 | INFO | confirmConnection OK
+2026-07-09T14:39:06 | INFO | RGB |Δ|: 0.58/255
+2026-07-09T14:39:06 | INFO | Depth |Δ|: 0.034 m
+2026-07-09T14:39:07 | INFO | LiDAR: 8192 -> 6979 (mất 1213, 14.8%), std 0.300 m
+2026-07-09T14:39:07 | INFO | Lưu ảnh -> C:\BK_ni\CTUAV\UAV\Airsim\Data\images
+2026-07-09T14:39:07 | INFO | KẾT QUẢ: OK
+2026-07-09T14:42:50 | INFO | === Task 4: noise clean vs noisy ===
+2026-07-09T14:42:50 | INFO | SEED=42 | range_std=0.300 m | drop_prob=0.150
+2026-07-09T14:42:50 | INFO | confirmConnection OK
+2026-07-09T14:42:51 | INFO | RGB |Δ|: 0.23/255
+2026-07-09T14:42:51 | INFO | Depth |Δ|: 0.016 m
+2026-07-09T14:42:51 | INFO | LiDAR: 8192 -> 6979 (mất 1213, 14.8%), std 0.300 m
+2026-07-09T14:42:51 | INFO | Lưu ảnh -> C:\BK_ni\CTUAV\UAV\Airsim\Data\images
+2026-07-09T14:42:51 | INFO | KẾT QUẢ: OK
+2026-07-09T14:44:26 | INFO | === Task 4: noise clean vs noisy ===
+2026-07-09T14:44:26 | INFO | SEED=42 | range_std=0.300 m | drop_prob=0.150
+2026-07-09T14:44:26 | INFO | confirmConnection OK
+2026-07-09T14:44:26 | INFO | RGB |Δ|: 0.89/255
+2026-07-09T14:44:26 | INFO | Depth |Δ|: 0.033 m
+2026-07-09T14:44:26 | INFO | LiDAR: 8192 -> 6979 (mất 1213, 14.8%), std 0.300 m
+2026-07-09T14:44:27 | INFO | Lưu ảnh -> C:\BK_ni\CTUAV\UAV\Airsim\Data\images
+2026-07-09T14:44:27 | INFO | KẾT QUẢ: OK
+2026-07-09T14:44:58 | INFO | === Task 4: noise clean vs noisy ===
+2026-07-09T14:44:58 | INFO | SEED=42 | range_std=0.300 m | drop_prob=0.150
+2026-07-09T14:44:59 | INFO | confirmConnection OK
+2026-07-09T14:44:59 | INFO | RGB |Δ|: 0.29/255
+2026-07-09T14:44:59 | INFO | Depth |Δ|: 0.025 m
+2026-07-09T14:44:59 | INFO | LiDAR: 8192 -> 6979 (mất 1213, 14.8%), std 0.300 m
+2026-07-09T14:45:00 | INFO | Lưu ảnh -> C:\BK_ni\CTUAV\UAV\Airsim\Data\images
+2026-07-09T14:45:00 | INFO | KẾT QUẢ: OK

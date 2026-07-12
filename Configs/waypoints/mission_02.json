@@ -1,0 +1,9 @@
+{
+  "mission_name": "ab_return",
+  "note": "A->B ~5m, đứng tại B 5s rồi quay lại A. x=Bắc, y=Đông (NED, m); alt_m=độ cao dương-lên -> script đổi sang z NED (âm). hold_s = số giây đứng tại waypoint.",
+  "default_velocity_mps": 3.0,
+  "waypoints": [
+    { "name": "B", "x": 30.0, "y": 0.0, "alt_m": 5.0, "hold_s": 5.0 },
+    { "name": "A", "x": 0.0, "y": 0.0, "alt_m": 5.0, "hold_s": 5.0 }
+  ]
+}

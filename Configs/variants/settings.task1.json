@@ -1,0 +1,22 @@
+{
+  "SettingsVersion": 2.0,
+  "SimMode": "Multirotor",
+  "OriginGeopoint": {
+    "Latitude": 47.641468,
+    "Longitude": -122.140165,
+    "Altitude": 122
+  },
+  "Vehicles": {
+    "Drone1": {
+      "VehicleType": "SimpleFlight",
+      "DefaultVehicleState": "Armed",
+      "AutoCreate": true,
+      "X": 0.0,
+      "Y": 0.0,
+      "Z": 0.0,
+      "Pitch": 0.0,
+      "Roll": 0.0,
+      "Yaw": 0.0
+    }
+  }
+}
